@@ -1,0 +1,27 @@
+{% load static %}
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{% url 'home' %}" aria-label="CraveHub home">
+      <img src="{% static 'dist/images/chef-hat.svg' %}" alt="" width="32" height="32">
+      <span class="brand-name"><span>Crave</span><span>Hub</span></span>
+    </a>
+
+    <nav class="primary-nav" aria-label="Primary navigation">
+      <a href="{% url 'home' %}" aria-current="page">Home</a>
+      <a href="#explore">Explore</a>
+      <a href="#offers">Offers</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-button" type="button" aria-label="Order notifications">
+        <svg class="icon" aria-hidden="true"><use href="{% static 'dist/images/icons.svg' %}#i-bell"></use></svg>
+        <span class="dot" aria-hidden="true"></span>
+      </button>
+      <button class="icon-button" type="button" aria-label="Shopping cart, 3 items">
+        <svg class="icon" aria-hidden="true"><use href="{% static 'dist/images/icons.svg' %}#i-cart"></use></svg>
+        <span class="count" aria-hidden="true">3</span>
+      </button>
+      <a class="btn btn-secondary" href="#profile">Sign In</a>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,7 @@
+{% load static %}
+<div class="state state-error" role="alert">
+  <svg class="icon" aria-hidden="true"><use href="{% static 'dist/images/icons.svg' %}#i-bell"></use></svg>
+  <h3>{{ title|default:"Something went wrong" }}</h3>
+  <p>{{ message|default:"We could not load this section. Please try again." }}</p>
+  <a class="btn btn-outline" href="{{ retry_url|default:'/' }}">Try again</a>
+</div>

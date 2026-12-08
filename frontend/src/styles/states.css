@@ -1,0 +1,73 @@
+/* Loading, error and empty states — shared, reusable, accessible */
+.state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  min-height: 220px;
+  padding: var(--space-12);
+  text-align: center;
+  background: var(--surface);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-md);
+}
+.state h3 {
+  font-size: var(--step-2);
+}
+.state p {
+  max-width: 34rem;
+  color: var(--muted);
+}
+.state .icon {
+  width: 32px;
+  height: 32px;
+  color: var(--olive);
+}
+
+.state-loading .state-indicator {
+  width: 32px;
+  height: 32px;
+  border: 3px solid var(--border);
+  border-top-color: var(--forest);
+  border-radius: 50%;
+  animation: state-spin 900ms linear infinite;
+}
+@keyframes state-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.state-loading p[role="status"]::after {
+  content: "";
+  animation: state-ellipsis 1.2s steps(4, end) infinite;
+}
+@keyframes state-ellipsis {
+  0% {
+    content: "";
+  }
+  25% {
+    content: ".";
+  }
+  50% {
+    content: "..";
+  }
+  75% {
+    content: "...";
+  }
+}
+
+.state-error {
+  border-color: var(--error);
+}
+.state-error .icon {
+  color: var(--error);
+}
+
+.state-empty {
+  border-color: var(--border);
+}
+
+[hidden] {
+  display: none !important;
+}

@@ -1,3 +1,2 @@
-// Vite placeholder entry point.
-// Application modules are added during feature implementation, not during toolchain setup.
-export {};
+// Local stylesheet bundle for Django templates. No runtime framework or CDN.
+import "./styles/main.css";

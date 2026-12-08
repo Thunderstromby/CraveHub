@@ -1,0 +1,23 @@
+{% load static %}
+<nav class="mobile-nav" aria-label="Mobile navigation">
+  <a href="{% url 'home' %}" aria-current="page">
+    <svg class="icon" aria-hidden="true"><use href="{% static 'dist/images/icons.svg' %}#i-home"></use></svg>
+    <span>Home</span>
+  </a>
+  <a href="#explore">
+    <svg class="icon" aria-hidden="true"><use href="{% static 'dist/images/icons.svg' %}#i-explore"></use></svg>
+    <span>Explore</span>
+  </a>
+  <a href="#cart">
+    <svg class="icon" aria-hidden="true"><use href="{% static 'dist/images/icons.svg' %}#i-cart"></use></svg>
+    <span>Cart</span>
+  </a>
+  <a href="#orders">
+    <svg class="icon" aria-hidden="true"><use href="{% static 'dist/images/icons.svg' %}#i-receipt"></use></svg>
+    <span>Orders</span>
+  </a>
+  <a href="#profile">
+    <svg class="icon" aria-hidden="true"><use href="{% static 'dist/images/icons.svg' %}#i-user"></use></svg>
+    <span>Profile</span>
+  </a>
+</nav>

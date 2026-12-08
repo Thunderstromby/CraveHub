@@ -1,0 +1,7 @@
+{% load static %}
+<div class="state state-empty">
+  <svg class="icon" aria-hidden="true"><use href="{% static 'dist/images/icons.svg' %}#i-search"></use></svg>
+  <h3>{{ title|default:"Nothing here yet" }}</h3>
+  <p>{{ message|default:"Try a different search or browse the available kitchens." }}</p>
+  <a class="btn btn-outline" href="{{ action_url|default:'/' }}">{{ action_label|default:"Browse kitchens" }}</a>
+</div>

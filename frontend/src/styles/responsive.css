@@ -1,0 +1,95 @@
+/* Responsive behavior — 4 / 8 / 12 column progression, breakpoints 640/768/1024/1280 */
+@media (min-width: 640px) {
+  .container {
+    padding-inline: var(--gutter-tablet);
+  }
+  .benefits {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .cuisine-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .dish-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .searchbar {
+    flex-direction: row;
+    align-items: center;
+    border-radius: var(--radius-pill);
+  }
+  .searchbar .btn {
+    width: auto;
+  }
+}
+
+@media (min-width: 768px) {
+  .footer-top {
+    flex-direction: row;
+    align-items: end;
+    justify-content: space-between;
+  }
+  .footer-bottom {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    padding-inline: var(--gutter-desktop);
+  }
+  .primary-nav {
+    display: flex;
+  }
+  .mobile-nav {
+    display: none;
+  }
+  .site-main {
+    padding-bottom: 0;
+  }
+  .hero-layout {
+    grid-template-columns: 52fr 48fr;
+    gap: var(--space-12);
+  }
+  .cuisine-panel {
+    flex-direction: row;
+    align-items: center;
+  }
+  .cuisine-panel-head {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding-right: var(--space-8);
+    border-right: 1px solid var(--border);
+  }
+  .cuisine-grid {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+  }
+  .restaurant-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .dish-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .offer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .section-head {
+    flex-direction: row;
+    align-items: end;
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 1023px) {
+  .site-main {
+    padding-bottom: 76px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .section {
+    padding-block: var(--space-24);
+  }
+}

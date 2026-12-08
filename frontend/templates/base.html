@@ -1,0 +1,23 @@
+{% load static %}<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}CraveHub — Everything You Crave, Delivered{% endblock %}</title>
+  <meta name="description" content="{% block description %}Curated local kitchens, delivered with care. Cash on Delivery across every order.{% endblock %}">
+  <meta name="theme-color" content="#F5EFE5">
+  <link rel="icon" type="image/svg+xml" href="{% static 'dist/images/chef-hat.svg' %}">
+  <link rel="stylesheet" href="{% static 'dist/assets/style.css' %}">
+  <script defer src="{% static 'dist/assets/main.js' %}"></script>
+  {% block head %}{% endblock %}
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="page-shell">
+    {% include "components/_header.html" %}
+    <main id="main-content" class="site-main">{% block content %}{% endblock %}</main>
+    {% include "components/_footer.html" %}
+    {% include "components/_mobile-nav.html" %}
+  </div>
+</body>
+</html>

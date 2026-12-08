@@ -2,6 +2,8 @@ import { defineConfig } from "@playwright/test";
 
 export default defineConfig({
   testDir: "../tests/e2e",
+  // Static Stitch-preview smoke test is superseded by application UI checks.
+  testIgnore: "**/preview-smoke.spec.js",
   outputDir: "../test-results",
   fullyParallel: true,
   forbidOnly: true,

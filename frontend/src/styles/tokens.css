@@ -1,0 +1,115 @@
+/* Design tokens — locked values from docs/design-system.md */
+:root {
+  --canvas: #f5efe5;
+  --surface: #ffffff;
+  --surface-low: #efe8da;
+  --surface-container: #eae2d3;
+  --forest: #354619;
+  --olive: #77842d;
+  --lime: #c6ff00;
+  --charcoal: #161813;
+  --muted: #596748;
+  --border: #d4d8c9;
+  --outline: #75786c;
+  --admin-canvas: #f5f2e9;
+  --admin-sage: #dde5d3;
+  --admin-ink: #20231f;
+  --success: #21653d;
+  --warning: #805300;
+  --error: #a1222b;
+
+  --font-display: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-ui: "Inter", system-ui, "Segoe UI", sans-serif;
+
+  --step--1: 0.875rem;
+  --step-0: 1rem;
+  --step-1: 1.125rem;
+  --step-2: 1.25rem;
+  --step-3: 1.625rem;
+  --step-4: 2.25rem;
+  --step-5: clamp(2.5rem, 6vw, 5.5rem);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 9999px;
+  --shadow-soft: 0 1px 2px rgb(22 24 19 / 0.05), 0 8px 24px rgb(22 24 19 / 0.05);
+
+  --container: 1440px;
+  --gutter: 16px;
+  --gutter-tablet: 24px;
+  --gutter-desktop: 48px;
+  --header-height: 80px;
+
+  --dur-fast: 180ms;
+  --dur-card: 300ms;
+  --dur-drawer: 400ms;
+  --ease: cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("/static/dist/fonts/Inter-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("/static/dist/fonts/Inter-500-normal.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("/static/dist/fonts/Inter-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("/static/dist/fonts/Inter-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Playfair Display";
+  src: url("/static/dist/fonts/Playfair-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Playfair Display";
+  src: url("/static/dist/fonts/Playfair-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Playfair Display";
+  src: url("/static/dist/fonts/Playfair-600-italic.woff2") format("woff2");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Playfair Display";
+  src: url("/static/dist/fonts/Playfair-700-italic.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
