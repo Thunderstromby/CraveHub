@@ -15,7 +15,7 @@ Local, single-machine academic project for a multi-restaurant food ordering mark
 | Tests | Django test runner and Playwright browser checks |
 | Hosting | Loopback only at `127.0.0.1:8000` |
 
-See `docs/architecture.md` for the full decision record and `docs/implementation-plan.md` for the work packages. `docs/ARCHITECTURE_STATUS.md` is referenced by the planning documents but has not yet been created.
+See `docs/architecture.md` for the full decision record, `docs/ARCHITECTURE_STATUS.md` for the approved and locked status, and `docs/implementation-plan.md` for the work packages.
 
 ## Repository
 
@@ -28,16 +28,14 @@ See `docs/architecture.md` for the full decision record and `docs/implementation
 - Node.js LTS compatible with the pinned Vite version (Node 20.19+ / 22.12+)
 - Playwright browser binaries for `npm run test:e2e`
 
-> **Environment note:** this machine currently has no Python interpreter installed. `python.exe` / `python3.exe` under `WindowsApps` are Microsoft Store stubs. Django initialization, backend dependency installation and `manage.py check` are blocked until a real Python 3.12 installation is available.
+> **Environment note:** Python 3.12.10 is installed at `C:\Users\faroo\AppData\Local\Programs\Python\Python312\python.exe` and a project virtualenv exists at `.venv/`. In the current terminal session, `python` still resolves to a Microsoft Store stub; a new terminal will pick up the user PATH. Use the absolute interpreter path until then.
 
 ## Setup
 
 ```powershell
-# Backend (after Python 3.12 is installed and on PATH)
-py -3.12 -m venv .venv
+# Backend (dependencies already installed in .venv)
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r backend\requirements.txt -r backend\requirements-dev.txt
-django-admin startproject config backend
 python backend\manage.py check
 
 # Frontend
@@ -47,7 +45,7 @@ npm --prefix frontend run lint
 npm --prefix frontend run format:check
 npm --prefix frontend run test:e2e
 
-# Local server (after Django project exists)
+# Local server
 copy .env.example .env
 python backend\manage.py runserver 127.0.0.1:8000
 ```
@@ -72,4 +70,4 @@ docs/       planning documents and verification evidence
 
 ## Status
 
-Toolchain configuration only. No application features, database schema, authentication, APIs or 3D models have been implemented. Work stops for human approval before feature development.
+Toolchain configuration, Django project initialization and Playwright smoke checks are complete. No application features, database schema, authentication, APIs or 3D models have been implemented. Work stops for human approval before feature development.
