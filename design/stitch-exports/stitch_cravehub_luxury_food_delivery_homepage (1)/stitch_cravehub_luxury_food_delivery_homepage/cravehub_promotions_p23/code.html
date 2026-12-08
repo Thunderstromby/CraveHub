@@ -1,0 +1,632 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CraveHub Administration — Promotions</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#354619',
+        'on-primary': '#FFFFFF',
+        'olive': '#77842D',
+        'on-olive': '#131313',
+        'accent': '#C6FF00',
+        'on-accent': '#161813',
+        'surface': '#F5EFE5',
+        'on-surface': '#161813',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFE8DA',
+        'surface-container': '#EAE2D3',
+        'on-surface-variant': '#596748',
+        'outline': '#75786C',
+        'outline-variant': '#D4D8C9',
+        'success': '#2E5A27',
+        'on-success': '#FFFFFF',
+        'warning': '#7A5800',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Collapsible Light Ivory Left Sidebar (Exact P18 Shell, Promotions Active) -->
+    <aside id="admin-sidebar" aria-label="Admin navigation" class="hidden lg:flex lg:flex-col w-60 shrink-0 bg-surface border-r border-outline-variant min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="h-16 px-4 border-b border-outline-variant flex items-center justify-between gap-2">
+        <a href="/manage/" class="inline-flex items-center gap-2.5 overflow-hidden">
+          <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgYXJpYS1oaWRkZW49InRydWUiPgogIDxwYXRoIGQ9Ik0xMCAyNi41VjI5QzEwIDI5LjgyODQgMTAuNjcxNiAzMC41IDExLjUgMzAuNUgyNC41QzI1LjMyODQgMzAuNSAyNiAyOS44Mjg0IDI2IDI5VjI2LjUiIHN0cm9rZT0iIzM1NDYxOSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik05LjUgMjYuNUgyNi41QzI3LjIgMjYuNSAyNy44IDI1LjkgMjcuOCAyNS4yVjIyLjhDMjkuOSAyMi4xIDMxLjUgMjAuMSAzMS41IDE3LjdDMzEuNSAxNC44IDI5LjIgMTIuNSAyNi4zIDEyLjVDMjUuOSAxMi41IDI1LjUgMTIuNSAyNS4xIDEyLjZDMjQuMiA5LjQgMjEuNCA3IDE4IDdDMTQuNiA3IDExLjggOS40IDEwLjkgMTIuNkMxMC41IDEyLjUgMTAuMSAxMi41IDkuNyAxMi41QzYuOCAxMi41IDQuNSAxNC44IDQuNSAxNy43QzQuNSAyMC4xIDYuMSAyMi4xIDguMiAyMi44VjI1LjJDOC4yIDI1LjkgOC44IDI2LjUgOS41IDI2LjVaIiBzdHJva2U9IiMzNTQ2MTkiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cGF0aCBkPSJNMTQgMjEuNVYyMy41TTE4IDIwLjVWMjMuNU0yMiAyMS41VjIzLjUiIHN0cm9rZT0iIzc3ODQyRCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==" alt="CraveHub Logo" class="w-7 h-7 shrink-0">
+          <span class="sidebar-label font-title text-title-md text-on-surface whitespace-nowrap" data-design-text-token="title-md">CraveHub Admin</span>
+        </a>
+        <button id="sidebar-collapse-btn" type="button" aria-label="Collapse sidebar" class="w-8 h-8 rounded-md flex items-center justify-center text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">dock_to_left</span>
+        </button>
+      </div>
+
+      <nav class="flex-1 p-3 flex flex-col gap-5 overflow-y-auto">
+        <div class="flex flex-col gap-1">
+          <span class="sidebar-label px-3 py-1 font-label text-label-sm uppercase tracking-widest text-on-surface-variant" data-design-text-token="label-sm">Insights</span>
+          <a href="/manage/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">dashboard</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Overview</span>
+          </a>
+          <a href="/manage/analytics/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">monitoring</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Analytics</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <span class="sidebar-label px-3 py-1 font-label text-label-sm uppercase tracking-widest text-on-surface-variant" data-design-text-token="label-sm">Catalog</span>
+          <a href="/manage/restaurants/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">storefront</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Restaurants</span>
+          </a>
+          <a href="/manage/cuisines/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">restaurant</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Cuisines</span>
+          </a>
+          <a href="/manage/categories/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">category</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Categories</span>
+          </a>
+          <a href="/manage/foods/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">lunch_dining</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Foods</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <span class="sidebar-label px-3 py-1 font-label text-label-sm uppercase tracking-widest text-on-surface-variant" data-design-text-token="label-sm">Operations</span>
+          <a href="/manage/orders/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">receipt_long</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Orders</span>
+          </a>
+          <a href="/manage/customers/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">group</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Customers</span>
+          </a>
+          <a href="/manage/inquiries/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">mail</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Inquiries</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <span class="sidebar-label px-3 py-1 font-label text-label-sm uppercase tracking-widest text-on-surface-variant" data-design-text-token="label-sm">Content</span>
+          <a href="/manage/promotions/" aria-current="page" class="flex items-center gap-3 px-3 py-2 rounded-md bg-surface-container text-primary font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">local_offer</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Promotions</span>
+          </a>
+          <a href="/manage/content/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">article</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Content</span>
+          </a>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- Mobile Slide-Out Drawer -->
+    <div id="mobile-drawer" class="hidden fixed inset-0 z-50 lg:hidden flex">
+      <div id="drawer-backdrop" class="fixed inset-0 bg-on-surface/30"></div>
+      <aside class="relative w-64 max-w-xs bg-surface border-r border-outline-variant min-h-[1024px] flex flex-col z-10" data-stitch-vh="min-h-[1024px]===min-h-screen">
+        <div class="h-16 px-4 border-b border-outline-variant flex items-center justify-between">
+          <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">CraveHub Admin</span>
+          <button id="drawer-close-btn" type="button" aria-label="Close navigation" class="w-8 h-8 rounded-md flex items-center justify-center text-on-surface-variant hover:text-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <nav class="p-3 flex flex-col gap-2">
+          <a href="/manage/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Overview</a>
+          <a href="/manage/analytics/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Analytics</a>
+          <a href="/manage/restaurants/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Restaurants</a>
+          <a href="/manage/cuisines/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Cuisines</a>
+          <a href="/manage/categories/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Categories</a>
+          <a href="/manage/foods/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Foods</a>
+          <a href="/manage/orders/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Orders</a>
+          <a href="/manage/customers/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Customers</a>
+          <a href="/manage/inquiries/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Inquiries</a>
+          <a href="/manage/promotions/" class="px-3 py-2 rounded-md bg-surface-container text-primary font-label text-label-md" data-design-text-token="label-md">Promotions</a>
+          <a href="/manage/content/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Content</a>
+        </nav>
+      </aside>
+    </div>
+
+    <!-- Right Workspace Column -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Slim Topbar -->
+      <header class="h-16 bg-surface-container-lowest border-b border-outline-variant px-gutter-md md:px-gutter-lg lg:px-gutter-xl flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <button id="mobile-menu-btn" type="button" aria-label="Open admin navigation" class="lg:hidden w-9 h-9 rounded-md border border-outline-variant flex items-center justify-center text-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+          <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">
+            CraveHub Administration / Content / Promotions
+          </span>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-full bg-surface-container text-primary font-label text-label-md flex items-center justify-center" data-design-text-token="label-md">AT</span>
+            <div class="hidden sm:flex flex-col">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Amina Tariq</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Operations Admin</span>
+            </div>
+          </div>
+          <a href="/manage/login/" class="inline-flex items-center gap-1.5 rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-md text-on-surface hover:bg-surface-container-low">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+            <span data-design-text-token="label-md">Logout</span>
+          </a>
+        </div>
+      </header>
+
+      <!-- Disciplined Promotions Workspace -->
+      <main class="flex-1 p-gutter-md md:p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg">
+
+        <!-- Header + Rules Summary + Create Button -->
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-1">
+            <h1 class="font-title text-headline-lg-mobile lg:text-headline-md text-on-surface" data-design-text-token="headline-md">
+              Promotions
+            </h1>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              One coupon per order · Discounts apply to food subtotal only (never delivery fee) · No unlimited stacking.
+            </p>
+          </div>
+
+          <button id="create-promo-btn" type="button" class="inline-flex items-center justify-center gap-2 rounded-md bg-primary text-on-primary px-4 py-2 font-label text-label-md hover:opacity-90 shrink-0 self-start md:self-auto">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span data-design-text-token="label-md">Create Promotion</span>
+          </button>
+        </div>
+
+        <!-- 1. Offer / Coupon Tabs -->
+        <div class="flex items-center gap-2 border-b border-outline-variant pb-3" role="tablist" aria-label="Promotion type">
+          <button id="tab-offers" type="button" role="tab" aria-selected="true" class="rounded-md bg-primary text-on-primary px-4 py-2 font-label text-label-md">
+            <span data-design-text-token="label-md">Offers (3)</span>
+          </button>
+          <button id="tab-coupons" type="button" role="tab" aria-selected="false" class="rounded-md bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-on-surface px-4 py-2 font-label text-label-md">
+            <span data-design-text-token="label-md">Coupons (3)</span>
+          </button>
+        </div>
+
+        <!-- 2. Offers Table Panel (Visible by Default) -->
+        <section id="offers-panel" aria-label="Offers list" class="bg-surface-container-lowest rounded-md border border-outline-variant shadow-sm overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-outline-variant bg-surface-container-low font-label text-label-sm text-on-surface-variant">
+                  <th class="py-3 px-3 font-semibold" data-design-text-token="label-sm">Offer &amp; Scope</th>
+                  <th class="py-3 px-3 font-semibold" data-design-text-token="label-sm">Type</th>
+                  <th class="py-3 px-3 font-semibold" data-design-text-token="label-sm">Discount</th>
+                  <th class="py-3 px-3 font-semibold text-right" data-design-text-token="label-sm">Min. Subtotal</th>
+                  <th class="py-3 px-3 font-semibold" data-design-text-token="label-sm">Expiry</th>
+                  <th class="py-3 px-3 font-semibold" data-design-text-token="label-sm">Status</th>
+                  <th class="py-3 px-3 font-semibold text-right" data-design-text-token="label-sm">Actions</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-outline-variant font-body text-body-md text-on-surface">
+                <tr class="hover:bg-surface/60">
+                  <td class="py-3.5 px-3">
+                    <div class="flex items-center gap-3">
+                      <img src="https://lh3.googleusercontent.com/aida/ALJJyrB6q8hf_K5ejT3SHAaWjWL5QouptxtxOEEk4eDktl4Wj11eBIOzYn2w4otLlKAngcwfajirh2aSbix5jl-OulU6b4AKLCtIOlTI_sWnyIB_4v0VL8yuwDwuzJxbO6whV8JzNlP_w3gZopUaZghv_6jWMerwblzUsVUGyil5JNwatBpUgPo3TqK8DH008bMWe46ZTDSvJh7GB7zCL4_HFEhdnB62qd3h80kctblog5YHXqOl3lU" alt="Smash Burger Duo thumbnail" class="w-10 h-10 rounded-md object-cover border border-outline-variant shrink-0">
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Smash Burger Duo</span>
+                        <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Burger Point · Smash Burgers</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="py-3.5 px-3 text-on-surface-variant" data-design-text-token="body-md">Item Offer</td>
+                  <td class="py-3.5 px-3 font-label text-label-md tabular-nums" data-design-text-token="label-md">20% off</td>
+                  <td class="py-3.5 px-3 text-right tabular-nums" data-design-text-token="body-md">Rs. 1,200</td>
+                  <td class="py-3.5 px-3 text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">31 Dec 2026</td>
+                  <td class="py-3.5 px-3">
+                    <span class="inline-flex items-center gap-1.5 rounded-full bg-surface border border-outline-variant px-2.5 py-0.5 font-label text-label-sm text-success">
+                      <span class="w-1.5 h-1.5 rounded-full bg-success" aria-hidden="true"></span>
+                      <span data-design-text-token="label-sm">Active</span>
+                    </span>
+                  </td>
+                  <td class="py-3.5 px-3 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" class="edit-promo-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-on-surface hover:bg-surface-container-low" data-title="Smash Burger Duo" data-type="Offer"><span data-design-text-token="label-sm">Edit</span></button>
+                      <button type="button" class="toggle-status-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-on-surface-variant hover:bg-surface-container-low"><span data-design-text-token="label-sm">Deactivate</span></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-surface/60">
+                  <td class="py-3.5 px-3">
+                    <div class="flex items-center gap-3">
+                      <img src="https://lh3.googleusercontent.com/aida/ALJJyrBOSTDggmzuj_x7vZDSGBsewAgBF5E_8iqdB72CNjpd-wlwAxv7SmXrFrN_zICrM0pd0vuxDT2wGVPuPZt-evqOCOhWohAz2-3wdo-CbML-ZygR0yrfixfGpH8VVyNHSXWC3BxCV6CBcZg8SU06Yo2znzFf549hTwRVFtoSBNrfdXlN7uksbOdPpW1Em-vdwbjZnc90exvN3OBu3U0R9DV9X9o43AEWfNrISO226kWPxnV-pSw" alt="Sourdough Weekender thumbnail" class="w-10 h-10 rounded-md object-cover border border-outline-variant shrink-0">
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Sourdough Weekender</span>
+                        <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Pizza Square · All Items</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="py-3.5 px-3 text-on-surface-variant" data-design-text-token="body-md">Restaurant Offer</td>
+                  <td class="py-3.5 px-3 font-label text-label-md tabular-nums" data-design-text-token="label-md">Rs. 300 off</td>
+                  <td class="py-3.5 px-3 text-right tabular-nums" data-design-text-token="body-md">Rs. 1,800</td>
+                  <td class="py-3.5 px-3 text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">20 Dec 2026</td>
+                  <td class="py-3.5 px-3">
+                    <span class="inline-flex items-center gap-1.5 rounded-full bg-surface border border-outline-variant px-2.5 py-0.5 font-label text-label-sm text-success">
+                      <span class="w-1.5 h-1.5 rounded-full bg-success" aria-hidden="true"></span>
+                      <span data-design-text-token="label-sm">Active</span>
+                    </span>
+                  </td>
+                  <td class="py-3.5 px-3 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" class="edit-promo-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-on-surface hover:bg-surface-container-low" data-title="Sourdough Weekender" data-type="Offer"><span data-design-text-token="label-sm">Edit</span></button>
+                      <button type="button" class="toggle-status-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-on-surface-variant hover:bg-surface-container-low"><span data-design-text-token="label-sm">Deactivate</span></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-surface/60">
+                  <td class="py-3.5 px-3">
+                    <div class="flex items-center gap-3">
+                      <img src="https://lh3.googleusercontent.com/aida/ALJJyrAshbMCJnj143gz-Ju1d-GEX0P4jKLlt0wJKpF5HHQEFnjzZVaAo66ZeymYLrth8njvtw2Th6gYR-Jh1g-cheRPZBzXtS6XxcDo7ZFVJY9SBPb8aCaMceasAHO7WsIosR_uJBJIIdv0L7vfVX-YJN2u62T8BtbU6HTCI-7twm5nldd8AGGikWQoRK7Ecqp_7bVJprWseFoYUOvR-hV7EY62PbNEAzxZMuHW6PUniFQY-RUtde41sYfGwZoG7_0W_G57kQ" alt="Family Biryani Feast thumbnail" class="w-10 h-10 rounded-md object-cover border border-outline-variant shrink-0">
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Family Biryani Feast</span>
+                        <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Biryani House · Dum Biryani</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="py-3.5 px-3 text-on-surface-variant" data-design-text-token="body-md">Item Offer</td>
+                  <td class="py-3.5 px-3 font-label text-label-md tabular-nums" data-design-text-token="label-md">15% off</td>
+                  <td class="py-3.5 px-3 text-right tabular-nums" data-design-text-token="body-md">Rs. 2,000</td>
+                  <td class="py-3.5 px-3 text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">15 Nov 2026</td>
+                  <td class="py-3.5 px-3">
+                    <span class="inline-flex items-center gap-1.5 rounded-full bg-surface border border-outline-variant px-2.5 py-0.5 font-label text-label-sm text-on-surface-variant">
+                      <span class="w-1.5 h-1.5 rounded-full bg-outline" aria-hidden="true"></span>
+                      <span data-design-text-token="label-sm">Inactive</span>
+                    </span>
+                  </td>
+                  <td class="py-3.5 px-3 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" class="edit-promo-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-on-surface hover:bg-surface-container-low" data-title="Family Biryani Feast" data-type="Offer"><span data-design-text-token="label-sm">Edit</span></button>
+                      <button type="button" class="toggle-status-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-primary hover:bg-surface-container-low"><span data-design-text-token="label-sm">Activate</span></button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Coupons Table Panel (hidden by default; shown when Coupons tab selected) -->
+        <section id="coupons-panel" aria-label="Coupons list" class="hidden bg-surface-container-lowest rounded-md border border-outline-variant shadow-sm overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-outline-variant bg-surface-container-low font-label text-label-sm text-on-surface-variant">
+                  <th class="py-3 px-3 font-semibold" data-design-text-token="label-sm">Coupon Code</th>
+                  <th class="py-3 px-3 font-semibold" data-design-text-token="label-sm">Scope</th>
+                  <th class="py-3 px-3 font-semibold" data-design-text-token="label-sm">Discount</th>
+                  <th class="py-3 px-3 font-semibold text-right" data-design-text-token="label-sm">Min. Subtotal</th>
+                  <th class="py-3 px-3 font-semibold" data-design-text-token="label-sm">Expiry</th>
+                  <th class="py-3 px-3 font-semibold" data-design-text-token="label-sm">Status</th>
+                  <th class="py-3 px-3 font-semibold text-right" data-design-text-token="label-sm">Actions</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-outline-variant font-body text-body-md text-on-surface">
+                <tr class="hover:bg-surface/60">
+                  <td class="py-3.5 px-3 font-label text-label-lg text-primary tabular-nums" data-design-text-token="label-lg">CRAVE200</td>
+                  <td class="py-3.5 px-3 text-on-surface-variant" data-design-text-token="body-md">All Kitchens · Food Subtotal</td>
+                  <td class="py-3.5 px-3 font-label text-label-md tabular-nums" data-design-text-token="label-md">Rs. 200 off</td>
+                  <td class="py-3.5 px-3 text-right tabular-nums" data-design-text-token="body-md">Rs. 1,200</td>
+                  <td class="py-3.5 px-3 text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">31 Dec 2026</td>
+                  <td class="py-3.5 px-3">
+                    <span class="inline-flex items-center gap-1.5 rounded-full bg-surface border border-outline-variant px-2.5 py-0.5 font-label text-label-sm text-success">
+                      <span class="w-1.5 h-1.5 rounded-full bg-success" aria-hidden="true"></span>
+                      <span data-design-text-token="label-sm">Active</span>
+                    </span>
+                  </td>
+                  <td class="py-3.5 px-3 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" class="edit-promo-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-on-surface hover:bg-surface-container-low" data-title="CRAVE200" data-type="Coupon"><span data-design-text-token="label-sm">Edit</span></button>
+                      <button type="button" class="rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-on-surface-variant hover:bg-surface-container-low"><span data-design-text-token="label-sm">Deactivate</span></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-surface/60">
+                  <td class="py-3.5 px-3 font-label text-label-lg text-primary tabular-nums" data-design-text-token="label-lg">LAHORE15</td>
+                  <td class="py-3.5 px-3 text-on-surface-variant" data-design-text-token="body-md">All Kitchens · Food Subtotal</td>
+                  <td class="py-3.5 px-3 font-label text-label-md tabular-nums" data-design-text-token="label-md">15% off</td>
+                  <td class="py-3.5 px-3 text-right tabular-nums" data-design-text-token="body-md">Rs. 1,500</td>
+                  <td class="py-3.5 px-3 text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">25 Dec 2026</td>
+                  <td class="py-3.5 px-3">
+                    <span class="inline-flex items-center gap-1.5 rounded-full bg-surface border border-outline-variant px-2.5 py-0.5 font-label text-label-sm text-success">
+                      <span class="w-1.5 h-1.5 rounded-full bg-success" aria-hidden="true"></span>
+                      <span data-design-text-token="label-sm">Active</span>
+                    </span>
+                  </td>
+                  <td class="py-3.5 px-3 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" class="edit-promo-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-on-surface hover:bg-surface-container-low" data-title="LAHORE15" data-type="Coupon"><span data-design-text-token="label-sm">Edit</span></button>
+                      <button type="button" class="rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-on-surface-variant hover:bg-surface-container-low"><span data-design-text-token="label-sm">Deactivate</span></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-surface/60">
+                  <td class="py-3.5 px-3 font-label text-label-lg text-on-surface-variant tabular-nums" data-design-text-token="label-lg">SMASH100</td>
+                  <td class="py-3.5 px-3 text-on-surface-variant" data-design-text-token="body-md">Burger Point · Food Subtotal</td>
+                  <td class="py-3.5 px-3 font-label text-label-md tabular-nums" data-design-text-token="label-md">Rs. 100 off</td>
+                  <td class="py-3.5 px-3 text-right tabular-nums" data-design-text-token="body-md">Rs. 800</td>
+                  <td class="py-3.5 px-3 text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">01 Nov 2026</td>
+                  <td class="py-3.5 px-3">
+                    <span class="inline-flex items-center gap-1.5 rounded-full bg-surface border border-outline-variant px-2.5 py-0.5 font-label text-label-sm text-on-surface-variant">
+                      <span class="w-1.5 h-1.5 rounded-full bg-outline" aria-hidden="true"></span>
+                      <span data-design-text-token="label-sm">Expired</span>
+                    </span>
+                  </td>
+                  <td class="py-3.5 px-3 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" class="edit-promo-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-on-surface hover:bg-surface-container-low" data-title="SMASH100" data-type="Coupon"><span data-design-text-token="label-sm">Edit</span></button>
+                      <button type="button" class="rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-primary hover:bg-surface-container-low"><span data-design-text-token="label-sm">Activate</span></button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+    <!-- Separate Promotion Editor Drawer (hidden by default) -->
+    <div id="promo-editor-drawer" role="dialog" aria-modal="true" aria-labelledby="promo-editor-title" class="hidden fixed inset-0 z-50 flex justify-end">
+      <div id="promo-editor-backdrop" class="fixed inset-0 bg-on-surface/30"></div>
+      <div class="relative w-full max-w-lg bg-surface-container-lowest border-l border-outline-variant min-h-[1024px] overflow-y-auto p-gutter-xl flex flex-col gap-gutter-lg z-10 shadow-lg" data-stitch-vh="min-h-[1024px]===min-h-screen">
+        <div class="flex items-center justify-between pb-gutter-md border-b border-outline-variant">
+          <h2 id="promo-editor-title" class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Edit Promotion</h2>
+          <button id="promo-editor-close" type="button" aria-label="Close editor" class="w-8 h-8 rounded-md flex items-center justify-center text-on-surface-variant hover:text-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <!-- Inline Validation Banner -->
+        <div id="promo-validation-error" role="alert" class="hidden rounded-md bg-surface border border-error p-3 flex items-start gap-2.5">
+          <span class="material-symbols-outlined text-title-md text-error shrink-0" aria-hidden="true">error</span>
+          <span class="font-body text-body-sm text-error" data-design-text-token="body-sm">
+            Please enter a valid discount value, minimum subtotal, and ensure expiry date is after start date. Discounts apply to food subtotal only.
+          </span>
+        </div>
+
+        <form id="promo-editor-form" class="flex flex-col gap-gutter-md" novalidate>
+          <div class="grid grid-cols-2 gap-3">
+            <div class="flex flex-col gap-1.5">
+              <label for="promo-type" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Type</label>
+              <select id="promo-type" class="rounded-md border border-outline-variant bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                <option value="Offer">Offer</option>
+                <option value="Coupon">Coupon</option>
+              </select>
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <label for="promo-code" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Name / Coupon Code</label>
+              <input id="promo-code" type="text" required value="Smash Burger Duo" class="rounded-md border border-outline-variant bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="promo-scope" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Restaurant / Item Scope</label>
+            <select id="promo-scope" class="rounded-md border border-outline-variant bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+              <option>All Kitchens (Food Subtotal Only)</option>
+              <option>Burger Point · Smash Burgers</option>
+              <option>Pizza Square · Sourdough Pizzas</option>
+              <option>Biryani House · Dum Biryani</option>
+            </select>
+          </div>
+
+          <div class="grid grid-cols-3 gap-3">
+            <div class="flex flex-col gap-1.5">
+              <label for="promo-disc-type" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Discount Type</label>
+              <select id="promo-disc-type" class="rounded-md border border-outline-variant bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                <option>Percentage (%)</option>
+                <option>Fixed (Rs.)</option>
+              </select>
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <label for="promo-disc-val" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Value</label>
+              <input id="promo-disc-val" type="number" min="1" value="20" class="rounded-md border border-outline-variant bg-surface px-3 py-2 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-primary">
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <label for="promo-min" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Min. Subtotal (Rs.)</label>
+              <input id="promo-min" type="number" min="0" value="1200" class="rounded-md border border-outline-variant bg-surface px-3 py-2 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-primary">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div class="flex flex-col gap-1.5">
+              <label for="promo-start" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Start Date</label>
+              <input id="promo-start" type="date" value="2026-12-01" class="rounded-md border border-outline-variant bg-surface px-3 py-2 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-primary">
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <label for="promo-end" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Expiry Date</label>
+              <input id="promo-end" type="date" value="2026-12-31" class="rounded-md border border-outline-variant bg-surface px-3 py-2 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-primary">
+            </div>
+          </div>
+
+          <div class="rounded-md bg-surface border border-outline-variant p-3 font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+            Rules: One coupon per order · Applies to food subtotal only (no discount on delivery fee) · No unlimited stacking.
+          </div>
+
+          <label class="inline-flex items-center gap-2.5 p-3 rounded-md bg-surface border border-outline-variant">
+            <input type="checkbox" checked class="rounded border-outline-variant text-primary focus:ring-primary">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Active promotion</span>
+          </label>
+
+          <div class="pt-4 border-t border-outline-variant flex items-center justify-end gap-3">
+            <button id="promo-editor-cancel" type="button" class="rounded-md border border-outline-variant px-4 py-2 font-label text-label-md text-on-surface hover:bg-surface-container-low">
+              <span data-design-text-token="label-md">Cancel</span>
+            </button>
+            <button type="submit" class="rounded-md bg-primary text-on-primary px-5 py-2 font-label text-label-md hover:opacity-90">
+              <span data-design-text-token="label-md">Save Promotion</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const sidebar = document.getElementById('admin-sidebar');
+      const collapseBtn = document.getElementById('sidebar-collapse-btn');
+      if (collapseBtn && sidebar) {
+        collapseBtn.addEventListener('click', () => {
+          const collapsed = sidebar.classList.toggle('w-20');
+          sidebar.classList.toggle('w-60', !collapsed);
+          sidebar.querySelectorAll('.sidebar-label').forEach((el) => el.classList.toggle('hidden', collapsed));
+        });
+      }
+
+      const drawer = document.getElementById('mobile-drawer');
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const closeBtn = document.getElementById('drawer-close-btn');
+      const backdrop = document.getElementById('drawer-backdrop');
+      if (mobileBtn && drawer) mobileBtn.addEventListener('click', () => drawer.classList.remove('hidden'));
+      if (closeBtn && drawer) closeBtn.addEventListener('click', () => drawer.classList.add('hidden'));
+      if (backdrop && drawer) backdrop.addEventListener('click', () => drawer.classList.add('hidden'));
+
+      const tabOffers = document.getElementById('tab-offers');
+      const tabCoupons = document.getElementById('tab-coupons');
+      const offersPanel = document.getElementById('offers-panel');
+      const couponsPanel = document.getElementById('coupons-panel');
+
+      tabOffers.addEventListener('click', () => {
+        offersPanel.classList.remove('hidden');
+        couponsPanel.classList.add('hidden');
+        tabOffers.setAttribute('aria-selected', 'true');
+        tabCoupons.setAttribute('aria-selected', 'false');
+        tabOffers.className = 'rounded-md bg-primary text-on-primary px-4 py-2 font-label text-label-md';
+        tabCoupons.className = 'rounded-md bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-on-surface px-4 py-2 font-label text-label-md';
+      });
+
+      tabCoupons.addEventListener('click', () => {
+        couponsPanel.classList.remove('hidden');
+        offersPanel.classList.add('hidden');
+        tabCoupons.setAttribute('aria-selected', 'true');
+        tabOffers.setAttribute('aria-selected', 'false');
+        tabCoupons.className = 'rounded-md bg-primary text-on-primary px-4 py-2 font-label text-label-md';
+        tabOffers.className = 'rounded-md bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-on-surface px-4 py-2 font-label text-label-md';
+      });
+
+      const editorDrawer = document.getElementById('promo-editor-drawer');
+      const editorTitle = document.getElementById('promo-editor-title');
+      const promoType = document.getElementById('promo-type');
+      const promoCode = document.getElementById('promo-code');
+      const promoVal = document.getElementById('promo-disc-val');
+      const promoErr = document.getElementById('promo-validation-error');
+      const closeEditor = () => editorDrawer.classList.add('hidden');
+
+      document.getElementById('create-promo-btn').addEventListener('click', () => {
+        editorTitle.textContent = 'Create Promotion';
+        promoCode.value = '';
+        promoErr.classList.add('hidden');
+        editorDrawer.classList.remove('hidden');
+      });
+
+      document.querySelectorAll('.edit-promo-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          editorTitle.textContent = `Edit ${btn.dataset.title}`;
+          promoType.value = btn.dataset.type;
+          promoCode.value = btn.dataset.title;
+          promoErr.classList.add('hidden');
+          editorDrawer.classList.remove('hidden');
+        });
+      });
+
+      document.getElementById('promo-editor-close').addEventListener('click', closeEditor);
+      document.getElementById('promo-editor-cancel').addEventListener('click', closeEditor);
+      document.getElementById('promo-editor-backdrop').addEventListener('click', closeEditor);
+
+      document.getElementById('promo-editor-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!promoCode.value.trim() || Number(promoVal.value) <= 0) {
+          promoErr.classList.remove('hidden');
+        } else {
+          promoErr.classList.add('hidden');
+          closeEditor();
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>

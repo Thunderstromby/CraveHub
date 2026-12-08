@@ -1,0 +1,611 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CraveHub Administration — Analytics</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#354619',
+        'on-primary': '#FFFFFF',
+        'olive': '#77842D',
+        'on-olive': '#131313',
+        'accent': '#C6FF00',
+        'on-accent': '#161813',
+        'surface': '#F5EFE5',
+        'on-surface': '#161813',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFE8DA',
+        'surface-container': '#EAE2D3',
+        'on-surface-variant': '#596748',
+        'outline': '#75786C',
+        'outline-variant': '#D4D8C9',
+        'success': '#2E5A27',
+        'on-success': '#FFFFFF',
+        'warning': '#7A5800',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Collapsible Light Ivory Left Sidebar (Exact P18 Shell, Analytics Active) -->
+    <aside id="admin-sidebar" aria-label="Admin navigation" class="hidden lg:flex lg:flex-col w-60 shrink-0 bg-surface border-r border-outline-variant min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="h-16 px-4 border-b border-outline-variant flex items-center justify-between gap-2">
+        <a href="/manage/" class="inline-flex items-center gap-2.5 overflow-hidden">
+          <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgYXJpYS1oaWRkZW49InRydWUiPgogIDxwYXRoIGQ9Ik0xMCAyNi41VjI5QzEwIDI5LjgyODQgMTAuNjcxNiAzMC41IDExLjUgMzAuNUgyNC41QzI1LjMyODQgMzAuNSAyNiAyOS44Mjg0IDI2IDI5VjI2LjUiIHN0cm9rZT0iIzM1NDYxOSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik05LjUgMjYuNUgyNi41QzI3LjIgMjYuNSAyNy44IDI1LjkgMjcuOCAyNS4yVjIyLjhDMjkuOSAyMi4xIDMxLjUgMjAuMSAzMS41IDE3LjdDMzEuNSAxNC44IDI5LjIgMTIuNSAyNi4zIDEyLjVDMjUuOSAxMi41IDI1LjUgMTIuNSAyNS4xIDEyLjZDMjQuMiA5LjQgMjEuNCA3IDE4IDdDMTQuNiA3IDExLjggOS40IDEwLjkgMTIuNkMxMC41IDEyLjUgMTAuMSAxMi41IDkuNyAxMi41QzYuOCAxMi41IDQuNSAxNC44IDQuNSAxNy43QzQuNSAyMC4xIDYuMSAyMi4xIDguMiAyMi44VjI1LjJDOC4yIDI1LjkgOC44IDI2LjUgOS41IDI2LjVaIiBzdHJva2U9IiMzNTQ2MTkiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cGF0aCBkPSJNMTQgMjEuNVYyMy41TTE4IDIwLjVWMjMuNU0yMiAyMS41VjIzLjUiIHN0cm9rZT0iIzc3ODQyRCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==" alt="CraveHub Logo" class="w-7 h-7 shrink-0">
+          <span class="sidebar-label font-title text-title-md text-on-surface whitespace-nowrap" data-design-text-token="title-md">CraveHub Admin</span>
+        </a>
+        <button id="sidebar-collapse-btn" type="button" aria-label="Collapse sidebar" class="w-8 h-8 rounded-md flex items-center justify-center text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">dock_to_left</span>
+        </button>
+      </div>
+
+      <nav class="flex-1 p-3 flex flex-col gap-5 overflow-y-auto">
+        <div class="flex flex-col gap-1">
+          <span class="sidebar-label px-3 py-1 font-label text-label-sm uppercase tracking-widest text-on-surface-variant" data-design-text-token="label-sm">Insights</span>
+          <a href="/manage/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">dashboard</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Overview</span>
+          </a>
+          <a href="/manage/analytics/" aria-current="page" class="flex items-center gap-3 px-3 py-2 rounded-md bg-surface-container text-primary font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">monitoring</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Analytics</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <span class="sidebar-label px-3 py-1 font-label text-label-sm uppercase tracking-widest text-on-surface-variant" data-design-text-token="label-sm">Catalog</span>
+          <a href="/manage/restaurants/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">storefront</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Restaurants</span>
+          </a>
+          <a href="/manage/cuisines/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">restaurant</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Cuisines</span>
+          </a>
+          <a href="/manage/categories/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">category</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Categories</span>
+          </a>
+          <a href="/manage/foods/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">lunch_dining</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Foods</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <span class="sidebar-label px-3 py-1 font-label text-label-sm uppercase tracking-widest text-on-surface-variant" data-design-text-token="label-sm">Operations</span>
+          <a href="/manage/orders/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">receipt_long</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Orders</span>
+          </a>
+          <a href="/manage/customers/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">group</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Customers</span>
+          </a>
+          <a href="/manage/inquiries/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">mail</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Inquiries</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <span class="sidebar-label px-3 py-1 font-label text-label-sm uppercase tracking-widest text-on-surface-variant" data-design-text-token="label-sm">Content</span>
+          <a href="/manage/promotions/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">local_offer</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Promotions</span>
+          </a>
+          <a href="/manage/content/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">article</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Content</span>
+          </a>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- Mobile Slide-Out Drawer -->
+    <div id="mobile-drawer" class="hidden fixed inset-0 z-50 lg:hidden flex">
+      <div id="drawer-backdrop" class="fixed inset-0 bg-on-surface/30"></div>
+      <aside class="relative w-64 max-w-xs bg-surface border-r border-outline-variant min-h-[1024px] flex flex-col z-10" data-stitch-vh="min-h-[1024px]===min-h-screen">
+        <div class="h-16 px-4 border-b border-outline-variant flex items-center justify-between">
+          <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">CraveHub Admin</span>
+          <button id="drawer-close-btn" type="button" aria-label="Close navigation" class="w-8 h-8 rounded-md flex items-center justify-center text-on-surface-variant hover:text-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <nav class="p-3 flex flex-col gap-2">
+          <a href="/manage/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Overview</a>
+          <a href="/manage/analytics/" class="px-3 py-2 rounded-md bg-surface-container text-primary font-label text-label-md" data-design-text-token="label-md">Analytics</a>
+          <a href="/manage/restaurants/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Restaurants</a>
+          <a href="/manage/cuisines/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Cuisines</a>
+          <a href="/manage/categories/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Categories</a>
+          <a href="/manage/foods/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Foods</a>
+          <a href="/manage/orders/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Orders</a>
+          <a href="/manage/customers/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Customers</a>
+          <a href="/manage/inquiries/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Inquiries</a>
+          <a href="/manage/promotions/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Promotions</a>
+          <a href="/manage/content/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Content</a>
+        </nav>
+      </aside>
+    </div>
+
+    <!-- Right Workspace Column -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Slim Topbar -->
+      <header class="h-16 bg-surface-container-lowest border-b border-outline-variant px-gutter-md md:px-gutter-lg lg:px-gutter-xl flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <button id="mobile-menu-btn" type="button" aria-label="Open admin navigation" class="lg:hidden w-9 h-9 rounded-md border border-outline-variant flex items-center justify-center text-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+          <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">
+            CraveHub Administration / Insights / Analytics
+          </span>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-full bg-surface-container text-primary font-label text-label-md flex items-center justify-center" data-design-text-token="label-md">AT</span>
+            <div class="hidden sm:flex flex-col">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Amina Tariq</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Operations Admin</span>
+            </div>
+          </div>
+          <a href="/manage/login/" class="inline-flex items-center gap-1.5 rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-md text-on-surface hover:bg-surface-container-low">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+            <span data-design-text-token="label-md">Logout</span>
+          </a>
+        </div>
+      </header>
+
+      <!-- Analytics Workspace -->
+      <main class="flex-1 p-gutter-md md:p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg">
+
+        <!-- 1. Header & Date Range Filter (No CSV, Print, or Download Controls) -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-1">
+            <h1 class="font-title text-headline-lg-mobile lg:text-headline-md text-on-surface" data-design-text-token="headline-md">
+              Analytics
+            </h1>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              Illustrative Cash on Delivery performance, order status distribution, and kitchen comparisons.
+            </p>
+          </div>
+
+          <div class="flex items-center gap-3 self-start md:self-auto shrink-0">
+            <label for="analytics-range" class="font-label text-label-md text-on-surface-variant shrink-0" data-design-text-token="label-md">Date Range</label>
+            <select id="analytics-range" class="rounded-md border border-outline-variant bg-surface-container-lowest px-3 py-2 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+              <option value="30d" selected>Last 30 Days (Sample)</option>
+              <option value="7d">Last 7 Days (Sample)</option>
+              <option value="90d">Last 90 Days (Sample)</option>
+              <option value="empty">Custom Range (No Data)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Populated Analytics Content -->
+        <div id="analytics-content" class="flex flex-col gap-gutter-lg">
+
+          <!-- Summary Comparison Metrics -->
+          <section aria-label="Confirmed COD summary" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+            <div class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-md flex flex-col gap-1.5">
+              <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Confirmed COD Revenue</span>
+              <span id="metric-revenue" class="font-title text-title-lg text-primary tabular-nums" data-design-text-token="title-lg">Rs. 482,400</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Illustrative settled COD</span>
+            </div>
+            <div class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-md flex flex-col gap-1.5">
+              <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Total Orders</span>
+              <span id="metric-orders" class="font-title text-title-lg text-on-surface tabular-nums" data-design-text-token="title-lg">312</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">248 delivered · 10 cancelled</span>
+            </div>
+            <div class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-md flex flex-col gap-1.5">
+              <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Average COD Order</span>
+              <span id="metric-aov" class="font-title text-title-lg text-on-surface tabular-nums" data-design-text-token="title-lg">Rs. 1,945</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Includes delivery fee</span>
+            </div>
+            <div class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-md flex flex-col gap-1.5">
+              <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Completion Rate</span>
+              <span id="metric-completion" class="font-title text-title-lg text-success tabular-nums" data-design-text-token="title-lg">79.5%</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Delivered vs. total placed</span>
+            </div>
+          </section>
+
+          <!-- 2. Revenue Trend & Status Breakdown Charts (with Accessible Table Toggles) -->
+          <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
+
+            <!-- Confirmed COD Revenue Trend -->
+            <div class="lg:col-span-7 bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-outline-variant">
+                <div>
+                  <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Confirmed COD Revenue Trend (PKR)</h2>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Weekly illustrative COD collection totals</span>
+                </div>
+                <button type="button" id="toggle-revenue-table" class="rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-md text-on-surface hover:bg-surface-container-low">
+                  <span data-design-text-token="label-md">View as table</span>
+                </button>
+              </div>
+
+              <!-- Calm Green Bar Comparison -->
+              <div id="revenue-chart-panel" class="grid grid-cols-4 gap-4 items-end h-56 pt-4">
+                <div class="flex flex-col items-center gap-2 h-full justify-end">
+                  <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">Rs. 98,400</span>
+                  <div class="w-full bg-surface-container rounded-sm h-32 flex items-end overflow-hidden"><div class="w-full bg-primary h-24 rounded-sm"></div></div>
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Week 1</span>
+                </div>
+                <div class="flex flex-col items-center gap-2 h-full justify-end">
+                  <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">Rs. 114,200</span>
+                  <div class="w-full bg-surface-container rounded-sm h-36 flex items-end overflow-hidden"><div class="w-full bg-primary h-28 rounded-sm"></div></div>
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Week 2</span>
+                </div>
+                <div class="flex flex-col items-center gap-2 h-full justify-end">
+                  <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">Rs. 128,600</span>
+                  <div class="w-full bg-surface-container rounded-sm h-40 flex items-end overflow-hidden"><div class="w-full bg-primary h-32 rounded-sm"></div></div>
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Week 3</span>
+                </div>
+                <div class="flex flex-col items-center gap-2 h-full justify-end">
+                  <span class="font-label text-label-sm text-on-surface-variant tabular-nums" data-design-text-token="label-sm">Rs. 141,200</span>
+                  <div class="w-full bg-surface-container rounded-sm h-44 flex items-end overflow-hidden"><div class="w-full bg-primary h-40 rounded-sm"></div></div>
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Week 4</span>
+                </div>
+              </div>
+
+              <!-- Accessible Data Table Alternative (hidden by default) -->
+              <div id="revenue-table-panel" class="hidden overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                  <thead>
+                    <tr class="border-b border-outline-variant text-on-surface-variant font-label text-label-sm">
+                      <th class="py-2 pr-4 font-semibold" data-design-text-token="label-sm">Period</th>
+                      <th class="py-2 pr-4 font-semibold text-right" data-design-text-token="label-sm">Orders</th>
+                      <th class="py-2 font-semibold text-right" data-design-text-token="label-sm">Confirmed COD (PKR)</th>
+                    </tr>
+                  </thead>
+                  <tbody class="font-body text-body-sm text-on-surface divide-y divide-outline-variant tabular-nums">
+                    <tr><td class="py-2.5 pr-4">Week 1</td><td class="py-2.5 pr-4 text-right">64</td><td class="py-2.5 text-right">Rs. 98,400</td></tr>
+                    <tr><td class="py-2.5 pr-4">Week 2</td><td class="py-2.5 pr-4 text-right">74</td><td class="py-2.5 text-right">Rs. 114,200</td></tr>
+                    <tr><td class="py-2.5 pr-4">Week 3</td><td class="py-2.5 pr-4 text-right">82</td><td class="py-2.5 text-right">Rs. 128,600</td></tr>
+                    <tr><td class="py-2.5 pr-4">Week 4</td><td class="py-2.5 pr-4 text-right">92</td><td class="py-2.5 text-right">Rs. 141,200</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Order Status Breakdown -->
+            <div class="lg:col-span-5 bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-outline-variant">
+                <div>
+                  <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Order Status Breakdown</h2>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">312 illustrative orders</span>
+                </div>
+                <button type="button" id="toggle-status-table" class="rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-md text-on-surface hover:bg-surface-container-low">
+                  <span data-design-text-token="label-md">View as table</span>
+                </button>
+              </div>
+
+              <div id="status-chart-panel" class="flex flex-col gap-3.5 pt-2">
+                <div class="flex flex-col gap-1">
+                  <div class="flex justify-between font-label text-label-md"><span data-design-text-token="label-md">Delivered</span><span class="tabular-nums text-on-surface-variant" data-design-text-token="label-md">248 (79%)</span></div>
+                  <div class="w-full h-2.5 rounded-full bg-surface-container overflow-hidden"><div class="h-full bg-primary w-4/5 rounded-full"></div></div>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <div class="flex justify-between font-label text-label-md"><span data-design-text-token="label-md">Preparing</span><span class="tabular-nums text-on-surface-variant" data-design-text-token="label-md">24 (8%)</span></div>
+                  <div class="w-full h-2.5 rounded-full bg-surface-container overflow-hidden"><div class="h-full bg-olive w-1/6 rounded-full"></div></div>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <div class="flex justify-between font-label text-label-md"><span data-design-text-token="label-md">Confirmed</span><span class="tabular-nums text-on-surface-variant" data-design-text-token="label-md">18 (6%)</span></div>
+                  <div class="w-full h-2.5 rounded-full bg-surface-container overflow-hidden"><div class="h-full bg-olive w-1/12 rounded-full"></div></div>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <div class="flex justify-between font-label text-label-md"><span data-design-text-token="label-md">Placed</span><span class="tabular-nums text-on-surface-variant" data-design-text-token="label-md">12 (4%)</span></div>
+                  <div class="w-full h-2.5 rounded-full bg-surface-container overflow-hidden"><div class="h-full bg-on-surface-variant w-1/12 rounded-full"></div></div>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <div class="flex justify-between font-label text-label-md"><span data-design-text-token="label-md">Cancelled</span><span class="tabular-nums text-on-surface-variant" data-design-text-token="label-md">10 (3%)</span></div>
+                  <div class="w-full h-2.5 rounded-full bg-surface-container overflow-hidden"><div class="h-full bg-error w-1/12 rounded-full"></div></div>
+                </div>
+              </div>
+
+              <!-- Status Data-Table Alternative (hidden by default) -->
+              <div id="status-table-panel" class="hidden overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                  <thead>
+                    <tr class="border-b border-outline-variant text-on-surface-variant font-label text-label-sm">
+                      <th class="py-2 pr-4 font-semibold" data-design-text-token="label-sm">Status</th>
+                      <th class="py-2 pr-4 font-semibold text-right" data-design-text-token="label-sm">Orders</th>
+                      <th class="py-2 font-semibold text-right" data-design-text-token="label-sm">Share</th>
+                    </tr>
+                  </thead>
+                  <tbody class="font-body text-body-sm text-on-surface divide-y divide-outline-variant tabular-nums">
+                    <tr><td class="py-2 pr-4">Delivered</td><td class="py-2 pr-4 text-right">248</td><td class="py-2 text-right">79%</td></tr>
+                    <tr><td class="py-2 pr-4">Preparing</td><td class="py-2 pr-4 text-right">24</td><td class="py-2 text-right">8%</td></tr>
+                    <tr><td class="py-2 pr-4">Confirmed</td><td class="py-2 pr-4 text-right">18</td><td class="py-2 text-right">6%</td></tr>
+                    <tr><td class="py-2 pr-4">Placed</td><td class="py-2 pr-4 text-right">12</td><td class="py-2 text-right">4%</td></tr>
+                    <tr><td class="py-2 pr-4">Cancelled</td><td class="py-2 pr-4 text-right">10</td><td class="py-2 text-right">3%</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+          </section>
+
+          <!-- 3 & 4. Popular Food Items & Top Restaurants (Readable Comparison Tables) -->
+          <section class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg">
+
+            <!-- Popular Food Items -->
+            <div class="bg-surface-container-lowest rounded-md border border-outline-variant overflow-hidden">
+              <div class="p-gutter-md border-b border-outline-variant flex items-center justify-between">
+                <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Popular Food Items</h2>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">By order volume</span>
+              </div>
+              <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                  <thead>
+                    <tr class="border-b border-outline-variant bg-surface-container-low font-label text-label-sm text-on-surface-variant">
+                      <th class="py-3 px-3 font-semibold" data-design-text-token="label-sm">Dish &amp; Kitchen</th>
+                      <th class="py-3 px-3 font-semibold text-right" data-design-text-token="label-sm">Orders</th>
+                      <th class="py-3 px-3 font-semibold text-right" data-design-text-token="label-sm">COD Revenue</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-outline-variant font-body text-body-md text-on-surface tabular-nums">
+                    <tr>
+                      <td class="py-3 px-3">
+                        <div class="flex flex-col">
+                          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Classic Smash Burger</span>
+                          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Burger Point</span>
+                        </div>
+                      </td>
+                      <td class="py-3 px-3 text-right" data-design-text-token="body-md">86</td>
+                      <td class="py-3 px-3 text-right font-label text-label-md" data-design-text-token="label-md">Rs. 111,800</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3 px-3">
+                        <div class="flex flex-col">
+                          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Chicken Dum Biryani</span>
+                          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Biryani House</span>
+                        </div>
+                      </td>
+                      <td class="py-3 px-3 text-right" data-design-text-token="body-md">74</td>
+                      <td class="py-3 px-3 text-right font-label text-label-md" data-design-text-token="label-md">Rs. 103,600</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3 px-3">
+                        <div class="flex flex-col">
+                          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Margherita Sourdough</span>
+                          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Pizza Square</span>
+                        </div>
+                      </td>
+                      <td class="py-3 px-3 text-right" data-design-text-token="body-md">52</td>
+                      <td class="py-3 px-3 text-right font-label text-label-md" data-design-text-token="label-md">Rs. 101,400</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3 px-3">
+                        <div class="flex flex-col">
+                          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Mutton Karahi (Half)</span>
+                          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Saffron Grill</span>
+                        </div>
+                      </td>
+                      <td class="py-3 px-3 text-right" data-design-text-token="body-md">38</td>
+                      <td class="py-3 px-3 text-right font-label text-label-md" data-design-text-token="label-md">Rs. 100,700</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Top Restaurants -->
+            <div class="bg-surface-container-lowest rounded-md border border-outline-variant overflow-hidden">
+              <div class="p-gutter-md border-b border-outline-variant flex items-center justify-between">
+                <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Top Restaurants</h2>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">By confirmed COD</span>
+              </div>
+              <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                  <thead>
+                    <tr class="border-b border-outline-variant bg-surface-container-low font-label text-label-sm text-on-surface-variant">
+                      <th class="py-3 px-3 font-semibold" data-design-text-token="label-sm">Restaurant &amp; Cuisine</th>
+                      <th class="py-3 px-3 font-semibold text-right" data-design-text-token="label-sm">Orders</th>
+                      <th class="py-3 px-3 font-semibold text-right" data-design-text-token="label-sm">COD Revenue</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-outline-variant font-body text-body-md text-on-surface tabular-nums">
+                    <tr>
+                      <td class="py-3 px-3">
+                        <div class="flex flex-col">
+                          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Burger Point</span>
+                          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Burgers</span>
+                        </div>
+                      </td>
+                      <td class="py-3 px-3 text-right" data-design-text-token="body-md">94</td>
+                      <td class="py-3 px-3 text-right font-label text-label-md" data-design-text-token="label-md">Rs. 142,800</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3 px-3">
+                        <div class="flex flex-col">
+                          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Biryani House</span>
+                          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Pakistani</span>
+                        </div>
+                      </td>
+                      <td class="py-3 px-3 text-right" data-design-text-token="body-md">82</td>
+                      <td class="py-3 px-3 text-right font-label text-label-md" data-design-text-token="label-md">Rs. 126,400</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3 px-3">
+                        <div class="flex flex-col">
+                          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Pizza Square</span>
+                          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Artisan Pizza</span>
+                        </div>
+                      </td>
+                      <td class="py-3 px-3 text-right" data-design-text-token="body-md">64</td>
+                      <td class="py-3 px-3 text-right font-label text-label-md" data-design-text-token="label-md">Rs. 118,200</td>
+                    </tr>
+                    <tr>
+                      <td class="py-3 px-3">
+                        <div class="flex flex-col">
+                          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Saffron Grill</span>
+                          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">BBQ &amp; Grill</span>
+                        </div>
+                      </td>
+                      <td class="py-3 px-3 text-right" data-design-text-token="body-md">44</td>
+                      <td class="py-3 px-3 text-right font-label text-label-md" data-design-text-token="label-md">Rs. 95,000</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+          </section>
+
+        </div>
+
+        <!-- No-Data Empty State (hidden by default; shown when Custom Range No Data selected) -->
+        <section id="analytics-empty-state" aria-label="No analytics data" class="hidden bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col items-center text-center gap-3">
+          <span class="w-12 h-12 rounded-full bg-surface border border-outline-variant flex items-center justify-center text-on-surface-variant">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">monitoring</span>
+          </span>
+          <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">No confirmed COD data in this range</h2>
+          <p class="font-body text-body-md text-on-surface-variant max-w-md" data-design-text-token="body-md">
+            No orders were placed or settled during the selected dates. Choose a broader range to compare revenue and kitchen performance.
+          </p>
+          <button id="reset-range-btn" type="button" class="rounded-md bg-primary text-on-primary px-4 py-2 font-label text-label-md">
+            <span data-design-text-token="label-md">Reset to Last 30 Days</span>
+          </button>
+        </section>
+
+      </main>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const sidebar = document.getElementById('admin-sidebar');
+      const collapseBtn = document.getElementById('sidebar-collapse-btn');
+      if (collapseBtn && sidebar) {
+        collapseBtn.addEventListener('click', () => {
+          const collapsed = sidebar.classList.toggle('w-20');
+          sidebar.classList.toggle('w-60', !collapsed);
+          sidebar.querySelectorAll('.sidebar-label').forEach((el) => el.classList.toggle('hidden', collapsed));
+        });
+      }
+
+      const drawer = document.getElementById('mobile-drawer');
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const closeBtn = document.getElementById('drawer-close-btn');
+      const backdrop = document.getElementById('drawer-backdrop');
+      if (mobileBtn && drawer) mobileBtn.addEventListener('click', () => drawer.classList.remove('hidden'));
+      if (closeBtn && drawer) closeBtn.addEventListener('click', () => drawer.classList.add('hidden'));
+      if (backdrop && drawer) backdrop.addEventListener('click', () => drawer.classList.add('hidden'));
+
+      const toggleRev = document.getElementById('toggle-revenue-table');
+      const revChart = document.getElementById('revenue-chart-panel');
+      const revTable = document.getElementById('revenue-table-panel');
+      toggleRev.addEventListener('click', () => {
+        const showTable = revTable.classList.contains('hidden');
+        revTable.classList.toggle('hidden', !showTable);
+        revChart.classList.toggle('hidden', showTable);
+        toggleRev.querySelector('span').textContent = showTable ? 'View as chart' : 'View as table';
+      });
+
+      const toggleStatus = document.getElementById('toggle-status-table');
+      const statusChart = document.getElementById('status-chart-panel');
+      const statusTable = document.getElementById('status-table-panel');
+      toggleStatus.addEventListener('click', () => {
+        const showTable = statusTable.classList.contains('hidden');
+        statusTable.classList.toggle('hidden', !showTable);
+        statusChart.classList.toggle('hidden', showTable);
+        toggleStatus.querySelector('span').textContent = showTable ? 'View as chart' : 'View as table';
+      });
+
+      const rangeSelect = document.getElementById('analytics-range');
+      const content = document.getElementById('analytics-content');
+      const emptyState = document.getElementById('analytics-empty-state');
+      const resetBtn = document.getElementById('reset-range-btn');
+
+      rangeSelect.addEventListener('change', () => {
+        const isEmpty = rangeSelect.value === 'empty';
+        content.classList.toggle('hidden', isEmpty);
+        emptyState.classList.toggle('hidden', !isEmpty);
+      });
+
+      resetBtn.addEventListener('click', () => {
+        rangeSelect.value = '30d';
+        content.classList.remove('hidden');
+        emptyState.classList.add('hidden');
+      });
+    })();
+  </script>
+
+
+</body></html>

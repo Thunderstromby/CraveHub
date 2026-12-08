@@ -1,0 +1,482 @@
+[
+  {
+    "screen": "cravehub_about_p15",
+    "id": "A29",
+    "filename": "29-wooden-dining-table-set-with-sourdough-pizza-charcoal-grilled-ske.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_addresses_p11",
+    "id": "A25",
+    "filename": "25-empty-ceramic-plate-with-olive-sprig.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_cart_p06",
+    "id": "A22",
+    "filename": "22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_cart_p06",
+    "id": "A10",
+    "filename": "10-double-smashed-beef-cheeseburger-on-brioche.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_cart_p06",
+    "id": "A26",
+    "filename": "26-empty-woven-linen-market-tote-and-ceramic-bowl-with-olive-sprig.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_checkout_p07",
+    "id": "A22",
+    "filename": "22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_checkout_p07",
+    "id": "A10",
+    "filename": "10-double-smashed-beef-cheeseburger-on-brioche.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_content_p27",
+    "id": "A50",
+    "filename": "50-hero-culinary-banner-thumbnail.webp",
+    "count": 2
+  },
+  {
+    "screen": "cravehub_content_p27",
+    "id": "A48",
+    "filename": "48-smash-burger-duo-thumbnail.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_content_p27",
+    "id": "A49",
+    "filename": "49-sourdough-weekender-thumbnail.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_content_p27",
+    "id": "A29",
+    "filename": "29-wooden-dining-table-set-with-sourdough-pizza-charcoal-grilled-ske.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_cuisines_p20",
+    "id": "A36",
+    "filename": "36-burgers-cuisine-thumbnail.webp",
+    "count": 2
+  },
+  {
+    "screen": "cravehub_cuisines_p20",
+    "id": "A37",
+    "filename": "37-pakistani-cuisine-thumbnail.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_cuisines_p20",
+    "id": "A38",
+    "filename": "38-pizza-cuisine-thumbnail.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_cuisines_p20",
+    "id": "A39",
+    "filename": "39-chinese-cuisine-thumbnail.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_cuisines_p20",
+    "id": "A40",
+    "filename": "40-desserts-cuisine-thumbnail.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_customer_login_p08",
+    "id": "A22",
+    "filename": "22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_customer_registration_p09",
+    "id": "A22",
+    "filename": "22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_explore_p02",
+    "id": "A07",
+    "filename": "07-warmly-lit-interior-and-craft-burger-plating-at-burger-point.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_explore_p02",
+    "id": "A08",
+    "filename": "08-wood-fired-brick-oven-and-artisan-pizza-at-pizza-square.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_explore_p02",
+    "id": "A09",
+    "filename": "09-evening-dining-room-with-copper-handi-dishes-at-biryani-house.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_explore_p02",
+    "id": "A14",
+    "filename": "14-copper-karahi-and-tandoor-dining-room-at-karahi-darbar.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_explore_p02",
+    "id": "A15",
+    "filename": "15-contemporary-asian-wok-kitchen-at-wok-republic.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_explore_p02",
+    "id": "A16",
+    "filename": "16-artisan-patisserie-counter-at-sweet-atelier.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_explore_p02",
+    "id": "A02",
+    "filename": "02-artisan-wood-fired-pizza-slice.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_explore_p02",
+    "id": "A04",
+    "filename": "04-copper-bowl-of-saffron-chicken-biryani.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_explore_p02",
+    "id": "A03",
+    "filename": "03-bowl-of-chinese-stir-fry-noodles.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_explore_p02",
+    "id": "A05",
+    "filename": "05-charcoal-grilled-seekh-kabab-skewers.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_explore_p02",
+    "id": "A06",
+    "filename": "06-pistachio-cheesecake-slice.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_explore_p02",
+    "id": "A17",
+    "filename": "17-empty-ceramic-plate-with-olive-leaf-sprig.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_food_details_p04",
+    "id": "A22",
+    "filename": "22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_food_details_p04",
+    "id": "A10",
+    "filename": "10-double-smashed-beef-cheeseburger-on-brioche.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_food_details_p04",
+    "id": "A19",
+    "filename": "19-buttermilk-crispy-chicken-burger.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_food_details_p04",
+    "id": "A20",
+    "filename": "20-rosemary-parmesan-hand-cut-fries.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_food_management_p22",
+    "id": "A22",
+    "filename": "22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+    "count": 2
+  },
+  {
+    "screen": "cravehub_food_management_p22",
+    "id": "A41",
+    "filename": "41-wagyu-truffle-melt-thumbnail.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_food_management_p22",
+    "id": "A42",
+    "filename": "42-crispy-herb-chicken-thumbnail.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_food_management_p22",
+    "id": "A43",
+    "filename": "43-truffle-herb-fries-thumbnail.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_food_management_p22",
+    "id": "A44",
+    "filename": "44-roasted-pistachio-shake-thumbnail.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_food_management_p22",
+    "id": "A45",
+    "filename": "45-chicken-dum-biryani-thumbnail.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_food_management_p22",
+    "id": "A46",
+    "filename": "46-sourdough-margherita-thumbnail.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_food_management_p22",
+    "id": "A47",
+    "filename": "47-charcoal-seekh-platter-thumbnail.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_home_p01",
+    "id": "A01",
+    "filename": "01-exploded-gourmet-sesame-seed-cheeseburger-floating-above-a-stone.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_home_p01",
+    "id": "A02",
+    "filename": "02-artisan-wood-fired-pizza-slice.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_home_p01",
+    "id": "A03",
+    "filename": "03-bowl-of-chinese-stir-fry-noodles.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_home_p01",
+    "id": "A04",
+    "filename": "04-copper-bowl-of-saffron-chicken-biryani.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_home_p01",
+    "id": "A05",
+    "filename": "05-charcoal-grilled-seekh-kabab-skewers.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_home_p01",
+    "id": "A06",
+    "filename": "06-pistachio-cheesecake-slice.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_home_p01",
+    "id": "A07",
+    "filename": "07-warmly-lit-interior-and-craft-burger-plating-at-burger-point.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_home_p01",
+    "id": "A08",
+    "filename": "08-wood-fired-brick-oven-and-artisan-pizza-at-pizza-square.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_home_p01",
+    "id": "A09",
+    "filename": "09-evening-dining-room-with-copper-handi-dishes-at-biryani-house.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_home_p01",
+    "id": "A10",
+    "filename": "10-double-smashed-beef-cheeseburger-on-brioche.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_home_p01",
+    "id": "A11",
+    "filename": "11-saffron-chicken-dum-biryani-in-copper-handi.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_home_p01",
+    "id": "A12",
+    "filename": "12-wood-fired-sourdough-margherita-pizza.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_home_p01",
+    "id": "A13",
+    "filename": "13-pakistani-charcoal-seekh-kabab-and-malai-boti-platter.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_notifications_p14",
+    "id": "A28",
+    "filename": "28-minimalist-ceramic-bell-and-folded-linen-napkin-on-a-warm-ivory-t.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_offers_p05",
+    "id": "A23",
+    "filename": "23-two-gourmet-smash-cheeseburgers-with-hand-cut-fries-from-burger-p.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_offers_p05",
+    "id": "A24",
+    "filename": "24-artisan-wood-fired-sourdough-margherita-pizzas-from-pizza-square.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_offers_p05",
+    "id": "A25",
+    "filename": "25-empty-ceramic-plate-with-olive-sprig.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_order_detail_tracking_p13",
+    "id": "A27",
+    "filename": "27-3d-culinary-illustration-of-a-gourmet-smash-burger-being-prepared.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_order_detail_tracking_p13",
+    "id": "A22",
+    "filename": "22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_order_history_p12",
+    "id": "A22",
+    "filename": "22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_order_history_p12",
+    "id": "A11",
+    "filename": "11-saffron-chicken-dum-biryani-in-copper-handi.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_order_history_p12",
+    "id": "A13",
+    "filename": "13-pakistani-charcoal-seekh-kabab-and-malai-boti-platter.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_order_history_p12",
+    "id": "A12",
+    "filename": "12-wood-fired-sourdough-margherita-pizza.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_order_history_p12",
+    "id": "A26",
+    "filename": "26-empty-woven-linen-market-tote-and-ceramic-bowl-with-olive-sprig.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_promotions_p23",
+    "id": "A48",
+    "filename": "48-smash-burger-duo-thumbnail.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_promotions_p23",
+    "id": "A49",
+    "filename": "49-sourdough-weekender-thumbnail.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_promotions_p23",
+    "id": "A31",
+    "filename": "31-biryani-house-cover-thumbnail.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_restaurant_menu_p03",
+    "id": "A18",
+    "filename": "18-gourmet-smash-burgers-hand-cut-fries-and-herb-aioli-spread-at-bur.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_restaurant_menu_p03",
+    "id": "A10",
+    "filename": "10-double-smashed-beef-cheeseburger-on-brioche.webp",
+    "count": 2
+  },
+  {
+    "screen": "cravehub_restaurant_menu_p03",
+    "id": "A19",
+    "filename": "19-buttermilk-crispy-chicken-burger.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_restaurant_menu_p03",
+    "id": "A20",
+    "filename": "20-rosemary-parmesan-hand-cut-fries.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_restaurant_menu_p03",
+    "id": "A21",
+    "filename": "21-roasted-pistachio-artisanal-shake.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_restaurants_p19",
+    "id": "A30",
+    "filename": "30-burger-point-cover-thumbnail.webp",
+    "count": 2
+  },
+  {
+    "screen": "cravehub_restaurants_p19",
+    "id": "A31",
+    "filename": "31-biryani-house-cover-thumbnail.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_restaurants_p19",
+    "id": "A32",
+    "filename": "32-pizza-square-cover-thumbnail.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_restaurants_p19",
+    "id": "A33",
+    "filename": "33-karahi-darbar-cover-thumbnail.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_restaurants_p19",
+    "id": "A34",
+    "filename": "34-wok-republic-cover-thumbnail.webp",
+    "count": 1
+  },
+  {
+    "screen": "cravehub_restaurants_p19",
+    "id": "A35",
+    "filename": "35-sweet-atelier-cover-thumbnail.webp",
+    "count": 1
+  }
+]

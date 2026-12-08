@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CraveHub — Stitch Preview Index</title>
+  <style>
+    :root {
+      --ivory: #F5EFE5;
+      --forest: #354619;
+      --olive: #77842D;
+      --lime: #C6FF00;
+      --charcoal: #161813;
+      --surface: #FFFFFF;
+      --border: #D4D8C9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 48px 24px 96px;
+      background: var(--ivory);
+      color: var(--charcoal);
+      font-family: Inter, "Segoe UI", system-ui, sans-serif;
+      line-height: 1.6;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 24px; margin-bottom: 40px; }
+    h1 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(2rem, 5vw, 3.25rem);
+      color: var(--forest);
+      margin: 0 0 8px;
+      line-height: 1.1;
+    }
+    .sub { color: #596748; margin: 0; font-size: .95rem; }
+    .badge {
+      display: inline-block;
+      background: var(--lime);
+      color: var(--charcoal);
+      font-size: .75rem;
+      font-weight: 600;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 9999px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      font-family: "Playfair Display", Georgia, serif;
+      color: var(--forest);
+      font-size: 1.75rem;
+      margin: 48px 0 6px;
+    }
+    .hint { color: #596748; font-size: .875rem; margin: 0 0 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+    a.card {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      text-decoration: none;
+      color: var(--charcoal);
+      transition: border-color 150ms ease, transform 150ms ease;
+    }
+    a.card:hover, a.card:focus-visible { border-color: var(--olive); transform: translateY(-1px); outline: none; }
+    a.card:focus-visible { box-shadow: 0 0 0 3px rgba(119,132,45,.35); }
+    .pid {
+      font-size: .75rem;
+      font-weight: 700;
+      color: var(--forest);
+      background: #EFE8DA;
+      border-radius: 6px;
+      padding: 3px 7px;
+      white-space: nowrap;
+    }
+    .pname { font-weight: 500; font-size: .95rem; }
+    footer { margin-top: 64px; border-top: 1px solid var(--border); padding-top: 20px; color: #596748; font-size: .85rem; }
+    code { background: #EFE8DA; padding: 2px 6px; border-radius: 4px; font-size: .85em; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="badge">Localhost preview</span>
+      <h1>CraveHub — Stitch screens</h1>
+      <p class="sub">28 exported screens with all local image references integrated. Original exports are untouched.</p>
+    </header>
+
+    <h2>Customer-facing screens</h2>
+    <p class="hint">P01–P16 · public browsing, cart, checkout and customer account.</p>
+    <div class="grid">
+      <a class="card" href="cravehub_home_p01/code.html"><span class="pid">P01</span><span class="pname">Home</span></a>
+      <a class="card" href="cravehub_explore_p02/code.html"><span class="pid">P02</span><span class="pname">Explore</span></a>
+      <a class="card" href="cravehub_restaurant_menu_p03/code.html"><span class="pid">P03</span><span class="pname">Restaurant menu</span></a>
+      <a class="card" href="cravehub_food_details_p04/code.html"><span class="pid">P04</span><span class="pname">Food details</span></a>
+      <a class="card" href="cravehub_offers_p05/code.html"><span class="pid">P05</span><span class="pname">Offers</span></a>
+      <a class="card" href="cravehub_cart_p06/code.html"><span class="pid">P06</span><span class="pname">Cart</span></a>
+      <a class="card" href="cravehub_checkout_p07/code.html"><span class="pid">P07</span><span class="pname">Checkout</span></a>
+      <a class="card" href="cravehub_customer_login_p08/code.html"><span class="pid">P08</span><span class="pname">Customer login</span></a>
+      <a class="card" href="cravehub_customer_registration_p09/code.html"><span class="pid">P09</span><span class="pname">Customer registration</span></a>
+      <a class="card" href="cravehub_profile_p10/code.html"><span class="pid">P10</span><span class="pname">Profile</span></a>
+      <a class="card" href="cravehub_addresses_p11/code.html"><span class="pid">P11</span><span class="pname">Addresses</span></a>
+      <a class="card" href="cravehub_order_history_p12/code.html"><span class="pid">P12</span><span class="pname">Order history</span></a>
+      <a class="card" href="cravehub_order_detail_tracking_p13/code.html"><span class="pid">P13</span><span class="pname">Order detail and tracking</span></a>
+      <a class="card" href="cravehub_notifications_p14/code.html"><span class="pid">P14</span><span class="pname">Notifications</span></a>
+      <a class="card" href="cravehub_about_p15/code.html"><span class="pid">P15</span><span class="pname">About</span></a>
+      <a class="card" href="cravehub_contact_p16/code.html"><span class="pid">P16</span><span class="pname">Contact</span></a>
+    </div>
+
+    <h2>Administrator screens</h2>
+    <p class="hint">P17–P28 · login, dashboard, catalog, operations, content and insights.</p>
+    <div class="grid">
+      <a class="card" href="cravehub_admin_login_p17/code.html"><span class="pid">P17</span><span class="pname">Admin login</span></a>
+      <a class="card" href="cravehub_admin_overview_p18/code.html"><span class="pid">P18</span><span class="pname">Admin overview</span></a>
+      <a class="card" href="cravehub_restaurants_p19/code.html"><span class="pid">P19</span><span class="pname">Restaurants</span></a>
+      <a class="card" href="cravehub_cuisines_p20/code.html"><span class="pid">P20</span><span class="pname">Cuisines</span></a>
+      <a class="card" href="cravehub_menu_categories_p21/code.html"><span class="pid">P21</span><span class="pname">Menu categories</span></a>
+      <a class="card" href="cravehub_food_management_p22/code.html"><span class="pid">P22</span><span class="pname">Food management</span></a>
+      <a class="card" href="cravehub_promotions_p23/code.html"><span class="pid">P23</span><span class="pname">Promotions</span></a>
+      <a class="card" href="cravehub_order_management_p24/code.html"><span class="pid">P24</span><span class="pname">Order management</span></a>
+      <a class="card" href="cravehub_customers_p25/code.html"><span class="pid">P25</span><span class="pname">Customers</span></a>
+      <a class="card" href="cravehub_analytics_p26/code.html"><span class="pid">P26</span><span class="pname">Analytics</span></a>
+      <a class="card" href="cravehub_content_p27/code.html"><span class="pid">P27</span><span class="pname">Content</span></a>
+      <a class="card" href="cravehub_inquiries_p28/code.html"><span class="pid">P28</span><span class="pname">Inquiries</span></a>
+    </div>
+
+    <footer>
+      Preview root: <code>design/stitch-preview/</code> · Serve locally with
+      <code>python -m http.server 8000 --directory design/stitch-preview</code> (or the Node fallback in the integration report).
+      Screens require network access for the Tailwind CDN and Google Fonts used by the original exports.
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,483 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CraveHub — Notifications</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#354619',
+        'on-primary': '#FFFFFF',
+        'olive': '#77842D',
+        'on-olive': '#131313',
+        'accent': '#C6FF00',
+        'on-accent': '#161813',
+        'surface': '#F5EFE5',
+        'on-surface': '#161813',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFE8DA',
+        'surface-container': '#EAE2D3',
+        'on-surface-variant': '#596748',
+        'outline': '#75786C',
+        'outline-variant': '#D4D8C9',
+        'success': '#2E5A27',
+        'on-success': '#FFFFFF',
+        'warning': '#7A5800',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent selection:text-on-accent">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Shared Customer Navbar -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+      <div class="max-w-[1440px] mx-auto px-gutter-md md:px-gutter-lg lg:px-page-margin h-20 grid grid-cols-2 lg:grid-cols-3 items-center">
+        <!-- Brand Wordmark Left -->
+        <a href="/" class="inline-flex items-center gap-2.5 justify-self-start focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary rounded-sm">
+          <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgYXJpYS1oaWRkZW49InRydWUiPgogIDxwYXRoIGQ9Ik0xMCAyNi41VjI5QzEwIDI5LjgyODQgMTAuNjcxNiAzMC41IDExLjUgMzAuNUgyNC41QzI1LjMyODQgMzAuNSAyNiAyOS44Mjg0IDI2IDI5VjI2LjUiIHN0cm9rZT0iIzM1NDYxOSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik05LjUgMjYuNUgyNi41QzI3LjIgMjYuNSAyNy44IDI1LjkgMjcuOCAyNS4yVjIyLjhDMjkuOSAyMi4xIDMxLjUgMjAuMSAzMS41IDE3LjdDMzEuNSAxNC44IDI5LjIgMTIuNSAyNi4zIDEyLjVDMjUuOSAxMi41IDI1LjUgMTIuNSAyNS4xIDEyLjZDMjQuMiA5LjQgMjEuNCA3IDE4IDdDMTQuNiA3IDExLjggOS40IDEwLjkgMTIuNkMxMC41IDEyLjUgMTAuMSAxMi41IDkuNyAxMi41QzYuOCAxMi41IDQuNSAxNC44IDQuNSAxNy43QzQuNSAyMC4xIDYuMSAyMi4xIDguMiAyMi44VjI1LjJDOC4yIDI1LjkgOC44IDI2LjUgOS41IDI2LjVaIiBzdHJva2U9IiMzNTQ2MTkiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cGF0aCBkPSJNMTQgMjEuNVYyMy41TTE4IDIwLjVWMjMuNU0yMiAyMS41VjIzLjUiIHN0cm9rZT0iIzc3ODQyRCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==" alt="CraveHub Chef Hat Logo" class="w-8 h-8">
+          <span class="font-title text-title-lg tracking-tight">
+            <span class="text-on-surface" data-design-text-token="title-lg">Crave</span><span class="text-on-surface-variant" data-design-text-token="title-lg">Hub</span>
+          </span>
+        </a>
+
+        <!-- Precisely Centered Primary Nav -->
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center justify-center gap-8 justify-self-center">
+          <a href="/" class="py-2 font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="/explore/" class="py-2 font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Explore</span>
+          </a>
+          <a href="/offers/" class="py-2 font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Offers</span>
+          </a>
+        </nav>
+
+        <!-- Right Actions: Bell (Active), Cart, Profile -->
+        <div class="flex items-center gap-3 justify-self-end">
+          <!-- COMPONENT: button-icon -->
+          <a href="/notifications/" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-current="page" aria-label="Order notifications, 2 unread" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-lowest border border-primary text-primary transition-colors duration-state-change ease-state-change hover:bg-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+            <span id="header-bell-dot" class="absolute top-2 right-2.5 w-2 h-2 rounded-full bg-olive" aria-hidden="true"></span>
+          </a>
+
+          <!-- COMPONENT: button-icon -->
+          <a href="/cart/" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Shopping cart, 2 items" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_cart</span>
+            <span class="absolute -top-1 -right-1 min-w-4 h-4 px-1 rounded-full bg-primary text-on-primary font-label text-label-sm flex items-center justify-center tabular-nums" data-design-text-token="label-sm">2</span>
+          </a>
+
+          <!-- COMPONENT: button-secondary -->
+          <a href="/account/" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-5 py-2.5 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span data-design-text-token="label-lg">Profile</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 pb-28 lg:pb-16">
+
+      <!-- Editorial Page Heading + All/Unread Filter & Mark All Read -->
+      <section class="max-w-[1440px] mx-auto px-gutter-md md:px-gutter-lg lg:px-page-margin pt-gutter-xl pb-gutter-lg">
+        <div class="pb-gutter-lg border-b border-outline-variant flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-2">
+            <span class="font-label text-label-sm uppercase tracking-widest text-on-surface-variant" data-design-text-token="label-sm">
+              ORDER UPDATES · INBOX
+            </span>
+            <h1 class="font-headline text-display-md-mobile lg:text-display-md text-on-surface" data-design-text-token="display-md">
+              <span>Your</span>
+              <span class="italic text-olive" data-design-text-token="display-md">Notifications</span>
+            </h1>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-4">
+            <span id="visible-count" class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">
+              2 unread · 5 total
+            </span>
+            <button id="mark-all-read-btn" type="button" class="rounded-full border border-outline-variant bg-surface-container-lowest px-4 py-2 font-label text-label-md text-on-surface hover:bg-surface-container-low transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+              <span data-design-text-token="label-md">Mark all as read</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- All / Unread View Switcher -->
+        <div class="pt-gutter-lg flex items-center gap-3" role="tablist" aria-label="Notification filter">
+          <button id="tab-all" type="button" role="tab" aria-selected="true" class="rounded-full bg-primary text-on-primary px-5 py-2 font-label text-label-md transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span data-design-text-token="label-md">All (5)</span>
+          </button>
+          <button id="tab-unread" type="button" role="tab" aria-selected="false" class="rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface px-5 py-2 font-label text-label-md hover:bg-surface-container-low transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span id="tab-unread-label" data-design-text-token="label-md">Unread (2)</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Compact, Readable Notification Inbox -->
+      <section class="max-w-[1440px] mx-auto px-gutter-md md:px-gutter-lg lg:px-page-margin pb-section">
+        <div id="notifications-list" class="flex flex-col gap-3">
+
+          <!-- 1. Preparing (Unread) -->
+          <article data-unread="true" class="notification-row bg-surface-container-lowest rounded-lg border border-primary p-gutter-md lg:p-gutter-lg shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+            <div class="flex items-start gap-4">
+              <span class="w-10 h-10 rounded-full bg-surface border border-outline-variant text-primary flex items-center justify-center shrink-0 mt-0.5">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">skillet</span>
+              </span>
+              <div class="flex flex-col gap-1">
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <span class="unread-dot w-2 h-2 rounded-full bg-olive" aria-hidden="true"></span>
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Kitchen is preparing your order</span>
+                  <span class="rounded-full bg-surface border border-outline-variant px-2.5 py-0.5 font-label text-label-sm text-primary" data-design-text-token="label-sm">Preparing</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Burger Point has started preparing order CH-1024 (2 × Classic Smash Burger · Cash on Delivery Rs. 1,560).
+                </p>
+                <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">
+                  07 Dec 2026, 7:21 PM
+                </span>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 shrink-0 pl-14 md:pl-0">
+              <button type="button" class="mark-read-btn rounded-full border border-outline-variant px-4 py-2 font-label text-label-md text-on-surface hover:bg-surface-container-low">
+                <span data-design-text-token="label-md">Mark as read</span>
+              </button>
+              <a href="/orders/ch-1024/" class="inline-flex items-center gap-1.5 rounded-full bg-primary text-on-primary px-4 py-2 font-label text-label-md hover:opacity-90">
+                <span data-design-text-token="label-md">View Order CH-1024</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 2. Confirmed (Unread) -->
+          <article data-unread="true" class="notification-row bg-surface-container-lowest rounded-lg border border-primary p-gutter-md lg:p-gutter-lg shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+            <div class="flex items-start gap-4">
+              <span class="w-10 h-10 rounded-full bg-surface border border-outline-variant text-primary flex items-center justify-center shrink-0 mt-0.5">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">check_circle</span>
+              </span>
+              <div class="flex flex-col gap-1">
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <span class="unread-dot w-2 h-2 rounded-full bg-olive" aria-hidden="true"></span>
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Order confirmed by Burger Point</span>
+                  <span class="rounded-full bg-surface border border-outline-variant px-2.5 py-0.5 font-label text-label-sm text-primary" data-design-text-token="label-sm">Confirmed</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Burger Point accepted your Cash on Delivery order CH-1024 for Gulberg III, Lahore.
+                </p>
+                <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">
+                  07 Dec 2026, 7:17 PM
+                </span>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 shrink-0 pl-14 md:pl-0">
+              <button type="button" class="mark-read-btn rounded-full border border-outline-variant px-4 py-2 font-label text-label-md text-on-surface hover:bg-surface-container-low">
+                <span data-design-text-token="label-md">Mark as read</span>
+              </button>
+              <a href="/orders/ch-1024/" class="inline-flex items-center gap-1.5 rounded-full bg-primary text-on-primary px-4 py-2 font-label text-label-md hover:opacity-90">
+                <span data-design-text-token="label-md">View Order CH-1024</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 3. Delivered (Read) -->
+          <article data-unread="false" class="notification-row bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-md lg:p-gutter-lg flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+            <div class="flex items-start gap-4">
+              <span class="w-10 h-10 rounded-full bg-surface border border-outline-variant text-success flex items-center justify-center shrink-0 mt-0.5">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">task_alt</span>
+              </span>
+              <div class="flex flex-col gap-1">
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Order CH-2031 delivered</span>
+                  <span class="rounded-full bg-surface border border-outline-variant px-2.5 py-0.5 font-label text-label-sm text-success" data-design-text-token="label-sm">Delivered</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Your Biryani House order was delivered and Rs. 3,550 was collected in cash.
+                </p>
+                <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">
+                  03 Dec 2026, 9:18 PM
+                </span>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 shrink-0 pl-14 md:pl-0">
+              <a href="/orders/ch-2031/" class="inline-flex items-center gap-1.5 rounded-full border border-outline-variant px-4 py-2 font-label text-label-md text-on-surface hover:bg-surface-container-low">
+                <span data-design-text-token="label-md">View Order CH-2031</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 4. Cancelled (Read) -->
+          <article data-unread="false" class="notification-row bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-md lg:p-gutter-lg flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+            <div class="flex items-start gap-4">
+              <span class="w-10 h-10 rounded-full bg-surface border border-outline-variant text-error flex items-center justify-center shrink-0 mt-0.5">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">cancel</span>
+              </span>
+              <div class="flex flex-col gap-1">
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Order CH-2025 cancelled</span>
+                  <span class="rounded-full bg-surface border border-outline-variant px-2.5 py-0.5 font-label text-label-sm text-error" data-design-text-token="label-sm">Cancelled</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Your Karahi Darbar order was cancelled before kitchen confirmation. No Cash on Delivery payment was collected.
+                </p>
+                <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">
+                  01 Dec 2026, 6:42 PM
+                </span>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 shrink-0 pl-14 md:pl-0">
+              <a href="/orders/ch-2025/" class="inline-flex items-center gap-1.5 rounded-full border border-outline-variant px-4 py-2 font-label text-label-md text-on-surface hover:bg-surface-container-low">
+                <span data-design-text-token="label-md">View Order CH-2025</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 5. Delivered (Read) -->
+          <article data-unread="false" class="notification-row bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-md lg:p-gutter-lg flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+            <div class="flex items-start gap-4">
+              <span class="w-10 h-10 rounded-full bg-surface border border-outline-variant text-success flex items-center justify-center shrink-0 mt-0.5">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">task_alt</span>
+              </span>
+              <div class="flex flex-col gap-1">
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Order CH-2019 delivered</span>
+                  <span class="rounded-full bg-surface border border-outline-variant px-2.5 py-0.5 font-label text-label-sm text-success" data-design-text-token="label-sm">Delivered</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Your Pizza Square order was delivered and Rs. 1,650 was collected in cash.
+                </p>
+                <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">
+                  28 Nov 2026, 2:05 PM
+                </span>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 shrink-0 pl-14 md:pl-0">
+              <a href="/orders/ch-2019/" class="inline-flex items-center gap-1.5 rounded-full border border-outline-variant px-4 py-2 font-label text-label-md text-on-surface hover:bg-surface-container-low">
+                <span data-design-text-token="label-md">View Order CH-2019</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Separate Empty Notifications State (hidden by default; also shown if Unread filter has 0 items) -->
+        <div id="empty-notifications-state" class="hidden max-w-md mx-auto py-16 flex flex-col items-center text-center gap-gutter-md">
+          <img src="../assets/28-minimalist-ceramic-bell-and-folded-linen-napkin-on-a-warm-ivory-t.webp" alt="Minimalist ceramic bell and folded linen napkin on a warm ivory table" data-asset-name="empty-notifications.webp" class="w-64 aspect-[4/3] object-cover rounded-lg border border-outline-variant">
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">All caught up</h2>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+            Order confirmations, kitchen prep updates, and delivery notices will appear here.
+          </p>
+          <a href="/orders/" class="rounded-full bg-primary text-on-primary px-6 py-3 font-label text-label-lg hover:opacity-90">
+            <span data-design-text-token="label-lg">View Order History</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Spacious Ivory Footer (Identical Shared Customer Shell) -->
+    <footer class="bg-surface border-t border-outline-variant py-16">
+      <div class="max-w-[1440px] mx-auto px-gutter-md md:px-gutter-lg lg:px-page-margin flex flex-col gap-12">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-3">
+            <span class="font-headline text-display-md-mobile lg:text-display-lg text-olive tracking-tight" data-design-text-token="display-lg">
+              CraveHub
+            </span>
+            <p class="font-body text-body-md text-on-surface-variant max-w-sm" data-design-text-token="body-md">
+              Curated local kitchens, delivered with care. Cash on Delivery across every order.
+            </p>
+          </div>
+
+          <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-x-8 gap-y-3">
+            <a href="/" class="font-label text-label-lg text-on-surface hover:text-olive transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Home</a>
+            <a href="/explore/" class="font-label text-label-lg text-on-surface hover:text-olive transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Explore</a>
+            <a href="/offers/" class="font-label text-label-lg text-on-surface hover:text-olive transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Offers</a>
+            <a href="#about" class="font-label text-label-lg text-on-surface hover:text-olive transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">About</a>
+            <a href="#contact" class="font-label text-label-lg text-on-surface hover:text-olive transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Contact</a>
+          </nav>
+        </div>
+
+        <div class="pt-8 border-t border-outline-variant flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-body-sm text-on-surface-variant">
+          <span data-design-text-token="body-sm">© 2026 CraveHub. All rights reserved.</span>
+          <span data-design-text-token="body-sm">Cash on Delivery (COD) · All prices in PKR (Rs.)</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Mobile Bottom Navigation (Hidden on Desktop >= 1024px) -->
+    <nav aria-label="Mobile navigation" class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-surface-container-lowest border-t border-outline-variant px-2 py-2 grid grid-cols-5 items-center">
+      <a href="/" class="flex flex-col items-center justify-center gap-1 py-1 text-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Home</span>
+      </a>
+      <a href="/explore/" class="flex flex-col items-center justify-center gap-1 py-1 text-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">explore</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Explore</span>
+      </a>
+      <a href="/cart/" class="flex flex-col items-center justify-center gap-1 py-1 text-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_cart</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Cart</span>
+      </a>
+      <a href="/orders/" class="flex flex-col items-center justify-center gap-1 py-1 text-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">receipt_long</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Orders</span>
+      </a>
+      <a href="/account/" class="flex flex-col items-center justify-center gap-1 py-1 text-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Profile</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      const rows = Array.from(document.querySelectorAll('.notification-row'));
+      const tabAll = document.getElementById('tab-all');
+      const tabUnread = document.getElementById('tab-unread');
+      const tabUnreadLabel = document.getElementById('tab-unread-label');
+      const visibleCount = document.getElementById('visible-count');
+      const emptyState = document.getElementById('empty-notifications-state');
+      const markAllBtn = document.getElementById('mark-all-read-btn');
+      const bellDot = document.getElementById('header-bell-dot');
+      let currentFilter = 'all';
+
+      function syncUI() {
+        const unreadCount = rows.filter((r) => r.dataset.unread === 'true').length;
+        const totalCount = rows.length;
+        visibleCount.textContent = `${unreadCount} unread · ${totalCount} total`;
+        tabUnreadLabel.textContent = `Unread (${unreadCount})`;
+        if (bellDot) bellDot.classList.toggle('hidden', unreadCount === 0);
+
+        let shown = 0;
+        rows.forEach((row) => {
+          const show = currentFilter === 'all' || row.dataset.unread === 'true';
+          row.classList.toggle('hidden', !show);
+          if (show) shown += 1;
+        });
+        emptyState.classList.toggle('hidden', shown > 0);
+      }
+
+      function markRowRead(row) {
+        row.dataset.unread = 'false';
+        row.classList.remove('border-primary', 'shadow-sm');
+        row.classList.add('border-outline-variant');
+        const dot = row.querySelector('.unread-dot');
+        if (dot) dot.classList.add('hidden');
+        const btn = row.querySelector('.mark-read-btn');
+        if (btn) btn.classList.add('hidden');
+      }
+
+      rows.forEach((row) => {
+        const btn = row.querySelector('.mark-read-btn');
+        if (btn) {
+          btn.addEventListener('click', () => {
+            markRowRead(row);
+            syncUI();
+          });
+        }
+      });
+
+      markAllBtn.addEventListener('click', () => {
+        rows.forEach(markRowRead);
+        syncUI();
+      });
+
+      tabAll.addEventListener('click', () => {
+        currentFilter = 'all';
+        tabAll.setAttribute('aria-selected', 'true');
+        tabUnread.setAttribute('aria-selected', 'false');
+        tabAll.className = 'rounded-full bg-primary text-on-primary px-5 py-2 font-label text-label-md transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary';
+        tabUnread.className = 'rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface px-5 py-2 font-label text-label-md hover:bg-surface-container-low transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary';
+        syncUI();
+      });
+
+      tabUnread.addEventListener('click', () => {
+        currentFilter = 'unread';
+        tabUnread.setAttribute('aria-selected', 'true');
+        tabAll.setAttribute('aria-selected', 'false');
+        tabUnread.className = 'rounded-full bg-primary text-on-primary px-5 py-2 font-label text-label-md transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary';
+        tabAll.className = 'rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface px-5 py-2 font-label text-label-md hover:bg-surface-container-low transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary';
+        syncUI();
+      });
+
+      syncUI();
+    })();
+  </script>
+
+
+</body></html>

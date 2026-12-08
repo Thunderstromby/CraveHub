@@ -1,0 +1,465 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CraveHub — Saved Addresses</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#354619',
+        'on-primary': '#FFFFFF',
+        'olive': '#77842D',
+        'on-olive': '#131313',
+        'accent': '#C6FF00',
+        'on-accent': '#161813',
+        'surface': '#F5EFE5',
+        'on-surface': '#161813',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFE8DA',
+        'surface-container': '#EAE2D3',
+        'on-surface-variant': '#596748',
+        'outline': '#75786C',
+        'outline-variant': '#D4D8C9',
+        'success': '#2E5A27',
+        'on-success': '#FFFFFF',
+        'warning': '#7A5800',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent selection:text-on-accent">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Shared Customer Navbar -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+      <div class="max-w-[1440px] mx-auto px-gutter-md md:px-gutter-lg lg:px-page-margin h-20 grid grid-cols-2 lg:grid-cols-3 items-center">
+        <!-- Brand Wordmark Left -->
+        <a href="/" class="inline-flex items-center gap-2.5 justify-self-start focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary rounded-sm">
+          <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgYXJpYS1oaWRkZW49InRydWUiPgogIDxwYXRoIGQ9Ik0xMCAyNi41VjI5QzEwIDI5LjgyODQgMTAuNjcxNiAzMC41IDExLjUgMzAuNUgyNC41QzI1LjMyODQgMzAuNSAyNiAyOS44Mjg0IDI2IDI5VjI2LjUiIHN0cm9rZT0iIzM1NDYxOSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik05LjUgMjYuNUgyNi41QzI3LjIgMjYuNSAyNy44IDI1LjkgMjcuOCAyNS4yVjIyLjhDMjkuOSAyMi4xIDMxLjUgMjAuMSAzMS41IDE3LjdDMzEuNSAxNC44IDI5LjIgMTIuNSAyNi4zIDEyLjVDMjUuOSAxMi41IDI1LjUgMTIuNSAyNS4xIDEyLjZDMjQuMiA5LjQgMjEuNCA3IDE4IDdDMTQuNiA3IDExLjggOS40IDEwLjkgMTIuNkMxMC41IDEyLjUgMTAuMSAxMi41IDkuNyAxMi41QzYuOCAxMi41IDQuNSAxNC44IDQuNSAxNy43QzQuNSAyMC4xIDYuMSAyMi4xIDguMiAyMi44VjI1LjJDOC4yIDI1LjkgOC44IDI2LjUgOS41IDI2LjVaIiBzdHJva2U9IiMzNTQ2MTkiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cGF0aCBkPSJNMTQgMjEuNVYyMy41TTE4IDIwLjVWMjMuNU0yMiAyMS41VjIzLjUiIHN0cm9rZT0iIzc3ODQyRCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==" alt="CraveHub Chef Hat Logo" class="w-8 h-8">
+          <span class="font-title text-title-lg tracking-tight">
+            <span class="text-on-surface" data-design-text-token="title-lg">Crave</span><span class="text-on-surface-variant" data-design-text-token="title-lg">Hub</span>
+          </span>
+        </a>
+
+        <!-- Precisely Centered Primary Nav -->
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center justify-center gap-8 justify-self-center">
+          <a href="/" class="py-2 font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="/explore/" class="py-2 font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Explore</span>
+          </a>
+          <a href="/offers/" class="py-2 font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Offers</span>
+          </a>
+        </nav>
+
+        <!-- Right Actions: Bell, Cart, Profile -->
+        <div class="flex items-center gap-3 justify-self-end">
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Order notifications" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+            <span class="absolute top-2 right-2.5 w-2 h-2 rounded-full bg-olive" aria-hidden="true"></span>
+          </button>
+
+          <!-- COMPONENT: button-icon -->
+          <a href="/cart/" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Shopping cart, 2 items" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_cart</span>
+            <span class="absolute -top-1 -right-1 min-w-4 h-4 px-1 rounded-full bg-primary text-on-primary font-label text-label-sm flex items-center justify-center tabular-nums" data-design-text-token="label-sm">2</span>
+          </a>
+
+          <!-- COMPONENT: button-secondary -->
+          <a href="/account/" aria-current="page" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-5 py-2.5 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span data-design-text-token="label-lg">Profile</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 pb-28 lg:pb-16">
+
+      <!-- Editorial Page Heading & Return Links -->
+      <section class="max-w-[1440px] mx-auto px-gutter-md md:px-gutter-lg lg:px-page-margin pt-gutter-xl pb-gutter-lg">
+        <div class="pb-gutter-lg border-b border-outline-variant flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-2">
+            <div class="flex flex-wrap items-center gap-4">
+              <a href="/account/" class="inline-flex items-center gap-1.5 font-label text-label-md text-on-surface-variant hover:text-on-surface">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+                <span data-design-text-token="label-md">Back to Account</span>
+              </a>
+              <span class="text-outline-variant" aria-hidden="true">·</span>
+              <a href="/checkout/" class="font-label text-label-md text-primary hover:underline">
+                <span data-design-text-token="label-md">Return to Checkout</span>
+              </a>
+            </div>
+            <h1 class="font-headline text-display-md-mobile lg:text-display-md text-on-surface" data-design-text-token="display-md">
+              <span>Saved</span>
+              <span class="italic text-olive" data-design-text-token="display-md">Addresses</span>
+            </h1>
+          </div>
+
+          <button id="add-address-btn" type="button" class="inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-6 py-2.5 font-label text-label-lg hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span data-design-text-token="label-lg">Add Address</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Practical Address Book Workspace (Left Account Nav + Roomy Address Card List) -->
+      <section class="max-w-[1440px] mx-auto px-gutter-md md:px-gutter-lg lg:px-page-margin pb-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-12 items-start">
+
+          <!-- Left Compact Account Navigation (Matches P10) -->
+          <aside class="lg:col-span-3 bg-surface-container-lowest rounded-lg border border-outline-variant p-4 shadow-sm flex flex-col gap-1">
+            <a href="/account/" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md text-on-surface-variant hover:bg-surface hover:text-on-surface font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+              <span data-design-text-token="label-lg">Profile Details</span>
+            </a>
+            <a href="/account/addresses/" aria-current="page" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md bg-surface text-primary font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+              <span data-design-text-token="label-lg">Saved Addresses</span>
+            </a>
+            <a href="#orders" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md text-on-surface-variant hover:bg-surface hover:text-on-surface font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">receipt_long</span>
+              <span data-design-text-token="label-lg">My Orders</span>
+            </a>
+            <a href="#notifications" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md text-on-surface-variant hover:bg-surface hover:text-on-surface font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">notifications</span>
+              <span data-design-text-token="label-lg">Notifications</span>
+            </a>
+
+            <div class="pt-3 mt-3 border-t border-outline-variant">
+              <a href="/login/" class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-md text-error hover:bg-surface font-label text-label-lg">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+                <span data-design-text-token="label-lg">Log Out</span>
+              </a>
+            </div>
+          </aside>
+
+          <!-- Right: Roomy Address Card List -->
+          <div class="lg:col-span-9 flex flex-col gap-gutter-lg">
+
+            <!-- Address 1: Home (Default) -->
+            <article class="bg-surface-container-lowest rounded-lg border border-primary p-gutter-lg shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-lg">
+              <div class="flex items-start gap-4">
+                <div class="w-11 h-11 rounded-full bg-surface border border-outline-variant flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">home</span>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <div class="flex items-center gap-2.5">
+                    <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Home</h2>
+                    <span class="rounded-full bg-primary text-on-primary px-3 py-0.5 font-label text-label-sm" data-design-text-token="label-sm">Default</span>
+                  </div>
+                  <p class="font-body text-body-md text-on-surface" data-design-text-token="body-md">
+                    House 14-B, Street 7, Block K, Gulberg III, Lahore
+                  </p>
+                  <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">
+                    Landmark: Near Liberty Roundabout · +92 300 4128910
+                  </span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-3 shrink-0">
+                <button type="button" class="edit-address-btn rounded-full border border-outline-variant px-4 py-2 font-label text-label-md text-on-surface hover:bg-surface-container-low">
+                  <span data-design-text-token="label-md">Edit</span>
+                </button>
+                <button type="button" class="delete-address-btn rounded-full border border-outline-variant px-4 py-2 font-label text-label-md text-error hover:bg-surface-container-low">
+                  <span data-design-text-token="label-md">Delete</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Address 2: Office -->
+            <article class="bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-lg shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-lg">
+              <div class="flex items-start gap-4">
+                <div class="w-11 h-11 rounded-full bg-surface border border-outline-variant flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-lg text-olive" aria-hidden="true">work</span>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Office</h2>
+                  <p class="font-body text-body-md text-on-surface" data-design-text-token="body-md">
+                    Floor 3, Siddiq Trade Centre, Main Boulevard, Gulberg II, Lahore
+                  </p>
+                  <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">
+                    Landmark: Reception Desk · +92 300 4128910
+                  </span>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-3 shrink-0">
+                <button type="button" class="rounded-full bg-surface border border-outline-variant px-4 py-2 font-label text-label-md text-primary hover:bg-surface-container-low">
+                  <span data-design-text-token="label-md">Set as Default</span>
+                </button>
+                <button type="button" class="edit-address-btn rounded-full border border-outline-variant px-4 py-2 font-label text-label-md text-on-surface hover:bg-surface-container-low">
+                  <span data-design-text-token="label-md">Edit</span>
+                </button>
+                <button type="button" class="delete-address-btn rounded-full border border-outline-variant px-4 py-2 font-label text-label-md text-error hover:bg-surface-container-low">
+                  <span data-design-text-token="label-md">Delete</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Address 3: Other -->
+            <article class="bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-lg shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-lg">
+              <div class="flex items-start gap-4">
+                <div class="w-11 h-11 rounded-full bg-surface border border-outline-variant flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-lg text-on-surface-variant" aria-hidden="true">location_on</span>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Other</h2>
+                  <p class="font-body text-body-md text-on-surface" data-design-text-token="body-md">
+                    Plot 42-C, Lane 5, Phase V, DHA, Lahore
+                  </p>
+                  <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">
+                    Landmark: Opposite Community Park · +92 321 8845120
+                  </span>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-3 shrink-0">
+                <button type="button" class="rounded-full bg-surface border border-outline-variant px-4 py-2 font-label text-label-md text-primary hover:bg-surface-container-low">
+                  <span data-design-text-token="label-md">Set as Default</span>
+                </button>
+                <button type="button" class="edit-address-btn rounded-full border border-outline-variant px-4 py-2 font-label text-label-md text-on-surface hover:bg-surface-container-low">
+                  <span data-design-text-token="label-md">Edit</span>
+                </button>
+                <button type="button" class="delete-address-btn rounded-full border border-outline-variant px-4 py-2 font-label text-label-md text-error hover:bg-surface-container-low">
+                  <span data-design-text-token="label-md">Delete</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Separate Empty Address State (hidden by default) -->
+            <div id="empty-addresses-state" class="hidden bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-xl flex flex-col items-center text-center gap-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCclRbt50_fccr16YItzoDDHSGJSFDL51k-1Rbc5dAoBHNlLihq2cC8fMTO8Zo2hTyMiLuTuT2RWQHQZac2ZDEePkVH5Okj8nNlelGGrRshrwNAcN3xpmeY2W1Q51DdF0GTac2H1Kj99wSENkOGEYWRWNYtuKBINDrP0gSATsn4jLOJ2s09vo1b3co8ITl9yoJgeRbHUwI-QmrlkOE_5EdZxaNnaLueOesWavfF-Ph0utjdelTQ" alt="Empty ceramic plate with olive sprig" class="w-56 aspect-[4/3] object-cover rounded-lg border border-outline-variant">
+              <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">No saved addresses yet</h2>
+              <p class="font-body text-body-md text-on-surface-variant max-w-sm" data-design-text-token="body-md">
+                Add a Home, Office, or Other address for faster Cash on Delivery checkout.
+              </p>
+              <button type="button" onclick="document.getElementById(&#39;address-modal&#39;).classList.remove(&#39;hidden&#39;)" class="rounded-full bg-primary text-on-primary px-6 py-2.5 font-label text-label-lg hover:opacity-90">
+                <span data-design-text-token="label-lg">Add Your First Address</span>
+              </button>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Separate Manual-Address Dialog (No Maps, hidden by default) -->
+    <div id="address-modal" role="dialog" aria-modal="true" aria-labelledby="address-modal-title" class="hidden fixed inset-0 z-50 bg-on-surface/50 flex items-center justify-center p-gutter-md">
+      <div class="bg-surface-container-lowest rounded-lg border border-outline-variant w-full max-w-lg shadow-lg overflow-hidden">
+        <header class="px-gutter-lg py-gutter-md border-b border-outline-variant flex items-center justify-between">
+          <h2 id="address-modal-title" class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Save Delivery Address</h2>
+          <button type="button" onclick="document.getElementById(&#39;address-modal&#39;).classList.add(&#39;hidden&#39;)" aria-label="Close dialog" class="w-9 h-9 rounded-full hover:bg-surface-container-low flex items-center justify-center text-on-surface-variant">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </header>
+
+        <form class="p-gutter-lg flex flex-col gap-gutter-md">
+          <fieldset class="flex flex-col gap-2">
+            <legend class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Address Label</legend>
+            <div class="flex items-center gap-3">
+              <label class="inline-flex items-center gap-2 text-body-md text-on-surface"><input type="radio" name="addr-label" value="Home" checked class="text-primary focus:ring-primary"><span>Home</span></label>
+              <label class="inline-flex items-center gap-2 text-body-md text-on-surface"><input type="radio" name="addr-label" value="Office" class="text-primary focus:ring-primary"><span>Office</span></label>
+              <label class="inline-flex items-center gap-2 text-body-md text-on-surface"><input type="radio" name="addr-label" value="Other" class="text-primary focus:ring-primary"><span>Other</span></label>
+            </div>
+          </fieldset>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="addr-street" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Street Address</label>
+            <input id="addr-street" type="text" placeholder="House / Flat No., Street, Block" required class="rounded-md border border-outline-variant bg-surface text-body-md text-on-surface focus:border-primary focus:ring-primary">
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <div class="flex flex-col gap-1.5">
+              <label for="addr-area" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Area &amp; City</label>
+              <input id="addr-area" type="text" placeholder="e.g. Gulberg III, Lahore" required class="rounded-md border border-outline-variant bg-surface text-body-md text-on-surface focus:border-primary focus:ring-primary">
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <label for="addr-landmark" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Landmark (Optional)</label>
+              <input id="addr-landmark" type="text" placeholder="e.g. Near Liberty Market" class="rounded-md border border-outline-variant bg-surface text-body-md text-on-surface focus:border-primary focus:ring-primary">
+            </div>
+          </div>
+
+          <label class="inline-flex items-center gap-2.5 text-body-sm text-on-surface">
+            <input type="checkbox" class="rounded-sm text-primary focus:ring-primary">
+            <span data-design-text-token="body-sm">Set as my default delivery address</span>
+          </label>
+
+          <div class="pt-gutter-md border-t border-outline-variant flex items-center justify-end gap-3">
+            <button type="button" onclick="document.getElementById(&#39;address-modal&#39;).classList.add(&#39;hidden&#39;)" class="rounded-full border border-outline-variant px-5 py-2 font-label text-label-md text-on-surface hover:bg-surface-container-low">
+              <span data-design-text-token="label-md">Cancel</span>
+            </button>
+            <button type="button" onclick="document.getElementById(&#39;address-modal&#39;).classList.add(&#39;hidden&#39;)" class="rounded-full bg-primary text-on-primary px-6 py-2.5 font-label text-label-lg hover:opacity-90">
+              <span data-design-text-token="label-lg">Save Address</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Separate Delete Confirmation Modal (hidden by default) -->
+    <div id="delete-modal" role="dialog" aria-modal="true" aria-labelledby="delete-modal-title" class="hidden fixed inset-0 z-50 bg-on-surface/50 flex items-center justify-center p-gutter-md">
+      <div class="bg-surface-container-lowest rounded-lg border border-outline-variant w-full max-w-md p-gutter-lg shadow-lg flex flex-col gap-gutter-md">
+        <h2 id="delete-modal-title" class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Delete saved address?</h2>
+        <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+          This address will be removed from your CraveHub address book.
+        </p>
+        <div class="flex items-center justify-end gap-3 pt-2">
+          <button type="button" onclick="document.getElementById(&#39;delete-modal&#39;).classList.add(&#39;hidden&#39;)" class="rounded-full border border-outline-variant px-5 py-2 font-label text-label-md text-on-surface hover:bg-surface-container-low">
+            <span data-design-text-token="label-md">Cancel</span>
+          </button>
+          <button type="button" onclick="document.getElementById(&#39;delete-modal&#39;).classList.add(&#39;hidden&#39;)" class="rounded-full bg-error text-on-error px-5 py-2 font-label text-label-md hover:opacity-90">
+            <span data-design-text-token="label-md">Confirm Delete</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Spacious Ivory Footer (Identical Shared Customer Shell) -->
+    <footer class="bg-surface border-t border-outline-variant py-16">
+      <div class="max-w-[1440px] mx-auto px-gutter-md md:px-gutter-lg lg:px-page-margin flex flex-col gap-12">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-3">
+            <span class="font-headline text-display-md-mobile lg:text-display-lg text-olive tracking-tight" data-design-text-token="display-lg">
+              CraveHub
+            </span>
+            <p class="font-body text-body-md text-on-surface-variant max-w-sm" data-design-text-token="body-md">
+              Curated local kitchens, delivered with care. Cash on Delivery across every order.
+            </p>
+          </div>
+
+          <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-x-8 gap-y-3">
+            <a href="/" class="font-label text-label-lg text-on-surface hover:text-olive transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Home</a>
+            <a href="/explore/" class="font-label text-label-lg text-on-surface hover:text-olive transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Explore</a>
+            <a href="/offers/" class="font-label text-label-lg text-on-surface hover:text-olive transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Offers</a>
+            <a href="#about" class="font-label text-label-lg text-on-surface hover:text-olive transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">About</a>
+            <a href="#contact" class="font-label text-label-lg text-on-surface hover:text-olive transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Contact</a>
+          </nav>
+        </div>
+
+        <div class="pt-8 border-t border-outline-variant flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-body-sm text-on-surface-variant">
+          <span data-design-text-token="body-sm">© 2026 CraveHub. All rights reserved.</span>
+          <span data-design-text-token="body-sm">Cash on Delivery (COD) · All prices in PKR (Rs.)</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Mobile Bottom Navigation (Hidden on Desktop >= 1024px) -->
+    <nav aria-label="Mobile navigation" class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-surface-container-lowest border-t border-outline-variant px-2 py-2 grid grid-cols-5 items-center">
+      <a href="/" class="flex flex-col items-center justify-center gap-1 py-1 text-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Home</span>
+      </a>
+      <a href="/explore/" class="flex flex-col items-center justify-center gap-1 py-1 text-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">explore</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Explore</span>
+      </a>
+      <a href="/cart/" class="flex flex-col items-center justify-center gap-1 py-1 text-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_cart</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Cart</span>
+      </a>
+      <a href="#orders" class="flex flex-col items-center justify-center gap-1 py-1 text-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">receipt_long</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Orders</span>
+      </a>
+      <a href="/account/" aria-current="page" class="flex flex-col items-center justify-center gap-1 py-1 text-primary">
+        <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">person</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Profile</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      const addressModal = document.getElementById('address-modal');
+      const deleteModal = document.getElementById('delete-modal');
+
+      document.getElementById('add-address-btn').addEventListener('click', () => {
+        addressModal.classList.remove('hidden');
+      });
+      document.querySelectorAll('.edit-address-btn').forEach((btn) => {
+        btn.addEventListener('click', () => addressModal.classList.remove('hidden'));
+      });
+      document.querySelectorAll('.delete-address-btn').forEach((btn) => {
+        btn.addEventListener('click', () => deleteModal.classList.remove('hidden'));
+      });
+    })();
+  </script>
+
+
+</body></html>

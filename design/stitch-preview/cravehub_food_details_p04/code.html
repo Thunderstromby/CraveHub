@@ -1,0 +1,464 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CraveHub — Classic Smash Burger</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#354619',
+        'on-primary': '#FFFFFF',
+        'olive': '#77842D',
+        'on-olive': '#131313',
+        'accent': '#C6FF00',
+        'on-accent': '#161813',
+        'surface': '#F5EFE5',
+        'on-surface': '#161813',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFE8DA',
+        'surface-container': '#EAE2D3',
+        'on-surface-variant': '#596748',
+        'outline': '#75786C',
+        'outline-variant': '#D4D8C9',
+        'success': '#2E5A27',
+        'on-success': '#FFFFFF',
+        'warning': '#7A5800',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent selection:text-on-accent">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Shared Customer Navbar -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+      <div class="max-w-[1440px] mx-auto px-gutter-md md:px-gutter-lg lg:px-page-margin h-20 grid grid-cols-2 lg:grid-cols-3 items-center">
+        <!-- Brand Wordmark Left -->
+        <a href="/" class="inline-flex items-center gap-2.5 justify-self-start focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary rounded-sm">
+          <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgYXJpYS1oaWRkZW49InRydWUiPgogIDxwYXRoIGQ9Ik0xMCAyNi41VjI5QzEwIDI5LjgyODQgMTAuNjcxNiAzMC41IDExLjUgMzAuNUgyNC41QzI1LjMyODQgMzAuNSAyNiAyOS44Mjg0IDI2IDI5VjI2LjUiIHN0cm9rZT0iIzM1NDYxOSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik05LjUgMjYuNUgyNi41QzI3LjIgMjYuNSAyNy44IDI1LjkgMjcuOCAyNS4yVjIyLjhDMjkuOSAyMi4xIDMxLjUgMjAuMSAzMS41IDE3LjdDMzEuNSAxNC44IDI5LjIgMTIuNSAyNi4zIDEyLjVDMjUuOSAxMi41IDI1LjUgMTIuNSAyNS4xIDEyLjZDMjQuMiA5LjQgMjEuNCA3IDE4IDdDMTQuNiA3IDExLjggOS40IDEwLjkgMTIuNkMxMC41IDEyLjUgMTAuMSAxMi41IDkuNyAxMi41QzYuOCAxMi41IDQuNSAxNC44IDQuNSAxNy43QzQuNSAyMC4xIDYuMSAyMi4xIDguMiAyMi44VjI1LjJDOC4yIDI1LjkgOC44IDI2LjUgOS41IDI2LjVaIiBzdHJva2U9IiMzNTQ2MTkiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cGF0aCBkPSJNMTQgMjEuNVYyMy41TTE4IDIwLjVWMjMuNU0yMiAyMS41VjIzLjUiIHN0cm9rZT0iIzc3ODQyRCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==" alt="CraveHub Chef Hat Logo" class="w-8 h-8">
+          <span class="font-title text-title-lg tracking-tight">
+            <span class="text-on-surface" data-design-text-token="title-lg">Crave</span><span class="text-on-surface-variant" data-design-text-token="title-lg">Hub</span>
+          </span>
+        </a>
+
+        <!-- Precisely Centered Primary Nav -->
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center justify-center gap-8 justify-self-center">
+          <a href="/" class="py-2 font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="/explore/" aria-current="page" class="relative py-2 font-label text-label-lg text-on-surface border-b-2 border-olive">
+            <span data-design-text-token="label-lg">Explore</span>
+          </a>
+          <a href="#offers" class="py-2 font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Offers</span>
+          </a>
+        </nav>
+
+        <!-- Right Actions: Bell, Cart, Sign In -->
+        <div class="flex items-center gap-3 justify-self-end">
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Order notifications" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+            <span class="absolute top-2 right-2.5 w-2 h-2 rounded-full bg-olive" aria-hidden="true"></span>
+          </button>
+
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Shopping cart, 3 items" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_cart</span>
+            <span class="absolute -top-1 -right-1 min-w-4 h-4 px-1 rounded-full bg-primary text-on-primary font-label text-label-sm flex items-center justify-center tabular-nums" data-design-text-token="label-sm">3</span>
+          </button>
+
+          <!-- COMPONENT: button-secondary -->
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-5 py-2.5 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span data-design-text-token="label-lg">Sign In</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 pb-28 lg:pb-16">
+
+      <!-- 1. Breadcrumb / Back Link -->
+      <section class="max-w-[1440px] mx-auto px-gutter-md md:px-gutter-lg lg:px-page-margin pt-gutter-lg">
+        <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-label-md text-on-surface-variant">
+          <a href="/restaurants/burger-point/" class="inline-flex items-center gap-1.5 font-label text-label-md text-on-surface-variant hover:text-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary rounded-sm">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-md">Back to Burger Point</span>
+          </a>
+          <span aria-hidden="true">/</span>
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Classic Smash Burger</span>
+        </nav>
+      </section>
+
+      <!-- 2–5. Split Editorial Product Detail (Left Photo on Quiet Ivory, Right Customization Form) -->
+      <section class="max-w-[1440px] mx-auto px-gutter-md md:px-gutter-lg lg:px-page-margin pt-gutter-lg pb-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-12 items-start">
+
+          <!-- Left: Large Realistic Food Photograph -->
+          <div class="lg:col-span-6 lg:sticky lg:top-28">
+            <div class="rounded-lg overflow-hidden bg-surface-container-low border border-outline-variant shadow-sm">
+              <img src="../assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp" alt="Classic Smash Burger with double seared beef patties, melted cheddar, crisp lettuce, tomato, and house sauce on toasted brioche" data-asset-name="classic-smash-burger.webp" class="w-full aspect-[4/3] object-cover block">
+            </div>
+          </div>
+
+          <!-- Right: Readable Customization Form -->
+          <div class="lg:col-span-6 bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-lg lg:p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+
+            <!-- Name / Description / Base Price -->
+            <div class="flex flex-col gap-2 pb-gutter-md border-b border-outline-variant">
+              <div class="flex items-center justify-between gap-3">
+                <span class="font-label text-label-sm uppercase tracking-widest text-on-surface-variant" data-design-text-token="label-sm">
+                  BURGER POINT · SMASH BURGERS
+                </span>
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-surface-container-low border border-outline-variant px-3 py-1 font-label text-label-md text-success">
+                  <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+                  <span data-design-text-token="label-md">Available</span>
+                </span>
+              </div>
+
+              <h1 class="font-headline text-display-md-mobile lg:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+                Classic Smash Burger
+              </h1>
+
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Two thin-pressed seared beef patties, melted aged cheddar, crisp butter lettuce, vine-ripened tomato, and house burger sauce on a toasted brioche bun.
+              </p>
+
+              <div class="pt-2 flex items-baseline gap-3">
+                <span id="live-unit-price" class="font-headline text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">Rs. 1,150</span>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Cash on Delivery · Rs. 100 kitchen delivery fee</span>
+              </div>
+            </div>
+
+            <!-- Variant Selection: Small / Medium / Large -->
+            <fieldset class="flex flex-col gap-2.5">
+              <legend class="font-label text-label-lg text-on-surface mb-1" data-design-text-token="label-lg">Size (Required)</legend>
+
+              <label class="flex items-center justify-between p-3.5 rounded-md border border-outline-variant bg-surface cursor-pointer hover:bg-surface-container-low transition-colors duration-state-change ease-state-change">
+                <span class="inline-flex items-center gap-3 text-body-md text-on-surface">
+                  <input type="radio" name="burger-size" value="950" class="text-primary focus:ring-primary">
+                  <span data-design-text-token="body-md">Small (Single Patty)</span>
+                </span>
+                <span class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">Rs. 950</span>
+              </label>
+
+              <label class="flex items-center justify-between p-3.5 rounded-md border border-primary bg-surface cursor-pointer">
+                <span class="inline-flex items-center gap-3 text-body-md text-on-surface">
+                  <input type="radio" name="burger-size" value="1150" checked class="text-primary focus:ring-primary">
+                  <span data-design-text-token="body-md">Medium (Double Smash)</span>
+                </span>
+                <span class="font-label text-label-md text-primary tabular-nums" data-design-text-token="label-md">Rs. 1,150</span>
+              </label>
+
+              <label class="flex items-center justify-between p-3.5 rounded-md border border-outline-variant bg-surface cursor-pointer hover:bg-surface-container-low transition-colors duration-state-change ease-state-change">
+                <span class="inline-flex items-center gap-3 text-body-md text-on-surface">
+                  <input type="radio" name="burger-size" value="1450" class="text-primary focus:ring-primary">
+                  <span data-design-text-token="body-md">Large (Triple Smash)</span>
+                </span>
+                <span class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">Rs. 1,450</span>
+              </label>
+            </fieldset>
+
+            <!-- Optional Add-Ons: Extra Cheese & Sauce -->
+            <fieldset class="flex flex-col gap-2.5">
+              <legend class="font-label text-label-lg text-on-surface mb-1" data-design-text-token="label-lg">Add-Ons (Optional)</legend>
+
+              <label class="flex items-center justify-between p-3.5 rounded-md border border-outline-variant cursor-pointer hover:bg-surface-container-low transition-colors duration-state-change ease-state-change">
+                <span class="inline-flex items-center gap-3 text-body-md text-on-surface">
+                  <input type="checkbox" value="150" class="addon-check rounded-sm text-primary focus:ring-primary">
+                  <span data-design-text-token="body-md">Extra Aged Cheddar Cheese</span>
+                </span>
+                <span class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">+ Rs. 150</span>
+              </label>
+
+              <label class="flex items-center justify-between p-3.5 rounded-md border border-outline-variant cursor-pointer hover:bg-surface-container-low transition-colors duration-state-change ease-state-change">
+                <span class="inline-flex items-center gap-3 text-body-md text-on-surface">
+                  <input type="checkbox" value="90" class="addon-check rounded-sm text-primary focus:ring-primary">
+                  <span data-design-text-token="body-md">House Burger Sauce (Side Cup)</span>
+                </span>
+                <span class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">+ Rs. 90</span>
+              </label>
+            </fieldset>
+
+            <!-- Special Notes -->
+            <div class="flex flex-col gap-2">
+              <label for="kitchen-notes" class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Special Notes</label>
+              <textarea id="kitchen-notes" rows="3" placeholder="No onions, extra pickles, or sauce on the side..." class="rounded-md border border-outline-variant bg-surface text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-primary"></textarea>
+            </div>
+
+            <!-- Quantity Stepper, Live Price Preview & Prominent Lime Add to Cart CTA -->
+            <div class="pt-gutter-md border-t border-outline-variant flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+              <div class="inline-flex items-center justify-between sm:justify-center rounded-full border border-outline-variant bg-surface px-2 py-1">
+                <button id="qty-dec" type="button" aria-label="Decrease quantity" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">remove</span>
+                </button>
+                <span id="qty-val" class="px-4 font-title text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">1</span>
+                <button id="qty-inc" type="button" aria-label="Increase quantity" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                </button>
+              </div>
+
+              <!-- COMPONENT: button-primary -->
+              <button id="add-to-cart-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="flex-1 inline-flex items-center justify-center gap-2 rounded-full bg-accent text-on-accent px-6 py-3.5 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:brightness-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary tabular-nums">
+                <span id="add-to-cart-label" data-design-text-token="label-lg">Add to Cart — Rs. 1,150</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Related Available Food from Burger Point -->
+      <section class="max-w-[1440px] mx-auto px-gutter-md md:px-gutter-lg lg:px-page-margin pb-section">
+        <div class="flex items-end justify-between gap-gutter-md mb-gutter-lg">
+          <div>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">
+              <span data-design-text-token="headline-lg">More from</span>
+              <span class="italic text-olive" data-design-text-token="headline-lg">Burger Point</span>
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant mt-1" data-design-text-token="body-md">
+              Pair your burger with available sides and plates from the same kitchen.
+            </p>
+          </div>
+          <a href="/restaurants/burger-point/" class="inline-flex items-center gap-1.5 font-label text-label-lg text-primary hover:underline">
+            <span data-design-text-token="label-lg">Full Menu</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Related 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container-lowest rounded-lg border border-outline-variant overflow-hidden shadow-sm flex flex-col justify-between">
+            <div>
+              <img src="../assets/10-double-smashed-beef-cheeseburger-on-brioche.webp" alt="Smoked Wagyu Smash Burger" class="w-full aspect-[4/3] object-cover">
+              <div class="p-5 flex flex-col gap-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-label text-label-sm uppercase tracking-wider text-on-surface-variant" data-design-text-token="label-sm">Smash Burgers</span>
+                  <span class="font-label text-label-md text-success" data-design-text-token="label-md">Available</span>
+                </div>
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Smoked Wagyu Smash</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Double aged beef patty, cheddar, caramelized shallots.</p>
+              </div>
+            </div>
+            <footer class="px-5 pb-5 pt-3 border-t border-outline-variant flex items-center justify-between">
+              <span class="font-title text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">Rs. 1,450</span>
+              <a href="/foods/smoked-wagyu-smash/" class="rounded-full bg-primary text-on-primary px-5 py-2 font-label text-label-md hover:opacity-90">
+                <span data-design-text-token="label-md">Customize</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Related 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container-lowest rounded-lg border border-outline-variant overflow-hidden shadow-sm flex flex-col justify-between">
+            <div>
+              <img src="../assets/19-buttermilk-crispy-chicken-burger.webp" alt="Buttermilk Crispy Chicken Burger" class="w-full aspect-[4/3] object-cover">
+              <div class="p-5 flex flex-col gap-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-label text-label-sm uppercase tracking-wider text-on-surface-variant" data-design-text-token="label-sm">Crispy Chicken</span>
+                  <span class="font-label text-label-md text-success" data-design-text-token="label-md">Available</span>
+                </div>
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Buttermilk Crispy Chicken</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">24-hour brined chicken thigh, crunchy herb slaw, pickles.</p>
+              </div>
+            </div>
+            <footer class="px-5 pb-5 pt-3 border-t border-outline-variant flex items-center justify-between">
+              <span class="font-title text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">Rs. 1,090</span>
+              <a href="/foods/buttermilk-crispy-chicken/" class="rounded-full bg-primary text-on-primary px-5 py-2 font-label text-label-md hover:opacity-90">
+                <span data-design-text-token="label-md">Customize</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Related 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container-lowest rounded-lg border border-outline-variant overflow-hidden shadow-sm flex flex-col justify-between">
+            <div>
+              <img src="../assets/20-rosemary-parmesan-hand-cut-fries.webp" alt="Rosemary Parmesan Hand-Cut Fries" class="w-full aspect-[4/3] object-cover">
+              <div class="p-5 flex flex-col gap-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-label text-label-sm uppercase tracking-wider text-on-surface-variant" data-design-text-token="label-sm">Loaded Fries</span>
+                  <span class="font-label text-label-md text-success" data-design-text-token="label-md">Available</span>
+                </div>
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Rosemary Parmesan Fries</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Skin-on hand-cut potatoes, sea salt, aged parmesan, garlic dip.</p>
+              </div>
+            </div>
+            <footer class="px-5 pb-5 pt-3 border-t border-outline-variant flex items-center justify-between">
+              <span class="font-title text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">Rs. 590</span>
+              <a href="/foods/rosemary-parmesan-fries/" class="rounded-full bg-primary text-on-primary px-5 py-2 font-label text-label-md hover:opacity-90">
+                <span data-design-text-token="label-md">Customize</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Spacious Ivory Footer (Identical Shared Customer Shell) -->
+    <footer class="bg-surface border-t border-outline-variant py-16">
+      <div class="max-w-[1440px] mx-auto px-gutter-md md:px-gutter-lg lg:px-page-margin flex flex-col gap-12">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-3">
+            <span class="font-headline text-display-md-mobile lg:text-display-lg text-olive tracking-tight" data-design-text-token="display-lg">
+              CraveHub
+            </span>
+            <p class="font-body text-body-md text-on-surface-variant max-w-sm" data-design-text-token="body-md">
+              Curated local kitchens, delivered with care. Cash on Delivery across every order.
+            </p>
+          </div>
+
+          <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-x-8 gap-y-3">
+            <a href="/" class="font-label text-label-lg text-on-surface hover:text-olive transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Home</a>
+            <a href="/explore/" class="font-label text-label-lg text-on-surface hover:text-olive transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Explore</a>
+            <a href="#offers" class="font-label text-label-lg text-on-surface hover:text-olive transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Offers</a>
+            <a href="#about" class="font-label text-label-lg text-on-surface hover:text-olive transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">About</a>
+            <a href="#contact" class="font-label text-label-lg text-on-surface hover:text-olive transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Contact</a>
+          </nav>
+        </div>
+
+        <div class="pt-8 border-t border-outline-variant flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-body-sm text-on-surface-variant">
+          <span data-design-text-token="body-sm">© 2026 CraveHub. All rights reserved.</span>
+          <span data-design-text-token="body-sm">Cash on Delivery (COD) · All prices in PKR (Rs.)</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Mobile Bottom Navigation (Hidden on Desktop >= 1024px) -->
+    <nav aria-label="Mobile navigation" class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-surface-container-lowest border-t border-outline-variant px-2 py-2 grid grid-cols-5 items-center">
+      <a href="/" class="flex flex-col items-center justify-center gap-1 py-1 text-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Home</span>
+      </a>
+      <a href="/explore/" aria-current="page" class="flex flex-col items-center justify-center gap-1 py-1 text-primary">
+        <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">explore</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Explore</span>
+      </a>
+      <a href="#cart" class="flex flex-col items-center justify-center gap-1 py-1 text-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_cart</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Cart</span>
+      </a>
+      <a href="#orders" class="flex flex-col items-center justify-center gap-1 py-1 text-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">receipt_long</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Orders</span>
+      </a>
+      <a href="#profile" class="flex flex-col items-center justify-center gap-1 py-1 text-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Profile</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      const liveUnitPrice = document.getElementById('live-unit-price');
+      const qtyDec = document.getElementById('qty-dec');
+      const qtyInc = document.getElementById('qty-inc');
+      const qtyVal = document.getElementById('qty-val');
+      const addLabel = document.getElementById('add-to-cart-label');
+      let qty = 1;
+
+      function updateTotal() {
+        const sizePrice = Number(document.querySelector('input[name="burger-size"]:checked')?.value || 1150);
+        let addons = 0;
+        document.querySelectorAll('.addon-check:checked').forEach((cb) => { addons += Number(cb.value); });
+        const unit = sizePrice + addons;
+        const total = unit * qty;
+        liveUnitPrice.textContent = `Rs. ${unit.toLocaleString()}`;
+        addLabel.textContent = `Add to Cart — Rs. ${total.toLocaleString()}`;
+      }
+
+      document.querySelectorAll('input[name="burger-size"], .addon-check').forEach((el) => {
+        el.addEventListener('change', updateTotal);
+      });
+
+      qtyDec.addEventListener('click', () => {
+        if (qty > 1) {
+          qty -= 1;
+          qtyVal.textContent = String(qty);
+          updateTotal();
+        }
+      });
+
+      qtyInc.addEventListener('click', () => {
+        qty += 1;
+        qtyVal.textContent = String(qty);
+        updateTotal();
+      });
+    })();
+  </script>
+
+
+</body></html>

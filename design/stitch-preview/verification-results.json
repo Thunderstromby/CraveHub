@@ -1,0 +1,3488 @@
+[
+  {
+    "screen": "cravehub_about_p15",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 2,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 1,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "Curated Local\n            Kitchens,\n            Delivered With Care",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/29-wooden-dining-table-set-with-sourdough-pizza-charcoal-grilled-ske.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_about_p15/desktop.png"
+  },
+  {
+    "screen": "cravehub_about_p15",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 2,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 1,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "Curated Local\n            Kitchens,\n            Delivered With Care",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/29-wooden-dining-table-set-with-sourdough-pizza-charcoal-grilled-ske.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_about_p15/tablet.png"
+  },
+  {
+    "screen": "cravehub_about_p15",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 2,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 1,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "Curated Local\n            Kitchens,\n            Delivered With Care",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/29-wooden-dining-table-set-with-sourdough-pizza-charcoal-grilled-ske.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_about_p15/mobile.png"
+  },
+  {
+    "screen": "cravehub_addresses_p11",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 2,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 1,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e\")"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "Saved\n              Addresses",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/25-empty-ceramic-plate-with-olive-sprig.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_addresses_p11/desktop.png"
+  },
+  {
+    "screen": "cravehub_addresses_p11",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 2,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 1,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e\")"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "Saved\n              Addresses",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/25-empty-ceramic-plate-with-olive-sprig.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_addresses_p11/tablet.png"
+  },
+  {
+    "screen": "cravehub_addresses_p11",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 2,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 1,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e\")"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "Saved\n              Addresses",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/25-empty-ceramic-plate-with-olive-sprig.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_addresses_p11/mobile.png"
+  },
+  {
+    "screen": "cravehub_admin_login_p17",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 1,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 0,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "CraveHub Administration",
+    "failedRequests": [],
+    "imageResponses": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_admin_login_p17/desktop.png"
+  },
+  {
+    "screen": "cravehub_admin_login_p17",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 1,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 0,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "CraveHub Administration",
+    "failedRequests": [],
+    "imageResponses": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_admin_login_p17/tablet.png"
+  },
+  {
+    "screen": "cravehub_admin_login_p17",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 1,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 0,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "CraveHub Administration",
+    "failedRequests": [],
+    "imageResponses": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_admin_login_p17/mobile.png"
+  },
+  {
+    "screen": "cravehub_admin_overview_p18",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 1,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 0,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "Overview",
+    "failedRequests": [],
+    "imageResponses": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_admin_overview_p18/desktop.png"
+  },
+  {
+    "screen": "cravehub_admin_overview_p18",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 1,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 0,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "Overview",
+    "failedRequests": [],
+    "imageResponses": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_admin_overview_p18/tablet.png"
+  },
+  {
+    "screen": "cravehub_admin_overview_p18",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 1,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 0,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "Overview",
+    "failedRequests": [],
+    "imageResponses": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_admin_overview_p18/mobile.png"
+  },
+  {
+    "screen": "cravehub_analytics_p26",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 1,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 0,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "Analytics",
+    "failedRequests": [],
+    "imageResponses": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_analytics_p26/desktop.png"
+  },
+  {
+    "screen": "cravehub_analytics_p26",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 1,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 0,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "Analytics",
+    "failedRequests": [],
+    "imageResponses": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_analytics_p26/tablet.png"
+  },
+  {
+    "screen": "cravehub_analytics_p26",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 1,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 0,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "Analytics",
+    "failedRequests": [],
+    "imageResponses": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_analytics_p26/mobile.png"
+  },
+  {
+    "screen": "cravehub_cart_p06",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 4,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 3,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "Your Cart",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/10-double-smashed-beef-cheeseburger-on-brioche.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/26-empty-woven-linen-market-tote-and-ceramic-bowl-with-olive-sprig.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_cart_p06/desktop.png"
+  },
+  {
+    "screen": "cravehub_cart_p06",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 4,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 3,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "Your Cart",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/10-double-smashed-beef-cheeseburger-on-brioche.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/26-empty-woven-linen-market-tote-and-ceramic-bowl-with-olive-sprig.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_cart_p06/tablet.png"
+  },
+  {
+    "screen": "cravehub_cart_p06",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 4,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 3,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "Your Cart",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/10-double-smashed-beef-cheeseburger-on-brioche.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/26-empty-woven-linen-market-tote-and-ceramic-bowl-with-olive-sprig.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_cart_p06/mobile.png"
+  },
+  {
+    "screen": "cravehub_checkout_p07",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 3,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 2,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e\")"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "Checkout",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/10-double-smashed-beef-cheeseburger-on-brioche.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_checkout_p07/desktop.png"
+  },
+  {
+    "screen": "cravehub_checkout_p07",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 3,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 2,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e\")"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "Checkout",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/10-double-smashed-beef-cheeseburger-on-brioche.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_checkout_p07/tablet.png"
+  },
+  {
+    "screen": "cravehub_checkout_p07",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 3,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 2,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e\")"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "Checkout",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/10-double-smashed-beef-cheeseburger-on-brioche.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_checkout_p07/mobile.png"
+  },
+  {
+    "screen": "cravehub_contact_p16",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 1,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 0,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "Get in\n            Touch",
+    "failedRequests": [],
+    "imageResponses": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_contact_p16/desktop.png"
+  },
+  {
+    "screen": "cravehub_contact_p16",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 1,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 0,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "Get in\n            Touch",
+    "failedRequests": [],
+    "imageResponses": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_contact_p16/tablet.png"
+  },
+  {
+    "screen": "cravehub_contact_p16",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 1,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 0,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "Get in\n            Touch",
+    "failedRequests": [],
+    "imageResponses": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_contact_p16/mobile.png"
+  },
+  {
+    "screen": "cravehub_content_p27",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 6,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 5,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011",
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011",
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011",
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011",
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011",
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "Site Content",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/50-hero-culinary-banner-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/48-smash-burger-duo-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/29-wooden-dining-table-set-with-sourdough-pizza-charcoal-grilled-ske.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/49-sourdough-weekender-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_content_p27/desktop.png"
+  },
+  {
+    "screen": "cravehub_content_p27",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 6,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 5,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011",
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011",
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011",
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011",
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011",
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "Site Content",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/48-smash-burger-duo-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/50-hero-culinary-banner-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/49-sourdough-weekender-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/29-wooden-dining-table-set-with-sourdough-pizza-charcoal-grilled-ske.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_content_p27/tablet.png"
+  },
+  {
+    "screen": "cravehub_content_p27",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 6,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 5,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011",
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011",
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011",
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011",
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011",
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "Site Content",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/48-smash-burger-duo-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/50-hero-culinary-banner-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/49-sourdough-weekender-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/29-wooden-dining-table-set-with-sourdough-pizza-charcoal-grilled-ske.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_content_p27/mobile.png"
+  },
+  {
+    "screen": "cravehub_cuisines_p20",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 8,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 2,
+    "localCount": 6,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "Cuisines",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/36-burgers-cuisine-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/37-pakistani-cuisine-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/38-pizza-cuisine-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/39-chinese-cuisine-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/40-desserts-cuisine-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_cuisines_p20/desktop.png"
+  },
+  {
+    "screen": "cravehub_cuisines_p20",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 8,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 2,
+    "localCount": 6,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "Cuisines",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/37-pakistani-cuisine-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/36-burgers-cuisine-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/38-pizza-cuisine-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/39-chinese-cuisine-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/40-desserts-cuisine-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_cuisines_p20/tablet.png"
+  },
+  {
+    "screen": "cravehub_cuisines_p20",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 8,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 2,
+    "localCount": 6,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "Cuisines",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/37-pakistani-cuisine-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/36-burgers-cuisine-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/38-pizza-cuisine-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/39-chinese-cuisine-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/40-desserts-cuisine-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_cuisines_p20/mobile.png"
+  },
+  {
+    "screen": "cravehub_customer_login_p08",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 2,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 1,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "Sign in to CraveHub",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_customer_login_p08/desktop.png"
+  },
+  {
+    "screen": "cravehub_customer_login_p08",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 2,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 1,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "Sign in to CraveHub",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_customer_login_p08/tablet.png"
+  },
+  {
+    "screen": "cravehub_customer_login_p08",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 2,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 1,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "Sign in to CraveHub",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_customer_login_p08/mobile.png"
+  },
+  {
+    "screen": "cravehub_customer_registration_p09",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 2,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 1,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "Create your account",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_customer_registration_p09/desktop.png"
+  },
+  {
+    "screen": "cravehub_customer_registration_p09",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 2,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 1,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "Create your account",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_customer_registration_p09/tablet.png"
+  },
+  {
+    "screen": "cravehub_customer_registration_p09",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 2,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 1,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "Create your account",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_customer_registration_p09/mobile.png"
+  },
+  {
+    "screen": "cravehub_customers_p25",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 1,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 0,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "Customers",
+    "failedRequests": [],
+    "imageResponses": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_customers_p25/desktop.png"
+  },
+  {
+    "screen": "cravehub_customers_p25",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 1,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 0,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "Customers",
+    "failedRequests": [],
+    "imageResponses": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_customers_p25/tablet.png"
+  },
+  {
+    "screen": "cravehub_customers_p25",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 1,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 0,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "Customers",
+    "failedRequests": [],
+    "imageResponses": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_customers_p25/mobile.png"
+  },
+  {
+    "screen": "cravehub_explore_p02",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 14,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 2,
+    "localCount": 12,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e\")",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "Explore\n              Kitchens & Dishes",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/08-wood-fired-brick-oven-and-artisan-pizza-at-pizza-square.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/07-warmly-lit-interior-and-craft-burger-plating-at-burger-point.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/09-evening-dining-room-with-copper-handi-dishes-at-biryani-house.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/14-copper-karahi-and-tandoor-dining-room-at-karahi-darbar.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/15-contemporary-asian-wok-kitchen-at-wok-republic.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/16-artisan-patisserie-counter-at-sweet-atelier.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/02-artisan-wood-fired-pizza-slice.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/04-copper-bowl-of-saffron-chicken-biryani.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/03-bowl-of-chinese-stir-fry-noodles.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/05-charcoal-grilled-seekh-kabab-skewers.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/06-pistachio-cheesecake-slice.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/17-empty-ceramic-plate-with-olive-leaf-sprig.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_explore_p02/desktop.png"
+  },
+  {
+    "screen": "cravehub_explore_p02",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 14,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 2,
+    "localCount": 12,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e\")",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "Explore\n              Kitchens & Dishes",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/07-warmly-lit-interior-and-craft-burger-plating-at-burger-point.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/08-wood-fired-brick-oven-and-artisan-pizza-at-pizza-square.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/09-evening-dining-room-with-copper-handi-dishes-at-biryani-house.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/14-copper-karahi-and-tandoor-dining-room-at-karahi-darbar.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/15-contemporary-asian-wok-kitchen-at-wok-republic.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/16-artisan-patisserie-counter-at-sweet-atelier.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/02-artisan-wood-fired-pizza-slice.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/04-copper-bowl-of-saffron-chicken-biryani.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/03-bowl-of-chinese-stir-fry-noodles.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/05-charcoal-grilled-seekh-kabab-skewers.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/06-pistachio-cheesecake-slice.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/17-empty-ceramic-plate-with-olive-leaf-sprig.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_explore_p02/tablet.png"
+  },
+  {
+    "screen": "cravehub_explore_p02",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 14,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 2,
+    "localCount": 12,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e\")",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "Explore\n              Kitchens & Dishes",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/07-warmly-lit-interior-and-craft-burger-plating-at-burger-point.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/08-wood-fired-brick-oven-and-artisan-pizza-at-pizza-square.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/09-evening-dining-room-with-copper-handi-dishes-at-biryani-house.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/14-copper-karahi-and-tandoor-dining-room-at-karahi-darbar.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/15-contemporary-asian-wok-kitchen-at-wok-republic.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/16-artisan-patisserie-counter-at-sweet-atelier.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/02-artisan-wood-fired-pizza-slice.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/04-copper-bowl-of-saffron-chicken-biryani.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/03-bowl-of-chinese-stir-fry-noodles.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/05-charcoal-grilled-seekh-kabab-skewers.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/06-pistachio-cheesecake-slice.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/17-empty-ceramic-plate-with-olive-leaf-sprig.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_explore_p02/mobile.png"
+  },
+  {
+    "screen": "cravehub_food_details_p04",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 5,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 4,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e\")"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "Classic Smash Burger",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/10-double-smashed-beef-cheeseburger-on-brioche.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/20-rosemary-parmesan-hand-cut-fries.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/19-buttermilk-crispy-chicken-burger.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_food_details_p04/desktop.png"
+  },
+  {
+    "screen": "cravehub_food_details_p04",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 5,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 4,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e\")"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "Classic Smash Burger",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/10-double-smashed-beef-cheeseburger-on-brioche.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/19-buttermilk-crispy-chicken-burger.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/20-rosemary-parmesan-hand-cut-fries.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_food_details_p04/tablet.png"
+  },
+  {
+    "screen": "cravehub_food_details_p04",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 5,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 4,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e\")"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "Classic Smash Burger",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/10-double-smashed-beef-cheeseburger-on-brioche.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/19-buttermilk-crispy-chicken-burger.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/20-rosemary-parmesan-hand-cut-fries.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_food_details_p04/mobile.png"
+  },
+  {
+    "screen": "cravehub_food_management_p22",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 10,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 9,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "Foods",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/42-crispy-herb-chicken-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/41-wagyu-truffle-melt-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/43-truffle-herb-fries-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/44-roasted-pistachio-shake-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/46-sourdough-margherita-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/45-chicken-dum-biryani-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/47-charcoal-seekh-platter-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_food_management_p22/desktop.png"
+  },
+  {
+    "screen": "cravehub_food_management_p22",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 10,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 9,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "Foods",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/41-wagyu-truffle-melt-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/42-crispy-herb-chicken-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/43-truffle-herb-fries-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/44-roasted-pistachio-shake-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/45-chicken-dum-biryani-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/46-sourdough-margherita-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/47-charcoal-seekh-platter-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_food_management_p22/tablet.png"
+  },
+  {
+    "screen": "cravehub_food_management_p22",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 10,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 9,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "Foods",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/41-wagyu-truffle-melt-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/42-crispy-herb-chicken-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/43-truffle-herb-fries-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/44-roasted-pistachio-shake-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/45-chicken-dum-biryani-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/46-sourdough-margherita-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/47-charcoal-seekh-platter-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_food_management_p22/mobile.png"
+  },
+  {
+    "screen": "cravehub_home_p01",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 15,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 2,
+    "localCount": 13,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "Everything You Crave,\n              Delivered.",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/02-artisan-wood-fired-pizza-slice.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/01-exploded-gourmet-sesame-seed-cheeseburger-floating-above-a-stone.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/03-bowl-of-chinese-stir-fry-noodles.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/04-copper-bowl-of-saffron-chicken-biryani.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/05-charcoal-grilled-seekh-kabab-skewers.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/06-pistachio-cheesecake-slice.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/07-warmly-lit-interior-and-craft-burger-plating-at-burger-point.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/08-wood-fired-brick-oven-and-artisan-pizza-at-pizza-square.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/09-evening-dining-room-with-copper-handi-dishes-at-biryani-house.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/10-double-smashed-beef-cheeseburger-on-brioche.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/11-saffron-chicken-dum-biryani-in-copper-handi.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/12-wood-fired-sourdough-margherita-pizza.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/13-pakistani-charcoal-seekh-kabab-and-malai-boti-platter.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_home_p01/desktop.png"
+  },
+  {
+    "screen": "cravehub_home_p01",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 15,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 2,
+    "localCount": 13,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "Everything You Crave,\n              Delivered.",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/02-artisan-wood-fired-pizza-slice.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/01-exploded-gourmet-sesame-seed-cheeseburger-floating-above-a-stone.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/03-bowl-of-chinese-stir-fry-noodles.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/04-copper-bowl-of-saffron-chicken-biryani.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/05-charcoal-grilled-seekh-kabab-skewers.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/06-pistachio-cheesecake-slice.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/07-warmly-lit-interior-and-craft-burger-plating-at-burger-point.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/08-wood-fired-brick-oven-and-artisan-pizza-at-pizza-square.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/09-evening-dining-room-with-copper-handi-dishes-at-biryani-house.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/10-double-smashed-beef-cheeseburger-on-brioche.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/11-saffron-chicken-dum-biryani-in-copper-handi.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/12-wood-fired-sourdough-margherita-pizza.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/13-pakistani-charcoal-seekh-kabab-and-malai-boti-platter.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_home_p01/tablet.png"
+  },
+  {
+    "screen": "cravehub_home_p01",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 15,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 2,
+    "localCount": 13,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "Everything You Crave,\n              Delivered.",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/02-artisan-wood-fired-pizza-slice.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/01-exploded-gourmet-sesame-seed-cheeseburger-floating-above-a-stone.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/03-bowl-of-chinese-stir-fry-noodles.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/04-copper-bowl-of-saffron-chicken-biryani.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/05-charcoal-grilled-seekh-kabab-skewers.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/06-pistachio-cheesecake-slice.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/07-warmly-lit-interior-and-craft-burger-plating-at-burger-point.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/08-wood-fired-brick-oven-and-artisan-pizza-at-pizza-square.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/09-evening-dining-room-with-copper-handi-dishes-at-biryani-house.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/10-double-smashed-beef-cheeseburger-on-brioche.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/11-saffron-chicken-dum-biryani-in-copper-handi.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/12-wood-fired-sourdough-margherita-pizza.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/13-pakistani-charcoal-seekh-kabab-and-malai-boti-platter.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_home_p01/mobile.png"
+  },
+  {
+    "screen": "cravehub_inquiries_p28",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 1,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 0,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "Inquiries",
+    "failedRequests": [],
+    "imageResponses": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_inquiries_p28/desktop.png"
+  },
+  {
+    "screen": "cravehub_inquiries_p28",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 1,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 0,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "Inquiries",
+    "failedRequests": [],
+    "imageResponses": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_inquiries_p28/tablet.png"
+  },
+  {
+    "screen": "cravehub_inquiries_p28",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 1,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 0,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "Inquiries",
+    "failedRequests": [],
+    "imageResponses": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_inquiries_p28/mobile.png"
+  },
+  {
+    "screen": "cravehub_menu_categories_p21",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 1,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 0,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "Menu Categories",
+    "failedRequests": [],
+    "imageResponses": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_menu_categories_p21/desktop.png"
+  },
+  {
+    "screen": "cravehub_menu_categories_p21",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 1,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 0,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "Menu Categories",
+    "failedRequests": [],
+    "imageResponses": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_menu_categories_p21/tablet.png"
+  },
+  {
+    "screen": "cravehub_menu_categories_p21",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 1,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 0,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "Menu Categories",
+    "failedRequests": [],
+    "imageResponses": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_menu_categories_p21/mobile.png"
+  },
+  {
+    "screen": "cravehub_notifications_p14",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 2,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 1,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "Your\n              Notifications",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/28-minimalist-ceramic-bell-and-folded-linen-napkin-on-a-warm-ivory-t.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_notifications_p14/desktop.png"
+  },
+  {
+    "screen": "cravehub_notifications_p14",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 2,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 1,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "Your\n              Notifications",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/28-minimalist-ceramic-bell-and-folded-linen-napkin-on-a-warm-ivory-t.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_notifications_p14/tablet.png"
+  },
+  {
+    "screen": "cravehub_notifications_p14",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 2,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 1,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "Your\n              Notifications",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/28-minimalist-ceramic-bell-and-folded-linen-napkin-on-a-warm-ivory-t.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_notifications_p14/mobile.png"
+  },
+  {
+    "screen": "cravehub_offers_p05",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 4,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 3,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "Active\n              Offers & Coupons",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/23-two-gourmet-smash-cheeseburgers-with-hand-cut-fries-from-burger-p.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/24-artisan-wood-fired-sourdough-margherita-pizzas-from-pizza-square.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/25-empty-ceramic-plate-with-olive-sprig.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_offers_p05/desktop.png"
+  },
+  {
+    "screen": "cravehub_offers_p05",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 4,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 3,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "Active\n              Offers & Coupons",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/23-two-gourmet-smash-cheeseburgers-with-hand-cut-fries-from-burger-p.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/24-artisan-wood-fired-sourdough-margherita-pizzas-from-pizza-square.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/25-empty-ceramic-plate-with-olive-sprig.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_offers_p05/tablet.png"
+  },
+  {
+    "screen": "cravehub_offers_p05",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 4,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 3,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "Active\n              Offers & Coupons",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/24-artisan-wood-fired-sourdough-margherita-pizzas-from-pizza-square.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/23-two-gourmet-smash-cheeseburgers-with-hand-cut-fries-from-burger-p.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/25-empty-ceramic-plate-with-olive-sprig.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_offers_p05/mobile.png"
+  },
+  {
+    "screen": "cravehub_order_detail_tracking_p13",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 3,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 2,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "Kitchen is\n              Preparing\n              Your Order",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/27-3d-culinary-illustration-of-a-gourmet-smash-burger-being-prepared.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_order_detail_tracking_p13/desktop.png"
+  },
+  {
+    "screen": "cravehub_order_detail_tracking_p13",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 3,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 2,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "Kitchen is\n              Preparing\n              Your Order",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/27-3d-culinary-illustration-of-a-gourmet-smash-burger-being-prepared.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_order_detail_tracking_p13/tablet.png"
+  },
+  {
+    "screen": "cravehub_order_detail_tracking_p13",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 3,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 2,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "Kitchen is\n              Preparing\n              Your Order",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/27-3d-culinary-illustration-of-a-gourmet-smash-burger-being-prepared.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_order_detail_tracking_p13/mobile.png"
+  },
+  {
+    "screen": "cravehub_order_history_p12",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 6,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 5,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "Order\n              History",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/11-saffron-chicken-dum-biryani-in-copper-handi.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/13-pakistani-charcoal-seekh-kabab-and-malai-boti-platter.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/12-wood-fired-sourdough-margherita-pizza.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/26-empty-woven-linen-market-tote-and-ceramic-bowl-with-olive-sprig.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_order_history_p12/desktop.png"
+  },
+  {
+    "screen": "cravehub_order_history_p12",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 6,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 5,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "Order\n              History",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/11-saffron-chicken-dum-biryani-in-copper-handi.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/13-pakistani-charcoal-seekh-kabab-and-malai-boti-platter.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/12-wood-fired-sourdough-margherita-pizza.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/26-empty-woven-linen-market-tote-and-ceramic-bowl-with-olive-sprig.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_order_history_p12/tablet.png"
+  },
+  {
+    "screen": "cravehub_order_history_p12",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 6,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 5,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "Order\n              History",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/11-saffron-chicken-dum-biryani-in-copper-handi.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/13-pakistani-charcoal-seekh-kabab-and-malai-boti-platter.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/12-wood-fired-sourdough-margherita-pizza.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/26-empty-woven-linen-market-tote-and-ceramic-bowl-with-olive-sprig.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_order_history_p12/mobile.png"
+  },
+  {
+    "screen": "cravehub_order_management_p24",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 1,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 0,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "Order Management",
+    "failedRequests": [],
+    "imageResponses": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_order_management_p24/desktop.png"
+  },
+  {
+    "screen": "cravehub_order_management_p24",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 1,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 0,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "Order Management",
+    "failedRequests": [],
+    "imageResponses": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_order_management_p24/tablet.png"
+  },
+  {
+    "screen": "cravehub_order_management_p24",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 1,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 0,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "Order Management",
+    "failedRequests": [],
+    "imageResponses": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_order_management_p24/mobile.png"
+  },
+  {
+    "screen": "cravehub_profile_p10",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 1,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 0,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "Account &\n              Profile",
+    "failedRequests": [],
+    "imageResponses": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_profile_p10/desktop.png"
+  },
+  {
+    "screen": "cravehub_profile_p10",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 1,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 0,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "Account &\n              Profile",
+    "failedRequests": [],
+    "imageResponses": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_profile_p10/tablet.png"
+  },
+  {
+    "screen": "cravehub_profile_p10",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 1,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 0,
+    "remoteCount": 0,
+    "bgImages": [],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "Account &\n              Profile",
+    "failedRequests": [],
+    "imageResponses": [],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_profile_p10/mobile.png"
+  },
+  {
+    "screen": "cravehub_promotions_p23",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 4,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 3,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "Promotions",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/48-smash-burger-duo-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/49-sourdough-weekender-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/31-biryani-house-cover-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_promotions_p23/desktop.png"
+  },
+  {
+    "screen": "cravehub_promotions_p23",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 4,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 3,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "Promotions",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/48-smash-burger-duo-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/49-sourdough-weekender-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/31-biryani-house-cover-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_promotions_p23/tablet.png"
+  },
+  {
+    "screen": "cravehub_promotions_p23",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 4,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 3,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg",
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "Promotions",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/48-smash-burger-duo-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/49-sourdough-weekender-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/31-biryani-house-cover-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_promotions_p23/mobile.png"
+  },
+  {
+    "screen": "cravehub_restaurant_menu_p03",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 8,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 2,
+    "localCount": 6,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e\")"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "Burger Point",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/10-double-smashed-beef-cheeseburger-on-brioche.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/18-gourmet-smash-burgers-hand-cut-fries-and-herb-aioli-spread-at-bur.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/19-buttermilk-crispy-chicken-burger.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/20-rosemary-parmesan-hand-cut-fries.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/21-roasted-pistachio-artisanal-shake.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_restaurant_menu_p03/desktop.png"
+  },
+  {
+    "screen": "cravehub_restaurant_menu_p03",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 8,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 2,
+    "localCount": 6,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e\")"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "Burger Point",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/18-gourmet-smash-burgers-hand-cut-fries-and-herb-aioli-spread-at-bur.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/10-double-smashed-beef-cheeseburger-on-brioche.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/19-buttermilk-crispy-chicken-burger.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/20-rosemary-parmesan-hand-cut-fries.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/21-roasted-pistachio-artisanal-shake.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_restaurant_menu_p03/tablet.png"
+  },
+  {
+    "screen": "cravehub_restaurant_menu_p03",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 8,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 2,
+    "localCount": 6,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e\")"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "Burger Point",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/18-gourmet-smash-burgers-hand-cut-fries-and-herb-aioli-spread-at-bur.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/10-double-smashed-beef-cheeseburger-on-brioche.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/19-buttermilk-crispy-chicken-burger.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/20-rosemary-parmesan-hand-cut-fries.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/21-roasted-pistachio-artisanal-shake.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_restaurant_menu_p03/mobile.png"
+  },
+  {
+    "screen": "cravehub_restaurants_p19",
+    "viewport": "desktop",
+    "width": 1440,
+    "height": 900,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 8,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 7,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 1440,
+    "h1": "Restaurants",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/31-biryani-house-cover-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/30-burger-point-cover-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/32-pizza-square-cover-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/33-karahi-darbar-cover-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/34-wok-republic-cover-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/35-sweet-atelier-cover-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_restaurants_p19/desktop.png"
+  },
+  {
+    "screen": "cravehub_restaurants_p19",
+    "viewport": "tablet",
+    "width": 768,
+    "height": 1024,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 8,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 7,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 768,
+    "h1": "Restaurants",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/30-burger-point-cover-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/31-biryani-house-cover-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/32-pizza-square-cover-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/33-karahi-darbar-cover-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/34-wok-republic-cover-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/35-sweet-atelier-cover-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_restaurants_p19/tablet.png"
+  },
+  {
+    "screen": "cravehub_restaurants_p19",
+    "viewport": "mobile",
+    "width": 390,
+    "height": 844,
+    "navStatus": 200,
+    "navError": null,
+    "imagesTotal": 8,
+    "broken": [],
+    "distorted": [],
+    "inlineCount": 1,
+    "localCount": 7,
+    "remoteCount": 0,
+    "bgImages": [
+      "url(\"data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011"
+    ],
+    "bodyBg": "rgb(245, 239, 229)",
+    "bodyFont": "Inter, sans-serif",
+    "overflowPx": 0,
+    "scrollWidth": 390,
+    "h1": "Restaurants",
+    "failedRequests": [],
+    "imageResponses": [
+      {
+        "url": "http://127.0.0.1:8000/assets/31-biryani-house-cover-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/30-burger-point-cover-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/32-pizza-square-cover-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/33-karahi-darbar-cover-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/34-wok-republic-cover-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      },
+      {
+        "url": "http://127.0.0.1:8000/assets/35-sweet-atelier-cover-thumbnail.webp",
+        "status": 200,
+        "type": "image/webp"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "screenshot": "screenshots/cravehub_restaurants_p19/mobile.png"
+  }
+]

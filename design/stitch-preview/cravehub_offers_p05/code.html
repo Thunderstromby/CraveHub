@@ -1,0 +1,498 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CraveHub — Offers &amp; Coupons</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#354619',
+        'on-primary': '#FFFFFF',
+        'olive': '#77842D',
+        'on-olive': '#131313',
+        'accent': '#C6FF00',
+        'on-accent': '#161813',
+        'surface': '#F5EFE5',
+        'on-surface': '#161813',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFE8DA',
+        'surface-container': '#EAE2D3',
+        'on-surface-variant': '#596748',
+        'outline': '#75786C',
+        'outline-variant': '#D4D8C9',
+        'success': '#2E5A27',
+        'on-success': '#FFFFFF',
+        'warning': '#7A5800',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent selection:text-on-accent">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Shared Customer Navbar -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+      <div class="max-w-[1440px] mx-auto px-gutter-md md:px-gutter-lg lg:px-page-margin h-20 grid grid-cols-2 lg:grid-cols-3 items-center">
+        <!-- Brand Wordmark Left -->
+        <a href="/" class="inline-flex items-center gap-2.5 justify-self-start focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary rounded-sm">
+          <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgYXJpYS1oaWRkZW49InRydWUiPgogIDxwYXRoIGQ9Ik0xMCAyNi41VjI5QzEwIDI5LjgyODQgMTAuNjcxNiAzMC41IDExLjUgMzAuNUgyNC41QzI1LjMyODQgMzAuNSAyNiAyOS44Mjg0IDI2IDI5VjI2LjUiIHN0cm9rZT0iIzM1NDYxOSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik05LjUgMjYuNUgyNi41QzI3LjIgMjYuNSAyNy44IDI1LjkgMjcuOCAyNS4yVjIyLjhDMjkuOSAyMi4xIDMxLjUgMjAuMSAzMS41IDE3LjdDMzEuNSAxNC44IDI5LjIgMTIuNSAyNi4zIDEyLjVDMjUuOSAxMi41IDI1LjUgMTIuNSAyNS4xIDEyLjZDMjQuMiA5LjQgMjEuNCA3IDE4IDdDMTQuNiA3IDExLjggOS40IDEwLjkgMTIuNkMxMC41IDEyLjUgMTAuMSAxMi41IDkuNyAxMi41QzYuOCAxMi41IDQuNSAxNC44IDQuNSAxNy43QzQuNSAyMC4xIDYuMSAyMi4xIDguMiAyMi44VjI1LjJDOC4yIDI1LjkgOC44IDI2LjUgOS41IDI2LjVaIiBzdHJva2U9IiMzNTQ2MTkiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cGF0aCBkPSJNMTQgMjEuNVYyMy41TTE4IDIwLjVWMjMuNU0yMiAyMS41VjIzLjUiIHN0cm9rZT0iIzc3ODQyRCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==" alt="CraveHub Chef Hat Logo" class="w-8 h-8">
+          <span class="font-title text-title-lg tracking-tight">
+            <span class="text-on-surface" data-design-text-token="title-lg">Crave</span><span class="text-on-surface-variant" data-design-text-token="title-lg">Hub</span>
+          </span>
+        </a>
+
+        <!-- Precisely Centered Primary Nav (Offers Active) -->
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center justify-center gap-8 justify-self-center">
+          <a href="/" class="py-2 font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="/explore/" class="py-2 font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Explore</span>
+          </a>
+          <a href="/offers/" aria-current="page" class="relative py-2 font-label text-label-lg text-on-surface border-b-2 border-olive">
+            <span data-design-text-token="label-lg">Offers</span>
+          </a>
+        </nav>
+
+        <!-- Right Actions: Bell, Cart, Sign In -->
+        <div class="flex items-center gap-3 justify-self-end">
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Order notifications" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+            <span class="absolute top-2 right-2.5 w-2 h-2 rounded-full bg-olive" aria-hidden="true"></span>
+          </button>
+
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Shopping cart, 3 items" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_cart</span>
+            <span class="absolute -top-1 -right-1 min-w-4 h-4 px-1 rounded-full bg-primary text-on-primary font-label text-label-sm flex items-center justify-center tabular-nums" data-design-text-token="label-sm">3</span>
+          </button>
+
+          <!-- COMPONENT: button-secondary -->
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-5 py-2.5 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span data-design-text-token="label-lg">Sign In</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 pb-28 lg:pb-16">
+
+      <!-- 1. Editorial Header -->
+      <section class="max-w-[1440px] mx-auto px-gutter-md md:px-gutter-lg lg:px-page-margin pt-gutter-xl pb-gutter-lg">
+        <div class="pb-gutter-lg border-b border-outline-variant flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-2">
+            <span class="font-label text-label-sm uppercase tracking-widest text-on-surface-variant" data-design-text-token="label-sm">
+              CURATED SAVINGS · CASH ON DELIVERY
+            </span>
+            <h1 class="font-headline text-display-md-mobile lg:text-display-md text-on-surface text-balance">
+              <span data-design-text-token="display-md">Active</span>
+              <span class="italic text-olive" data-design-text-token="display-md">Offers &amp; Coupons</span>
+            </h1>
+            <p class="font-body text-body-md text-on-surface-variant max-w-xl text-pretty" data-design-text-token="body-md">
+              Transparent kitchen deals and single-use coupon codes priced in PKR. One offer applies per Cash on Delivery order.
+            </p>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <button id="toggle-expired-btn" type="button" aria-expanded="false" aria-controls="expired-offers-section" class="rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface px-5 py-2.5 font-label text-label-md hover:bg-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+              <span data-design-text-token="label-md">View Expired Offers (2)</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2A. Active Restaurant & Item Offers (2-Column Editorial Cards with Realistic Photos) -->
+      <section class="max-w-[1440px] mx-auto px-gutter-md md:px-gutter-lg lg:px-page-margin pb-gutter-xl">
+        <div class="mb-gutter-lg">
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-md text-on-surface" data-design-text-token="headline-md">
+            Kitchen &amp; Dish Offers
+          </h2>
+          <p class="font-body text-body-sm text-on-surface-variant mt-1" data-design-text-token="body-sm">
+            Applied automatically when your order meets the kitchen minimum subtotal.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- Offer 1: Burger Point -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container-lowest rounded-lg border border-outline-variant overflow-hidden shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="relative aspect-video bg-surface-container-low overflow-hidden">
+                <img src="../assets/23-two-gourmet-smash-cheeseburgers-with-hand-cut-fries-from-burger-p.webp" alt="Two gourmet smash cheeseburgers with hand-cut fries from Burger Point" data-asset-name="offer-burger.webp" class="w-full h-full object-cover">
+                <span class="absolute top-4 left-4 inline-flex items-center gap-1.5 rounded-full bg-surface-container-lowest border border-outline-variant px-3 py-1 font-label text-label-md text-success">
+                  <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+                  <span data-design-text-token="label-md">Active · Fixed Discount</span>
+                </span>
+              </div>
+
+              <div class="p-gutter-lg flex flex-col gap-3">
+                <div class="flex items-start justify-between gap-4">
+                  <div>
+                    <span class="font-label text-label-sm uppercase tracking-wider text-primary" data-design-text-token="label-sm">BURGER POINT</span>
+                    <h3 class="font-headline text-headline-sm text-on-surface mt-0.5" data-design-text-token="headline-sm">
+                      Save Rs. 450 on Weekend Smash Combos
+                    </h3>
+                  </div>
+                  <span class="rounded-md bg-surface-container-low border border-outline-variant px-3 py-1.5 font-title text-title-md text-primary tabular-nums shrink-0" data-design-text-token="title-md">
+                    - Rs. 450
+                  </span>
+                </div>
+
+                <dl class="grid grid-cols-3 gap-4 pt-3 border-t border-outline-variant text-body-sm">
+                  <div class="flex flex-col gap-0.5">
+                    <dt class="font-label text-label-sm uppercase tracking-wider text-on-surface-variant" data-design-text-token="label-sm">Scope</dt>
+                    <dd class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">All Smash Burgers</dd>
+                  </div>
+                  <div class="flex flex-col gap-0.5">
+                    <dt class="font-label text-label-sm uppercase tracking-wider text-on-surface-variant" data-design-text-token="label-sm">Min. Subtotal</dt>
+                    <dd class="font-body text-body-sm text-on-surface tabular-nums" data-design-text-token="body-sm">Rs. 2,200</dd>
+                  </div>
+                  <div class="flex flex-col gap-0.5">
+                    <dt class="font-label text-label-sm uppercase tracking-wider text-on-surface-variant" data-design-text-token="label-sm">Valid Until</dt>
+                    <dd class="font-body text-body-sm text-on-surface tabular-nums" data-design-text-token="body-sm">31 Dec 2026</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+
+            <footer class="px-gutter-lg pb-gutter-lg">
+              <a href="/restaurants/burger-point/" class="inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-6 py-2.5 font-label text-label-lg hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                <span data-design-text-token="label-lg">Browse Burger Point</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Offer 2: Pizza Square -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container-lowest rounded-lg border border-outline-variant overflow-hidden shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="relative aspect-video bg-surface-container-low overflow-hidden">
+                <img src="../assets/24-artisan-wood-fired-sourdough-margherita-pizzas-from-pizza-square.webp" alt="Artisan wood-fired sourdough margherita pizzas from Pizza Square" data-asset-name="offer-pizza.webp" class="w-full h-full object-cover">
+                <span class="absolute top-4 left-4 inline-flex items-center gap-1.5 rounded-full bg-surface-container-lowest border border-outline-variant px-3 py-1 font-label text-label-md text-success">
+                  <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+                  <span data-design-text-token="label-md">Active · Percentage</span>
+                </span>
+              </div>
+
+              <div class="p-gutter-lg flex flex-col gap-3">
+                <div class="flex items-start justify-between gap-4">
+                  <div>
+                    <span class="font-label text-label-sm uppercase tracking-wider text-primary" data-design-text-token="label-sm">PIZZA SQUARE</span>
+                    <h3 class="font-headline text-headline-sm text-on-surface mt-0.5" data-design-text-token="headline-sm">
+                      20% Off Sourdough Margherita Duo
+                    </h3>
+                  </div>
+                  <span class="rounded-md bg-surface-container-low border border-outline-variant px-3 py-1.5 font-title text-title-md text-primary tabular-nums shrink-0" data-design-text-token="title-md">
+                    20% Off
+                  </span>
+                </div>
+
+                <dl class="grid grid-cols-3 gap-4 pt-3 border-t border-outline-variant text-body-sm">
+                  <div class="flex flex-col gap-0.5">
+                    <dt class="font-label text-label-sm uppercase tracking-wider text-on-surface-variant" data-design-text-token="label-sm">Scope</dt>
+                    <dd class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">Sourdough Pizzas</dd>
+                  </div>
+                  <div class="flex flex-col gap-0.5">
+                    <dt class="font-label text-label-sm uppercase tracking-wider text-on-surface-variant" data-design-text-token="label-sm">Min. Subtotal</dt>
+                    <dd class="font-body text-body-sm text-on-surface tabular-nums" data-design-text-token="body-sm">Rs. 1,800</dd>
+                  </div>
+                  <div class="flex flex-col gap-0.5">
+                    <dt class="font-label text-label-sm uppercase tracking-wider text-on-surface-variant" data-design-text-token="label-sm">Valid Until</dt>
+                    <dd class="font-body text-body-sm text-on-surface tabular-nums" data-design-text-token="body-sm">28 Dec 2026</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+
+            <footer class="px-gutter-lg pb-gutter-lg">
+              <a href="/explore/" class="inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-6 py-2.5 font-label text-label-lg hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                <span data-design-text-token="label-lg">Browse Pizza Square</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- 2B. Active Coupon Cards (3-Column Airy Cards) -->
+      <section class="max-w-[1440px] mx-auto px-gutter-md md:px-gutter-lg lg:px-page-margin pb-gutter-xl">
+        <div class="mb-gutter-lg">
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-md text-on-surface" data-design-text-token="headline-md">
+            Coupon Codes
+          </h2>
+          <p class="font-body text-body-sm text-on-surface-variant mt-1" data-design-text-token="body-sm">
+            Enter a code at checkout. Only one coupon can be used per order.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Coupon 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm uppercase tracking-wider text-primary" data-design-text-token="label-sm">ALL KITCHENS</span>
+                <span class="font-label text-label-md text-success" data-design-text-token="label-md">Active</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-on-surface tabular-nums" data-design-text-token="headline-sm">Rs. 450 Off Family Orders</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Fixed Rs. 450 discount on orders with subtotal Rs. 2,500 or more. Expires 31 Dec 2026.</p>
+            </div>
+            <div class="pt-gutter-md border-t border-outline-variant flex items-center justify-between gap-3">
+              <span class="rounded-md bg-surface border border-outline-variant px-3 py-1.5 font-label text-label-md text-on-surface tracking-wider" data-design-text-token="label-md">CRAVE450</span>
+              <button type="button" data-code="CRAVE450" class="copy-code-btn rounded-full bg-primary text-on-primary px-4 py-2 font-label text-label-md hover:opacity-90">
+                <span data-design-text-token="label-md">Copy Code</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Coupon 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm uppercase tracking-wider text-primary" data-design-text-token="label-sm">BIRYANI HOUSE</span>
+                <span class="font-label text-label-md text-success" data-design-text-token="label-md">Active</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-on-surface tabular-nums" data-design-text-token="headline-sm">15% Off Heritage Biryani</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">15% off Biryani House orders above Rs. 1,200 subtotal. Expires 25 Dec 2026.</p>
+            </div>
+            <div class="pt-gutter-md border-t border-outline-variant flex items-center justify-between gap-3">
+              <span class="rounded-md bg-surface border border-outline-variant px-3 py-1.5 font-label text-label-md text-on-surface tracking-wider" data-design-text-token="label-md">BIRYANI15</span>
+              <button type="button" data-code="BIRYANI15" class="copy-code-btn rounded-full bg-primary text-on-primary px-4 py-2 font-label text-label-md hover:opacity-90">
+                <span data-design-text-token="label-md">Copy Code</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Coupon 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm uppercase tracking-wider text-primary" data-design-text-token="label-sm">FIRST COD ORDER</span>
+                <span class="font-label text-label-md text-success" data-design-text-token="label-md">Active</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-on-surface tabular-nums" data-design-text-token="headline-sm">Free Delivery on First Order</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Waives kitchen delivery fee on orders above Rs. 900. Expires 15 Jan 2027.</p>
+            </div>
+            <div class="pt-gutter-md border-t border-outline-variant flex items-center justify-between gap-3">
+              <span class="rounded-md bg-surface border border-outline-variant px-3 py-1.5 font-label text-label-md text-on-surface tracking-wider" data-design-text-token="label-md">FREEDEL</span>
+              <button type="button" data-code="FREEDEL" class="copy-code-btn rounded-full bg-primary text-on-primary px-4 py-2 font-label text-label-md hover:opacity-90">
+                <span data-design-text-token="label-md">Copy Code</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Separate Expired / Unavailable Offers Section (hidden by default) -->
+      <section id="expired-offers-section" class="hidden max-w-[1440px] mx-auto px-gutter-md md:px-gutter-lg lg:px-page-margin pb-gutter-xl">
+        <div class="mb-gutter-md">
+          <h2 class="font-headline text-headline-sm text-on-surface-variant" data-design-text-token="headline-sm">Expired &amp; Unavailable Offers</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+          <article class="bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-lg flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm uppercase tracking-wider text-on-surface-variant" data-design-text-token="label-sm">WOK REPUBLIC</span>
+              <span class="font-label text-label-md text-error" data-design-text-token="label-md">Expired · 30 Nov 2026</span>
+            </div>
+            <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Rs. 300 Off Noodle Bowls</h3>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Code WOK300 is no longer active and cannot be applied at checkout.</p>
+          </article>
+          <article class="bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-lg flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm uppercase tracking-wider text-on-surface-variant" data-design-text-token="label-sm">SWEET ATELIER</span>
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Unavailable · Kitchen Closed</span>
+            </div>
+            <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Complimentary Espresso Pairing</h3>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Available again when Sweet Atelier opens at 12:00 PM.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 3 & 4. Offer Conditions & Browse Restaurants CTA -->
+      <section class="max-w-[1440px] mx-auto px-gutter-md md:px-gutter-lg lg:px-page-margin pb-section">
+        <div class="rounded-lg bg-surface-container-lowest border border-outline-variant p-gutter-xl shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-xl">
+          <div class="flex flex-col gap-2 max-w-2xl">
+            <span class="font-label text-label-sm uppercase tracking-widest text-primary" data-design-text-token="label-sm">OFFER TERMS &amp; CONDITIONS</span>
+            <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">
+              Simple, single-offer Cash on Delivery rules
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              All offers apply to Cash on Delivery (COD) orders in PKR. Offers and coupon codes cannot be stacked on the same order. Minimum subtotal thresholds exclude the delivery fee.
+            </p>
+          </div>
+
+          <div class="shrink-0">
+            <!-- COMPONENT: button-primary -->
+            <a href="/explore/" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 rounded-full bg-accent text-on-accent px-7 py-3.5 font-label text-label-lg hover:brightness-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary whitespace-nowrap">
+              <span data-design-text-token="label-lg">Explore All Kitchens</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Separate Empty State (hidden by default) -->
+      <section id="offers-empty-state" class="hidden max-w-md mx-auto py-16 px-gutter-md flex flex-col items-center text-center gap-gutter-md">
+        <img src="../assets/25-empty-ceramic-plate-with-olive-sprig.webp" alt="Empty ceramic plate with olive sprig" class="w-60 aspect-[4/3] object-cover rounded-lg border border-outline-variant">
+        <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">No active offers right now</h2>
+        <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Check back soon for new kitchen deals, or browse our partner restaurants.</p>
+        <a href="/explore/" class="rounded-full bg-primary text-on-primary px-6 py-2.5 font-label text-label-lg hover:opacity-90">
+          <span data-design-text-token="label-lg">Browse Kitchens</span>
+        </a>
+      </section>
+
+    </main>
+
+    <!-- Spacious Ivory Footer (Identical Shared Customer Shell) -->
+    <footer class="bg-surface border-t border-outline-variant py-16">
+      <div class="max-w-[1440px] mx-auto px-gutter-md md:px-gutter-lg lg:px-page-margin flex flex-col gap-12">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-3">
+            <span class="font-headline text-display-md-mobile lg:text-display-lg text-olive tracking-tight" data-design-text-token="display-lg">
+              CraveHub
+            </span>
+            <p class="font-body text-body-md text-on-surface-variant max-w-sm" data-design-text-token="body-md">
+              Curated local kitchens, delivered with care. Cash on Delivery across every order.
+            </p>
+          </div>
+
+          <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-x-8 gap-y-3">
+            <a href="/" class="font-label text-label-lg text-on-surface hover:text-olive transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Home</a>
+            <a href="/explore/" class="font-label text-label-lg text-on-surface hover:text-olive transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Explore</a>
+            <a href="/offers/" class="font-label text-label-lg text-on-surface hover:text-olive transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Offers</a>
+            <a href="#about" class="font-label text-label-lg text-on-surface hover:text-olive transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">About</a>
+            <a href="#contact" class="font-label text-label-lg text-on-surface hover:text-olive transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Contact</a>
+          </nav>
+        </div>
+
+        <div class="pt-8 border-t border-outline-variant flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-body-sm text-on-surface-variant">
+          <span data-design-text-token="body-sm">© 2026 CraveHub. All rights reserved.</span>
+          <span data-design-text-token="body-sm">Cash on Delivery (COD) · All prices in PKR (Rs.)</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Mobile Bottom Navigation (Hidden on Desktop >= 1024px) -->
+    <nav aria-label="Mobile navigation" class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-surface-container-lowest border-t border-outline-variant px-2 py-2 grid grid-cols-5 items-center">
+      <a href="/" class="flex flex-col items-center justify-center gap-1 py-1 text-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Home</span>
+      </a>
+      <a href="/explore/" class="flex flex-col items-center justify-center gap-1 py-1 text-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">explore</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Explore</span>
+      </a>
+      <a href="#cart" class="flex flex-col items-center justify-center gap-1 py-1 text-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_cart</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Cart</span>
+      </a>
+      <a href="#orders" class="flex flex-col items-center justify-center gap-1 py-1 text-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">receipt_long</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Orders</span>
+      </a>
+      <a href="#profile" class="flex flex-col items-center justify-center gap-1 py-1 text-on-surface-variant">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Profile</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      const toggleExpiredBtn = document.getElementById('toggle-expired-btn');
+      const expiredSection = document.getElementById('expired-offers-section');
+
+      toggleExpiredBtn.addEventListener('click', () => {
+        const isHidden = expiredSection.classList.contains('hidden');
+        expiredSection.classList.toggle('hidden', !isHidden);
+        toggleExpiredBtn.setAttribute('aria-expanded', String(isHidden));
+        toggleExpiredBtn.querySelector('span').textContent = isHidden ? 'Hide Expired Offers' : 'View Expired Offers (2)';
+      });
+
+      document.querySelectorAll('.copy-code-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const label = btn.querySelector('span');
+          const orig = label.textContent;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(btn.dataset.code).catch(() => {});
+          }
+          label.textContent = 'Copied';
+          setTimeout(() => { label.textContent = orig; }, 1500);
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

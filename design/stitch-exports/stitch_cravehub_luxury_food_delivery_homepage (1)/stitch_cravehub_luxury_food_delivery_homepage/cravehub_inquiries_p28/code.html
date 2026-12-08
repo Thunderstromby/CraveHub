@@ -1,0 +1,509 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CraveHub Administration — Inquiries</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#354619',
+        'on-primary': '#FFFFFF',
+        'olive': '#77842D',
+        'on-olive': '#131313',
+        'accent': '#C6FF00',
+        'on-accent': '#161813',
+        'surface': '#F5EFE5',
+        'on-surface': '#161813',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFE8DA',
+        'surface-container': '#EAE2D3',
+        'on-surface-variant': '#596748',
+        'outline': '#75786C',
+        'outline-variant': '#D4D8C9',
+        'success': '#2E5A27',
+        'on-success': '#FFFFFF',
+        'warning': '#7A5800',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Collapsible Light Ivory Left Sidebar (Exact P18 Shell, Inquiries Active) -->
+    <aside id="admin-sidebar" aria-label="Admin navigation" class="hidden lg:flex lg:flex-col w-60 shrink-0 bg-surface border-r border-outline-variant min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="h-16 px-4 border-b border-outline-variant flex items-center justify-between gap-2">
+        <a href="/manage/" class="inline-flex items-center gap-2.5 overflow-hidden">
+          <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgYXJpYS1oaWRkZW49InRydWUiPgogIDxwYXRoIGQ9Ik0xMCAyNi41VjI5QzEwIDI5LjgyODQgMTAuNjcxNiAzMC41IDExLjUgMzAuNUgyNC41QzI1LjMyODQgMzAuNSAyNiAyOS44Mjg0IDI2IDI5VjI2LjUiIHN0cm9rZT0iIzM1NDYxOSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik05LjUgMjYuNUgyNi41QzI3LjIgMjYuNSAyNy44IDI1LjkgMjcuOCAyNS4yVjIyLjhDMjkuOSAyMi4xIDMxLjUgMjAuMSAzMS41IDE3LjdDMzEuNSAxNC44IDI5LjIgMTIuNSAyNi4zIDEyLjVDMjUuOSAxMi41IDI1LjUgMTIuNSAyNS4xIDEyLjZDMjQuMiA5LjQgMjEuNCA3IDE4IDdDMTQuNiA3IDExLjggOS40IDEwLjkgMTIuNkMxMC41IDEyLjUgMTAuMSAxMi41IDkuNyAxMi41QzYuOCAxMi41IDQuNSAxNC44IDQuNSAxNy43QzQuNSAyMC4xIDYuMSAyMi4xIDguMiAyMi44VjI1LjJDOC4yIDI1LjkgOC44IDI2LjUgOS41IDI2LjVaIiBzdHJva2U9IiMzNTQ2MTkiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cGF0aCBkPSJNMTQgMjEuNVYyMy41TTE4IDIwLjVWMjMuNU0yMiAyMS41VjIzLjUiIHN0cm9rZT0iIzc3ODQyRCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==" alt="CraveHub Logo" class="w-7 h-7 shrink-0">
+          <span class="sidebar-label font-title text-title-md text-on-surface whitespace-nowrap" data-design-text-token="title-md">CraveHub Admin</span>
+        </a>
+        <button id="sidebar-collapse-btn" type="button" aria-label="Collapse sidebar" class="w-8 h-8 rounded-md flex items-center justify-center text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">dock_to_left</span>
+        </button>
+      </div>
+
+      <nav class="flex-1 p-3 flex flex-col gap-5 overflow-y-auto">
+        <div class="flex flex-col gap-1">
+          <span class="sidebar-label px-3 py-1 font-label text-label-sm uppercase tracking-widest text-on-surface-variant" data-design-text-token="label-sm">Insights</span>
+          <a href="/manage/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">dashboard</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Overview</span>
+          </a>
+          <a href="/manage/analytics/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">monitoring</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Analytics</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <span class="sidebar-label px-3 py-1 font-label text-label-sm uppercase tracking-widest text-on-surface-variant" data-design-text-token="label-sm">Catalog</span>
+          <a href="/manage/restaurants/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">storefront</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Restaurants</span>
+          </a>
+          <a href="/manage/cuisines/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">restaurant</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Cuisines</span>
+          </a>
+          <a href="/manage/categories/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">category</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Categories</span>
+          </a>
+          <a href="/manage/foods/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">lunch_dining</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Foods</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <span class="sidebar-label px-3 py-1 font-label text-label-sm uppercase tracking-widest text-on-surface-variant" data-design-text-token="label-sm">Operations</span>
+          <a href="/manage/orders/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">receipt_long</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Orders</span>
+          </a>
+          <a href="/manage/customers/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">group</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Customers</span>
+          </a>
+          <a href="/manage/inquiries/" aria-current="page" class="flex items-center gap-3 px-3 py-2 rounded-md bg-surface-container text-primary font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">mail</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Inquiries</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <span class="sidebar-label px-3 py-1 font-label text-label-sm uppercase tracking-widest text-on-surface-variant" data-design-text-token="label-sm">Content</span>
+          <a href="/manage/promotions/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">local_offer</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Promotions</span>
+          </a>
+          <a href="/manage/content/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">article</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Content</span>
+          </a>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- Mobile Slide-Out Drawer -->
+    <div id="mobile-drawer" class="hidden fixed inset-0 z-50 lg:hidden flex">
+      <div id="drawer-backdrop" class="fixed inset-0 bg-on-surface/30"></div>
+      <aside class="relative w-64 max-w-xs bg-surface border-r border-outline-variant min-h-[1024px] flex flex-col z-10" data-stitch-vh="min-h-[1024px]===min-h-screen">
+        <div class="h-16 px-4 border-b border-outline-variant flex items-center justify-between">
+          <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">CraveHub Admin</span>
+          <button id="drawer-close-btn" type="button" aria-label="Close navigation" class="w-8 h-8 rounded-md flex items-center justify-center text-on-surface-variant hover:text-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <nav class="p-3 flex flex-col gap-2">
+          <a href="/manage/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Overview</a>
+          <a href="/manage/analytics/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Analytics</a>
+          <a href="/manage/restaurants/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Restaurants</a>
+          <a href="/manage/cuisines/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Cuisines</a>
+          <a href="/manage/categories/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Categories</a>
+          <a href="/manage/foods/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Foods</a>
+          <a href="/manage/orders/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Orders</a>
+          <a href="/manage/customers/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Customers</a>
+          <a href="/manage/inquiries/" class="px-3 py-2 rounded-md bg-surface-container text-primary font-label text-label-md" data-design-text-token="label-md">Inquiries</a>
+          <a href="/manage/promotions/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Promotions</a>
+          <a href="/manage/content/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Content</a>
+        </nav>
+      </aside>
+    </div>
+
+    <!-- Right Workspace Column -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Slim Topbar -->
+      <header class="h-16 bg-surface-container-lowest border-b border-outline-variant px-gutter-md md:px-gutter-lg lg:px-gutter-xl flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <button id="mobile-menu-btn" type="button" aria-label="Open admin navigation" class="lg:hidden w-9 h-9 rounded-md border border-outline-variant flex items-center justify-center text-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+          <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">
+            CraveHub Administration / Operations / Inquiries
+          </span>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-full bg-surface-container text-primary font-label text-label-md flex items-center justify-center" data-design-text-token="label-md">AT</span>
+            <div class="hidden sm:flex flex-col">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Amina Tariq</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Operations Admin</span>
+            </div>
+          </div>
+          <a href="/manage/login/" class="inline-flex items-center gap-1.5 rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-md text-on-surface hover:bg-surface-container-low">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+            <span data-design-text-token="label-md">Logout</span>
+          </a>
+        </div>
+      </header>
+
+      <!-- Inquiry Inbox Workspace -->
+      <main class="flex-1 p-gutter-md md:p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg">
+
+        <!-- Header -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-1">
+            <h1 class="font-title text-headline-lg-mobile lg:text-headline-md text-on-surface" data-design-text-token="headline-md">
+              Inquiries
+            </h1>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              Review contact form submissions from customers and prospective partner kitchens, and update their status.
+            </p>
+          </div>
+        </div>
+
+        <!-- 1. New / Read / Resolved Filters -->
+        <div class="flex flex-wrap items-center gap-2 border-b border-outline-variant pb-3" role="tablist" aria-label="Filter inquiries by status">
+          <button type="button" role="tab" aria-selected="true" data-filter="all" class="inq-filter rounded-md bg-primary text-on-primary px-4 py-2 font-label text-label-md">
+            <span data-design-text-token="label-md">All (5)</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-filter="New" class="inq-filter rounded-md bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-on-surface px-4 py-2 font-label text-label-md">
+            <span data-design-text-token="label-md">New (2)</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-filter="Read" class="inq-filter rounded-md bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-on-surface px-4 py-2 font-label text-label-md">
+            <span data-design-text-token="label-md">Read (2)</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-filter="Resolved" class="inq-filter rounded-md bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-on-surface px-4 py-2 font-label text-label-md">
+            <span data-design-text-token="label-md">Resolved (1)</span>
+          </button>
+        </div>
+
+        <!-- Inbox List + Message Detail Pane -->
+        <section id="inquiries-inbox" aria-label="Inquiry inbox" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+          <!-- Left List Pane -->
+          <div class="lg:col-span-5 bg-surface-container-lowest rounded-md border border-outline-variant divide-y divide-outline-variant overflow-hidden">
+
+            <button type="button" class="inq-item w-full text-left p-gutter-md bg-surface hover:bg-surface/80 flex flex-col gap-1.5" data-id="inq-1" data-status="New">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Faisal Mehmood</span>
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-surface-container-lowest border border-outline-variant px-2 py-0.5 font-label text-label-sm text-primary">
+                  <span class="w-1.5 h-1.5 rounded-full bg-primary" aria-hidden="true"></span>
+                  <span data-design-text-token="label-sm">New</span>
+                </span>
+              </div>
+              <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Partner kitchen onboarding — Gulberg II</span>
+              <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">07 Dec 2026, 18:24</span>
+            </button>
+
+            <button type="button" class="inq-item w-full text-left p-gutter-md hover:bg-surface/60 flex flex-col gap-1.5" data-id="inq-2" data-status="New">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Hira Adnan</span>
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-surface border border-outline-variant px-2 py-0.5 font-label text-label-sm text-primary">
+                  <span class="w-1.5 h-1.5 rounded-full bg-primary" aria-hidden="true"></span>
+                  <span data-design-text-token="label-sm">New</span>
+                </span>
+              </div>
+              <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Question about COD receipt for #CH-2025</span>
+              <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">07 Dec 2026, 15:40</span>
+            </button>
+
+            <button type="button" class="inq-item w-full text-left p-gutter-md hover:bg-surface/60 flex flex-col gap-1.5" data-id="inq-3" data-status="Read">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Usman Tariq</span>
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-surface border border-outline-variant px-2 py-0.5 font-label text-label-sm text-warning">
+                  <span class="w-1.5 h-1.5 rounded-full bg-warning" aria-hidden="true"></span>
+                  <span data-design-text-token="label-sm">Read</span>
+                </span>
+              </div>
+              <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Allergen info for Margherita Sourdough</span>
+              <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">06 Dec 2026, 20:15</span>
+            </button>
+
+            <button type="button" class="inq-item w-full text-left p-gutter-md hover:bg-surface/60 flex flex-col gap-1.5" data-id="inq-4" data-status="Read">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Nadia Khan</span>
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-surface border border-outline-variant px-2 py-0.5 font-label text-label-sm text-warning">
+                  <span class="w-1.5 h-1.5 rounded-full bg-warning" aria-hidden="true"></span>
+                  <span data-design-text-token="label-sm">Read</span>
+                </span>
+              </div>
+              <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Delivery coverage in DHA Phase 6</span>
+              <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">06 Dec 2026, 13:05</span>
+            </button>
+
+            <button type="button" class="inq-item w-full text-left p-gutter-md hover:bg-surface/60 flex flex-col gap-1.5" data-id="inq-5" data-status="Resolved">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Kamran Aziz</span>
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-surface border border-outline-variant px-2 py-0.5 font-label text-label-sm text-success">
+                  <span class="w-1.5 h-1.5 rounded-full bg-success" aria-hidden="true"></span>
+                  <span data-design-text-token="label-sm">Resolved</span>
+                </span>
+              </div>
+              <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Coupon CRAVE200 minimum subtotal query</span>
+              <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">05 Dec 2026, 17:48</span>
+            </button>
+
+          </div>
+
+          <!-- 2 & 3. Right Message-Detail Pane & Status Actions (No Email Reply or Ticket Thread) -->
+          <div class="lg:col-span-7 bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-lg">
+            <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-3 pb-gutter-md border-b border-outline-variant">
+              <div class="flex items-start gap-3">
+                <span class="w-10 h-10 rounded-full bg-surface border border-outline-variant flex items-center justify-center text-primary shrink-0">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+                </span>
+                <div class="flex flex-col gap-1">
+                  <h2 id="detail-subject" class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Partner kitchen onboarding — Gulberg II</h2>
+                  <span id="detail-sender" class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Faisal Mehmood · faisal.mehmood@lahoregrill.pk</span>
+                  <span id="detail-date" class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">Received 07 Dec 2026, 18:24</span>
+                </div>
+              </div>
+
+              <span id="detail-status-badge" class="inline-flex items-center gap-1.5 rounded-full bg-surface border border-outline-variant px-2.5 py-0.5 font-label text-label-sm text-primary shrink-0 self-start">
+                <span class="w-1.5 h-1.5 rounded-full bg-primary" aria-hidden="true"></span>
+                <span data-design-text-token="label-sm">New</span>
+              </span>
+            </div>
+
+            <div class="rounded-md bg-surface border border-outline-variant p-gutter-md">
+              <p id="detail-body" class="font-body text-body-lg text-on-surface max-w-prose text-pretty" data-design-text-token="body-lg">
+                Hello CraveHub team, we operate an independent charcoal BBQ kitchen in Gulberg II, Lahore, and would like to list our menu on CraveHub with Cash on Delivery. Please let us know what menu details and photos are needed for review.
+              </p>
+            </div>
+
+            <div class="pt-3 border-t border-outline-variant flex flex-wrap items-center justify-between gap-3">
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                Update inquiry status after reviewing externally.
+              </span>
+              <div class="flex items-center gap-2">
+                <button id="mark-read-btn" type="button" class="rounded-md border border-outline-variant px-4 py-2 font-label text-label-md text-on-surface hover:bg-surface-container-low">
+                  <span data-design-text-token="label-md">Mark as Read</span>
+                </button>
+                <button id="mark-resolved-btn" type="button" class="rounded-md bg-primary text-on-primary px-4 py-2 font-label text-label-md hover:opacity-90">
+                  <span data-design-text-token="label-md">Mark as Resolved</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- Empty State (hidden by default; shown when filtered view has 0 items) -->
+        <section id="inquiries-empty-state" aria-label="Empty inquiries state" class="hidden bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl flex flex-col items-center text-center gap-3">
+          <span class="w-12 h-12 rounded-full bg-surface border border-outline-variant flex items-center justify-center text-on-surface-variant">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">mail</span>
+          </span>
+          <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">No inquiries in this view</h2>
+          <p class="font-body text-body-md text-on-surface-variant max-w-md" data-design-text-token="body-md">
+            There are currently no contact form messages matching this status filter.
+          </p>
+        </section>
+
+      </main>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const sidebar = document.getElementById('admin-sidebar');
+      const collapseBtn = document.getElementById('sidebar-collapse-btn');
+      if (collapseBtn && sidebar) {
+        collapseBtn.addEventListener('click', () => {
+          const collapsed = sidebar.classList.toggle('w-20');
+          sidebar.classList.toggle('w-60', !collapsed);
+          sidebar.querySelectorAll('.sidebar-label').forEach((el) => el.classList.toggle('hidden', collapsed));
+        });
+      }
+
+      const drawer = document.getElementById('mobile-drawer');
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const closeBtn = document.getElementById('drawer-close-btn');
+      const backdrop = document.getElementById('drawer-backdrop');
+      if (mobileBtn && drawer) mobileBtn.addEventListener('click', () => drawer.classList.remove('hidden'));
+      if (closeBtn && drawer) closeBtn.addEventListener('click', () => drawer.classList.add('hidden'));
+      if (backdrop && drawer) backdrop.addEventListener('click', () => drawer.classList.add('hidden'));
+
+      const inquiries = {
+        'inq-1': {
+          sender: 'Faisal Mehmood · faisal.mehmood@lahoregrill.pk',
+          subject: 'Partner kitchen onboarding — Gulberg II',
+          date: 'Received 07 Dec 2026, 18:24',
+          status: 'New',
+          body: 'Hello CraveHub team, we operate an independent charcoal BBQ kitchen in Gulberg II, Lahore, and would like to list our menu on CraveHub with Cash on Delivery. Please let us know what menu details and photos are needed for review.'
+        },
+        'inq-2': {
+          sender: 'Hira Adnan · hira.adnan@mail.pk',
+          subject: 'Question about COD receipt for #CH-2025',
+          date: 'Received 07 Dec 2026, 15:40',
+          status: 'New',
+          body: 'Hi, could you confirm whether my Cash on Delivery receipt for order #CH-2025 is available in my Order History? I need the itemized total in PKR for a team lunch reimbursement.'
+        },
+        'inq-3': {
+          sender: 'Usman Tariq · usman.tariq@mail.pk',
+          subject: 'Allergen info for Margherita Sourdough',
+          date: 'Received 06 Dec 2026, 20:15',
+          status: 'Read',
+          body: 'Could you please confirm if Pizza Square uses tree nuts or pine nuts in their basil oil garnish on the Margherita Sourdough?'
+        },
+        'inq-4': {
+          sender: 'Nadia Khan · nadia.khan@mail.pk',
+          subject: 'Delivery coverage in DHA Phase 6',
+          date: 'Received 06 Dec 2026, 13:05',
+          status: 'Read',
+          body: 'I noticed Burger Point delivers to Phase 5—are there plans to expand delivery coverage to DHA Phase 6 soon?'
+        },
+        'inq-5': {
+          sender: 'Kamran Aziz · kamran.aziz@mail.pk',
+          subject: 'Coupon CRAVE200 minimum subtotal query',
+          date: 'Received 05 Dec 2026, 17:48',
+          status: 'Resolved',
+          body: 'Does the Rs. 1,200 minimum subtotal for CRAVE200 include the Rs. 150 delivery fee or food items only? Thanks!'
+        }
+      };
+
+      let activeId = 'inq-1';
+      const items = Array.from(document.querySelectorAll('.inq-item'));
+      const filters = Array.from(document.querySelectorAll('.inq-filter'));
+      const inbox = document.getElementById('inquiries-inbox');
+      const emptyState = document.getElementById('inquiries-empty-state');
+
+      function renderDetail(id) {
+        activeId = id;
+        const d = inquiries[id];
+        if (!d) return;
+        document.getElementById('detail-subject').textContent = d.subject;
+        document.getElementById('detail-sender').textContent = d.sender;
+        document.getElementById('detail-date').textContent = d.date;
+        document.getElementById('detail-body').textContent = d.body;
+        document.getElementById('detail-status-badge').querySelector('span:last-child').textContent = d.status;
+      }
+
+      items.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          items.forEach((b) => b.classList.remove('bg-surface'));
+          btn.classList.add('bg-surface');
+          renderDetail(btn.dataset.id);
+        });
+      });
+
+      filters.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const f = tab.dataset.filter;
+          filters.forEach((t) => {
+            const active = t.dataset.filter === f;
+            t.setAttribute('aria-selected', String(active));
+            t.className = active
+              ? 'inq-filter rounded-md bg-primary text-on-primary px-4 py-2 font-label text-label-md'
+              : 'inq-filter rounded-md bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-on-surface px-4 py-2 font-label text-label-md';
+          });
+          let visibleCount = 0;
+          items.forEach((item) => {
+            const show = f === 'all' || item.dataset.status === f;
+            item.classList.toggle('hidden', !show);
+            if (show) visibleCount++;
+          });
+          inbox.classList.toggle('hidden', visibleCount === 0);
+          emptyState.classList.toggle('hidden', visibleCount > 0);
+        });
+      });
+
+      document.getElementById('mark-read-btn').addEventListener('click', () => {
+        inquiries[activeId].status = 'Read';
+        renderDetail(activeId);
+      });
+
+      document.getElementById('mark-resolved-btn').addEventListener('click', () => {
+        inquiries[activeId].status = 'Resolved';
+        renderDetail(activeId);
+      });
+    })();
+  </script>
+
+
+</body></html>

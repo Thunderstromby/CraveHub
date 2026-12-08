@@ -1,0 +1,561 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CraveHub Administration — Menu Categories</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#354619',
+        'on-primary': '#FFFFFF',
+        'olive': '#77842D',
+        'on-olive': '#131313',
+        'accent': '#C6FF00',
+        'on-accent': '#161813',
+        'surface': '#F5EFE5',
+        'on-surface': '#161813',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFE8DA',
+        'surface-container': '#EAE2D3',
+        'on-surface-variant': '#596748',
+        'outline': '#75786C',
+        'outline-variant': '#D4D8C9',
+        'success': '#2E5A27',
+        'on-success': '#FFFFFF',
+        'warning': '#7A5800',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Collapsible Light Ivory Left Sidebar (Exact P18 Shell, Categories Active) -->
+    <aside id="admin-sidebar" aria-label="Admin navigation" class="hidden lg:flex lg:flex-col w-60 shrink-0 bg-surface border-r border-outline-variant min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="h-16 px-4 border-b border-outline-variant flex items-center justify-between gap-2">
+        <a href="/manage/" class="inline-flex items-center gap-2.5 overflow-hidden">
+          <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgYXJpYS1oaWRkZW49InRydWUiPgogIDxwYXRoIGQ9Ik0xMCAyNi41VjI5QzEwIDI5LjgyODQgMTAuNjcxNiAzMC41IDExLjUgMzAuNUgyNC41QzI1LjMyODQgMzAuNSAyNiAyOS44Mjg0IDI2IDI5VjI2LjUiIHN0cm9rZT0iIzM1NDYxOSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik05LjUgMjYuNUgyNi41QzI3LjIgMjYuNSAyNy44IDI1LjkgMjcuOCAyNS4yVjIyLjhDMjkuOSAyMi4xIDMxLjUgMjAuMSAzMS41IDE3LjdDMzEuNSAxNC44IDI5LjIgMTIuNSAyNi4zIDEyLjVDMjUuOSAxMi41IDI1LjUgMTIuNSAyNS4xIDEyLjZDMjQuMiA5LjQgMjEuNCA3IDE4IDdDMTQuNiA3IDExLjggOS40IDEwLjkgMTIuNkMxMC41IDEyLjUgMTAuMSAxMi41IDkuNyAxMi41QzYuOCAxMi41IDQuNSAxNC44IDQuNSAxNy43QzQuNSAyMC4xIDYuMSAyMi4xIDguMiAyMi44VjI1LjJDOC4yIDI1LjkgOC44IDI2LjUgOS41IDI2LjVaIiBzdHJva2U9IiMzNTQ2MTkiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cGF0aCBkPSJNMTQgMjEuNVYyMy41TTE4IDIwLjVWMjMuNU0yMiAyMS41VjIzLjUiIHN0cm9rZT0iIzc3ODQyRCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==" alt="CraveHub Logo" class="w-7 h-7 shrink-0">
+          <span class="sidebar-label font-title text-title-md text-on-surface whitespace-nowrap" data-design-text-token="title-md">CraveHub Admin</span>
+        </a>
+        <button id="sidebar-collapse-btn" type="button" aria-label="Collapse sidebar" class="w-8 h-8 rounded-md flex items-center justify-center text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">dock_to_left</span>
+        </button>
+      </div>
+
+      <nav class="flex-1 p-3 flex flex-col gap-5 overflow-y-auto">
+        <div class="flex flex-col gap-1">
+          <span class="sidebar-label px-3 py-1 font-label text-label-sm uppercase tracking-widest text-on-surface-variant" data-design-text-token="label-sm">Insights</span>
+          <a href="/manage/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">dashboard</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Overview</span>
+          </a>
+          <a href="/manage/analytics/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">monitoring</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Analytics</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <span class="sidebar-label px-3 py-1 font-label text-label-sm uppercase tracking-widest text-on-surface-variant" data-design-text-token="label-sm">Catalog</span>
+          <a href="/manage/restaurants/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">storefront</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Restaurants</span>
+          </a>
+          <a href="/manage/cuisines/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">restaurant</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Cuisines</span>
+          </a>
+          <a href="/manage/categories/" aria-current="page" class="flex items-center gap-3 px-3 py-2 rounded-md bg-surface-container text-primary font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">category</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Categories</span>
+          </a>
+          <a href="/manage/foods/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">lunch_dining</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Foods</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <span class="sidebar-label px-3 py-1 font-label text-label-sm uppercase tracking-widest text-on-surface-variant" data-design-text-token="label-sm">Operations</span>
+          <a href="/manage/orders/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">receipt_long</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Orders</span>
+          </a>
+          <a href="/manage/customers/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">group</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Customers</span>
+          </a>
+          <a href="/manage/inquiries/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">mail</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Inquiries</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <span class="sidebar-label px-3 py-1 font-label text-label-sm uppercase tracking-widest text-on-surface-variant" data-design-text-token="label-sm">Content</span>
+          <a href="/manage/promotions/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">local_offer</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Promotions</span>
+          </a>
+          <a href="/manage/content/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">article</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Content</span>
+          </a>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- Mobile Slide-Out Drawer -->
+    <div id="mobile-drawer" class="hidden fixed inset-0 z-50 lg:hidden flex">
+      <div id="drawer-backdrop" class="fixed inset-0 bg-on-surface/30"></div>
+      <aside class="relative w-64 max-w-xs bg-surface border-r border-outline-variant min-h-[1024px] flex flex-col z-10" data-stitch-vh="min-h-[1024px]===min-h-screen">
+        <div class="h-16 px-4 border-b border-outline-variant flex items-center justify-between">
+          <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">CraveHub Admin</span>
+          <button id="drawer-close-btn" type="button" aria-label="Close navigation" class="w-8 h-8 rounded-md flex items-center justify-center text-on-surface-variant hover:text-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <nav class="p-3 flex flex-col gap-2">
+          <a href="/manage/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Overview</a>
+          <a href="/manage/analytics/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Analytics</a>
+          <a href="/manage/restaurants/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Restaurants</a>
+          <a href="/manage/cuisines/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Cuisines</a>
+          <a href="/manage/categories/" class="px-3 py-2 rounded-md bg-surface-container text-primary font-label text-label-md" data-design-text-token="label-md">Categories</a>
+          <a href="/manage/foods/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Foods</a>
+          <a href="/manage/orders/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Orders</a>
+          <a href="/manage/customers/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Customers</a>
+          <a href="/manage/inquiries/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Inquiries</a>
+          <a href="/manage/promotions/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Promotions</a>
+          <a href="/manage/content/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Content</a>
+        </nav>
+      </aside>
+    </div>
+
+    <!-- Right Workspace Column -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Slim Topbar -->
+      <header class="h-16 bg-surface-container-lowest border-b border-outline-variant px-gutter-md md:px-gutter-lg lg:px-gutter-xl flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <button id="mobile-menu-btn" type="button" aria-label="Open admin navigation" class="lg:hidden w-9 h-9 rounded-md border border-outline-variant flex items-center justify-center text-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+          <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">
+            CraveHub Administration / Catalog / Categories
+          </span>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-full bg-surface-container text-primary font-label text-label-md flex items-center justify-center" data-design-text-token="label-md">AT</span>
+            <div class="hidden sm:flex flex-col">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Amina Tariq</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Operations Admin</span>
+            </div>
+          </div>
+          <a href="/manage/login/" class="inline-flex items-center gap-1.5 rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-md text-on-surface hover:bg-surface-container-low">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+            <span data-design-text-token="label-md">Logout</span>
+          </a>
+        </div>
+      </header>
+
+      <!-- Workspace Content -->
+      <main class="flex-1 p-gutter-md md:p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg max-w-6xl">
+
+        <!-- Header + Add Category -->
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-1">
+            <h1 class="font-title text-headline-lg-mobile lg:text-headline-md text-on-surface" data-design-text-token="headline-md">
+              Menu Categories
+            </h1>
+            <p class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">
+              7 categories across 4 restaurants
+            </p>
+          </div>
+
+          <button id="add-category-btn" type="button" class="inline-flex items-center justify-center gap-2 rounded-md bg-primary text-on-primary px-4 py-2 font-label text-label-md hover:opacity-90 shrink-0 self-start md:self-auto">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span data-design-text-token="label-md">Add Category</span>
+          </button>
+        </div>
+
+        <!-- 1. Clear Restaurant Selector + Category Search Before Category List -->
+        <div class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-md flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-md">
+          <div class="flex items-center gap-3">
+            <label for="restaurant-filter" class="font-label text-label-md text-on-surface shrink-0" data-design-text-token="label-md">
+              Restaurant
+            </label>
+            <select id="restaurant-filter" class="w-full sm:w-56 rounded-md border border-outline-variant bg-surface px-3.5 py-2 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+              <option value="all">All Restaurants</option>
+              <option value="Burger Point">Burger Point</option>
+              <option value="Biryani House">Biryani House</option>
+              <option value="Pizza Square">Pizza Square</option>
+              <option value="Karahi Darbar">Karahi Darbar</option>
+            </select>
+          </div>
+
+          <div class="relative flex-1">
+            <span class="material-symbols-outlined text-title-md text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+            <input id="category-search" type="search" aria-label="Search categories" placeholder="Search categories..." class="w-full rounded-md border border-outline-variant bg-surface pl-10 pr-3.5 py-2 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-primary">
+          </div>
+        </div>
+
+        <!-- Separate In-Use Archive Error Banner (hidden by default) -->
+        <div id="category-inuse-error" role="alert" class="hidden rounded-md bg-surface-container-lowest border border-error p-gutter-md flex items-center justify-between gap-4">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-title-lg text-error" aria-hidden="true">error</span>
+            <span id="category-inuse-msg" class="font-body text-body-md text-error" data-design-text-token="body-md">
+              Cannot archive this category while food items are assigned to it.
+            </span>
+          </div>
+          <button id="dismiss-cat-inuse" type="button" class="font-label text-label-md text-on-surface-variant hover:text-on-surface shrink-0">
+            <span data-design-text-token="label-md">Dismiss</span>
+          </button>
+        </div>
+
+        <!-- 2. Category Table with Food Counts -->
+        <section id="categories-table-section" aria-label="Menu categories table" class="bg-surface-container-lowest rounded-md border border-outline-variant shadow-sm overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-outline-variant bg-surface-container-low font-label text-label-sm text-on-surface-variant">
+                  <th class="py-3 px-4 font-semibold" data-design-text-token="label-sm">Category Name</th>
+                  <th class="py-3 px-4 font-semibold" data-design-text-token="label-sm">Restaurant</th>
+                  <th class="py-3 px-4 font-semibold text-right" data-design-text-token="label-sm">Food Count</th>
+                  <th class="py-3 px-4 font-semibold text-right" data-design-text-token="label-sm">Actions</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-outline-variant font-body text-body-md text-on-surface">
+                <tr class="category-row hover:bg-surface/60" data-name="Smash Burgers" data-restaurant="Burger Point" data-foods="4">
+                  <td class="py-3.5 px-4 font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Smash Burgers</td>
+                  <td class="py-3.5 px-4 text-on-surface-variant" data-design-text-token="body-md">Burger Point</td>
+                  <td class="py-3.5 px-4 text-right font-label text-label-md tabular-nums" data-design-text-token="label-md">4 items</td>
+                  <td class="py-3.5 px-4 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" class="edit-cat-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-on-surface hover:bg-surface-container-low" data-cat="Smash Burgers" data-rest="Burger Point"><span data-design-text-token="label-sm">Edit</span></button>
+                      <button type="button" class="archive-cat-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-error hover:bg-surface-container-low" data-cat="Smash Burgers" data-foods="4"><span data-design-text-token="label-sm">Archive</span></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr class="category-row hover:bg-surface/60" data-name="Sides &amp; Fries" data-restaurant="Burger Point" data-foods="3">
+                  <td class="py-3.5 px-4 font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Sides &amp; Fries</td>
+                  <td class="py-3.5 px-4 text-on-surface-variant" data-design-text-token="body-md">Burger Point</td>
+                  <td class="py-3.5 px-4 text-right font-label text-label-md tabular-nums" data-design-text-token="label-md">3 items</td>
+                  <td class="py-3.5 px-4 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" class="edit-cat-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-on-surface hover:bg-surface-container-low" data-cat="Sides &amp; Fries" data-rest="Burger Point"><span data-design-text-token="label-sm">Edit</span></button>
+                      <button type="button" class="archive-cat-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-error hover:bg-surface-container-low" data-cat="Sides &amp; Fries" data-foods="3"><span data-design-text-token="label-sm">Archive</span></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr class="category-row hover:bg-surface/60" data-name="Shakes" data-restaurant="Burger Point" data-foods="2">
+                  <td class="py-3.5 px-4 font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Shakes</td>
+                  <td class="py-3.5 px-4 text-on-surface-variant" data-design-text-token="body-md">Burger Point</td>
+                  <td class="py-3.5 px-4 text-right font-label text-label-md tabular-nums" data-design-text-token="label-md">2 items</td>
+                  <td class="py-3.5 px-4 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" class="edit-cat-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-on-surface hover:bg-surface-container-low" data-cat="Shakes" data-rest="Burger Point"><span data-design-text-token="label-sm">Edit</span></button>
+                      <button type="button" class="archive-cat-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-error hover:bg-surface-container-low" data-cat="Shakes" data-foods="2"><span data-design-text-token="label-sm">Archive</span></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr class="category-row hover:bg-surface/60" data-name="Dum Biryani" data-restaurant="Biryani House" data-foods="5">
+                  <td class="py-3.5 px-4 font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Dum Biryani</td>
+                  <td class="py-3.5 px-4 text-on-surface-variant" data-design-text-token="body-md">Biryani House</td>
+                  <td class="py-3.5 px-4 text-right font-label text-label-md tabular-nums" data-design-text-token="label-md">5 items</td>
+                  <td class="py-3.5 px-4 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" class="edit-cat-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-on-surface hover:bg-surface-container-low" data-cat="Dum Biryani" data-rest="Biryani House"><span data-design-text-token="label-sm">Edit</span></button>
+                      <button type="button" class="archive-cat-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-error hover:bg-surface-container-low" data-cat="Dum Biryani" data-foods="5"><span data-design-text-token="label-sm">Archive</span></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr class="category-row hover:bg-surface/60" data-name="Sourdough Pizzas" data-restaurant="Pizza Square" data-foods="6">
+                  <td class="py-3.5 px-4 font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Sourdough Pizzas</td>
+                  <td class="py-3.5 px-4 text-on-surface-variant" data-design-text-token="body-md">Pizza Square</td>
+                  <td class="py-3.5 px-4 text-right font-label text-label-md tabular-nums" data-design-text-token="label-md">6 items</td>
+                  <td class="py-3.5 px-4 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" class="edit-cat-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-on-surface hover:bg-surface-container-low" data-cat="Sourdough Pizzas" data-rest="Pizza Square"><span data-design-text-token="label-sm">Edit</span></button>
+                      <button type="button" class="archive-cat-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-error hover:bg-surface-container-low" data-cat="Sourdough Pizzas" data-foods="6"><span data-design-text-token="label-sm">Archive</span></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr class="category-row hover:bg-surface/60" data-name="Charcoal BBQ" data-restaurant="Karahi Darbar" data-foods="4">
+                  <td class="py-3.5 px-4 font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Charcoal BBQ</td>
+                  <td class="py-3.5 px-4 text-on-surface-variant" data-design-text-token="body-md">Karahi Darbar</td>
+                  <td class="py-3.5 px-4 text-right font-label text-label-md tabular-nums" data-design-text-token="label-md">4 items</td>
+                  <td class="py-3.5 px-4 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" class="edit-cat-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-on-surface hover:bg-surface-container-low" data-cat="Charcoal BBQ" data-rest="Karahi Darbar"><span data-design-text-token="label-sm">Edit</span></button>
+                      <button type="button" class="archive-cat-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-error hover:bg-surface-container-low" data-cat="Charcoal BBQ" data-foods="4"><span data-design-text-token="label-sm">Archive</span></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr class="category-row hover:bg-surface/60" data-name="Seasonal Specials" data-restaurant="Karahi Darbar" data-foods="0">
+                  <td class="py-3.5 px-4 font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Seasonal Specials</td>
+                  <td class="py-3.5 px-4 text-on-surface-variant" data-design-text-token="body-md">Karahi Darbar</td>
+                  <td class="py-3.5 px-4 text-right font-label text-label-md tabular-nums text-on-surface-variant" data-design-text-token="label-md">0 items</td>
+                  <td class="py-3.5 px-4 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" class="edit-cat-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-on-surface hover:bg-surface-container-low" data-cat="Seasonal Specials" data-rest="Karahi Darbar"><span data-design-text-token="label-sm">Edit</span></button>
+                      <button type="button" class="archive-cat-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-error hover:bg-surface-container-low" data-cat="Seasonal Specials" data-foods="0"><span data-design-text-token="label-sm">Archive</span></button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Separate Empty State (hidden by default) -->
+        <div id="empty-categories-state" class="hidden bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-xl text-center flex flex-col items-center gap-3">
+          <span class="material-symbols-outlined text-headline-md text-on-surface-variant" aria-hidden="true">category</span>
+          <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">No categories found</h2>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+            Try clearing your search or create a new menu category for the selected restaurant.
+          </p>
+        </div>
+
+      </main>
+    </div>
+
+    <!-- Separate Category Editor Drawer (hidden by default; clearly identifies restaurant) -->
+    <div id="cat-editor-drawer" role="dialog" aria-modal="true" aria-labelledby="cat-editor-title" class="hidden fixed inset-0 z-50 flex justify-end">
+      <div id="cat-editor-backdrop" class="fixed inset-0 bg-on-surface/30"></div>
+      <div class="relative w-full max-w-md bg-surface-container-lowest border-l border-outline-variant min-h-[1024px] p-gutter-xl flex flex-col gap-gutter-lg z-10 shadow-lg" data-stitch-vh="min-h-[1024px]===min-h-screen">
+        <div class="flex items-center justify-between pb-gutter-md border-b border-outline-variant">
+          <h2 id="cat-editor-title" class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Edit Category</h2>
+          <button id="cat-editor-close" type="button" aria-label="Close editor" class="w-8 h-8 rounded-md flex items-center justify-center text-on-surface-variant hover:text-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <form id="cat-editor-form" class="flex flex-col gap-gutter-md" novalidate>
+          <div class="flex flex-col gap-1.5">
+            <label for="cat-restaurant-select" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Restaurant</label>
+            <select id="cat-restaurant-select" class="w-full rounded-md border border-outline-variant bg-surface px-3.5 py-2 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+              <option value="Burger Point">Burger Point</option>
+              <option value="Biryani House">Biryani House</option>
+              <option value="Pizza Square">Pizza Square</option>
+              <option value="Karahi Darbar">Karahi Darbar</option>
+            </select>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="cat-name-input" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Category Name</label>
+            <input id="cat-name-input" type="text" required value="Smash Burgers" class="w-full rounded-md border border-outline-variant bg-surface px-3.5 py-2 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+          </div>
+
+          <div class="pt-4 border-t border-outline-variant flex items-center justify-end gap-3">
+            <button id="cat-editor-cancel" type="button" class="rounded-md border border-outline-variant px-4 py-2 font-label text-label-md text-on-surface hover:bg-surface-container-low">
+              <span data-design-text-token="label-md">Cancel</span>
+            </button>
+            <button type="submit" class="rounded-md bg-primary text-on-primary px-5 py-2 font-label text-label-md hover:opacity-90">
+              <span data-design-text-token="label-md">Save Category</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Separate Archive Confirmation Modal (hidden by default) -->
+    <div id="cat-archive-modal" role="dialog" aria-modal="true" aria-labelledby="cat-archive-title" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4">
+      <div id="cat-archive-backdrop" class="fixed inset-0 bg-on-surface/30"></div>
+      <div class="relative w-full max-w-md bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-xl shadow-lg flex flex-col gap-gutter-md z-10">
+        <h2 id="cat-archive-title" class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Archive Category?</h2>
+        <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+          Archiving removes this empty category from the restaurant&#39;s menu navigation.
+        </p>
+        <div class="pt-2 flex items-center justify-end gap-3">
+          <button id="cat-archive-cancel" type="button" class="rounded-md border border-outline-variant px-4 py-2 font-label text-label-md text-on-surface hover:bg-surface-container-low">
+            <span data-design-text-token="label-md">Cancel</span>
+          </button>
+          <button id="cat-archive-confirm" type="button" class="rounded-md bg-error text-on-error px-4 py-2 font-label text-label-md hover:opacity-90">
+            <span data-design-text-token="label-md">Confirm Archive</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const sidebar = document.getElementById('admin-sidebar');
+      const collapseBtn = document.getElementById('sidebar-collapse-btn');
+      if (collapseBtn && sidebar) {
+        collapseBtn.addEventListener('click', () => {
+          const collapsed = sidebar.classList.toggle('w-20');
+          sidebar.classList.toggle('w-60', !collapsed);
+          sidebar.querySelectorAll('.sidebar-label').forEach((el) => el.classList.toggle('hidden', collapsed));
+        });
+      }
+
+      const drawer = document.getElementById('mobile-drawer');
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const closeBtn = document.getElementById('drawer-close-btn');
+      const backdrop = document.getElementById('drawer-backdrop');
+      if (mobileBtn && drawer) mobileBtn.addEventListener('click', () => drawer.classList.remove('hidden'));
+      if (closeBtn && drawer) closeBtn.addEventListener('click', () => drawer.classList.add('hidden'));
+      if (backdrop && drawer) backdrop.addEventListener('click', () => drawer.classList.add('hidden'));
+
+      const restFilter = document.getElementById('restaurant-filter');
+      const catSearch = document.getElementById('category-search');
+      const rows = Array.from(document.querySelectorAll('.category-row'));
+      const tableSec = document.getElementById('categories-table-section');
+      const emptyState = document.getElementById('empty-categories-state');
+
+      function filterRows() {
+        const rest = restFilter.value;
+        const q = catSearch.value.trim().toLowerCase();
+        let count = 0;
+        rows.forEach((row) => {
+          const matchRest = rest === 'all' || row.dataset.restaurant === rest;
+          const matchQ = row.dataset.name.toLowerCase().includes(q) || row.dataset.restaurant.toLowerCase().includes(q);
+          const show = matchRest && matchQ;
+          row.classList.toggle('hidden', !show);
+          if (show) count += 1;
+        });
+        tableSec.classList.toggle('hidden', count === 0);
+        emptyState.classList.toggle('hidden', count > 0);
+      }
+
+      restFilter.addEventListener('change', filterRows);
+      catSearch.addEventListener('input', filterRows);
+
+      const editorDrawer = document.getElementById('cat-editor-drawer');
+      const editorTitle = document.getElementById('cat-editor-title');
+      const catName = document.getElementById('cat-name-input');
+      const catRest = document.getElementById('cat-restaurant-select');
+      const closeEditor = () => editorDrawer.classList.add('hidden');
+
+      document.getElementById('add-category-btn').addEventListener('click', () => {
+        editorTitle.textContent = 'Add Category';
+        catName.value = '';
+        if (restFilter.value !== 'all') catRest.value = restFilter.value;
+        editorDrawer.classList.remove('hidden');
+      });
+
+      document.querySelectorAll('.edit-cat-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          editorTitle.textContent = `Edit ${btn.dataset.cat}`;
+          catName.value = btn.dataset.cat;
+          catRest.value = btn.dataset.rest;
+          editorDrawer.classList.remove('hidden');
+        });
+      });
+
+      document.getElementById('cat-editor-close').addEventListener('click', closeEditor);
+      document.getElementById('cat-editor-cancel').addEventListener('click', closeEditor);
+      document.getElementById('cat-editor-backdrop').addEventListener('click', closeEditor);
+      document.getElementById('cat-editor-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (catName.value.trim()) closeEditor();
+      });
+
+      const inUseError = document.getElementById('category-inuse-error');
+      const inUseMsg = document.getElementById('category-inuse-msg');
+      const archiveModal = document.getElementById('cat-archive-modal');
+      const closeArchive = () => archiveModal.classList.add('hidden');
+
+      document.querySelectorAll('.archive-cat-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const foods = Number(btn.dataset.foods || '0');
+          if (foods > 0) {
+            inUseMsg.textContent = `Cannot archive "${btn.dataset.cat}" because ${foods} food item(s) are currently assigned to it.`;
+            inUseError.classList.remove('hidden');
+          } else {
+            inUseError.classList.add('hidden');
+            archiveModal.classList.remove('hidden');
+          }
+        });
+      });
+
+      document.getElementById('dismiss-cat-inuse').addEventListener('click', () => inUseError.classList.add('hidden'));
+      document.getElementById('cat-archive-cancel').addEventListener('click', closeArchive);
+      document.getElementById('cat-archive-confirm').addEventListener('click', closeArchive);
+      document.getElementById('cat-archive-backdrop').addEventListener('click', closeArchive);
+    })();
+  </script>
+
+
+</body></html>

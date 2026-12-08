@@ -1,0 +1,759 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CraveHub Administration — Foods</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#354619',
+        'on-primary': '#FFFFFF',
+        'olive': '#77842D',
+        'on-olive': '#131313',
+        'accent': '#C6FF00',
+        'on-accent': '#161813',
+        'surface': '#F5EFE5',
+        'on-surface': '#161813',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFE8DA',
+        'surface-container': '#EAE2D3',
+        'on-surface-variant': '#596748',
+        'outline': '#75786C',
+        'outline-variant': '#D4D8C9',
+        'success': '#2E5A27',
+        'on-success': '#FFFFFF',
+        'warning': '#7A5800',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Collapsible Light Ivory Left Sidebar (Exact P18 Shell, Foods Active) -->
+    <aside id="admin-sidebar" aria-label="Admin navigation" class="hidden lg:flex lg:flex-col w-60 shrink-0 bg-surface border-r border-outline-variant min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="h-16 px-4 border-b border-outline-variant flex items-center justify-between gap-2">
+        <a href="/manage/" class="inline-flex items-center gap-2.5 overflow-hidden">
+          <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgYXJpYS1oaWRkZW49InRydWUiPgogIDxwYXRoIGQ9Ik0xMCAyNi41VjI5QzEwIDI5LjgyODQgMTAuNjcxNiAzMC41IDExLjUgMzAuNUgyNC41QzI1LjMyODQgMzAuNSAyNiAyOS44Mjg0IDI2IDI5VjI2LjUiIHN0cm9rZT0iIzM1NDYxOSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik05LjUgMjYuNUgyNi41QzI3LjIgMjYuNSAyNy44IDI1LjkgMjcuOCAyNS4yVjIyLjhDMjkuOSAyMi4xIDMxLjUgMjAuMSAzMS41IDE3LjdDMzEuNSAxNC44IDI5LjIgMTIuNSAyNi4zIDEyLjVDMjUuOSAxMi41IDI1LjUgMTIuNSAyNS4xIDEyLjZDMjQuMiA5LjQgMjEuNCA3IDE4IDdDMTQuNiA3IDExLjggOS40IDEwLjkgMTIuNkMxMC41IDEyLjUgMTAuMSAxMi41IDkuNyAxMi41QzYuOCAxMi41IDQuNSAxNC44IDQuNSAxNy43QzQuNSAyMC4xIDYuMSAyMi4xIDguMiAyMi44VjI1LjJDOC4yIDI1LjkgOC44IDI2LjUgOS41IDI2LjVaIiBzdHJva2U9IiMzNTQ2MTkiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cGF0aCBkPSJNMTQgMjEuNVYyMy41TTE4IDIwLjVWMjMuNU0yMiAyMS41VjIzLjUiIHN0cm9rZT0iIzc3ODQyRCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==" alt="CraveHub Logo" class="w-7 h-7 shrink-0">
+          <span class="sidebar-label font-title text-title-md text-on-surface whitespace-nowrap" data-design-text-token="title-md">CraveHub Admin</span>
+        </a>
+        <button id="sidebar-collapse-btn" type="button" aria-label="Collapse sidebar" class="w-8 h-8 rounded-md flex items-center justify-center text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">dock_to_left</span>
+        </button>
+      </div>
+
+      <nav class="flex-1 p-3 flex flex-col gap-5 overflow-y-auto">
+        <div class="flex flex-col gap-1">
+          <span class="sidebar-label px-3 py-1 font-label text-label-sm uppercase tracking-widest text-on-surface-variant" data-design-text-token="label-sm">Insights</span>
+          <a href="/manage/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">dashboard</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Overview</span>
+          </a>
+          <a href="/manage/analytics/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">monitoring</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Analytics</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <span class="sidebar-label px-3 py-1 font-label text-label-sm uppercase tracking-widest text-on-surface-variant" data-design-text-token="label-sm">Catalog</span>
+          <a href="/manage/restaurants/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">storefront</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Restaurants</span>
+          </a>
+          <a href="/manage/cuisines/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">restaurant</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Cuisines</span>
+          </a>
+          <a href="/manage/categories/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">category</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Categories</span>
+          </a>
+          <a href="/manage/foods/" aria-current="page" class="flex items-center gap-3 px-3 py-2 rounded-md bg-surface-container text-primary font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">lunch_dining</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Foods</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <span class="sidebar-label px-3 py-1 font-label text-label-sm uppercase tracking-widest text-on-surface-variant" data-design-text-token="label-sm">Operations</span>
+          <a href="/manage/orders/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">receipt_long</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Orders</span>
+          </a>
+          <a href="/manage/customers/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">group</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Customers</span>
+          </a>
+          <a href="/manage/inquiries/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">mail</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Inquiries</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <span class="sidebar-label px-3 py-1 font-label text-label-sm uppercase tracking-widest text-on-surface-variant" data-design-text-token="label-sm">Content</span>
+          <a href="/manage/promotions/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">local_offer</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Promotions</span>
+          </a>
+          <a href="/manage/content/" class="flex items-center gap-3 px-3 py-2 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">article</span>
+            <span class="sidebar-label" data-design-text-token="label-md">Content</span>
+          </a>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- Mobile Slide-Out Drawer -->
+    <div id="mobile-drawer" class="hidden fixed inset-0 z-50 lg:hidden flex">
+      <div id="drawer-backdrop" class="fixed inset-0 bg-on-surface/30"></div>
+      <aside class="relative w-64 max-w-xs bg-surface border-r border-outline-variant min-h-[1024px] flex flex-col z-10" data-stitch-vh="min-h-[1024px]===min-h-screen">
+        <div class="h-16 px-4 border-b border-outline-variant flex items-center justify-between">
+          <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">CraveHub Admin</span>
+          <button id="drawer-close-btn" type="button" aria-label="Close navigation" class="w-8 h-8 rounded-md flex items-center justify-center text-on-surface-variant hover:text-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <nav class="p-3 flex flex-col gap-2">
+          <a href="/manage/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Overview</a>
+          <a href="/manage/analytics/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Analytics</a>
+          <a href="/manage/restaurants/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Restaurants</a>
+          <a href="/manage/cuisines/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Cuisines</a>
+          <a href="/manage/categories/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Categories</a>
+          <a href="/manage/foods/" class="px-3 py-2 rounded-md bg-surface-container text-primary font-label text-label-md" data-design-text-token="label-md">Foods</a>
+          <a href="/manage/orders/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Orders</a>
+          <a href="/manage/customers/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Customers</a>
+          <a href="/manage/inquiries/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Inquiries</a>
+          <a href="/manage/promotions/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Promotions</a>
+          <a href="/manage/content/" class="px-3 py-2 rounded-md text-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Content</a>
+        </nav>
+      </aside>
+    </div>
+
+    <!-- Right Workspace Column -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Slim Topbar -->
+      <header class="h-16 bg-surface-container-lowest border-b border-outline-variant px-gutter-md md:px-gutter-lg lg:px-gutter-xl flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <button id="mobile-menu-btn" type="button" aria-label="Open admin navigation" class="lg:hidden w-9 h-9 rounded-md border border-outline-variant flex items-center justify-center text-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+          <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">
+            CraveHub Administration / Catalog / Foods
+          </span>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-full bg-surface-container text-primary font-label text-label-md flex items-center justify-center" data-design-text-token="label-md">AT</span>
+            <div class="hidden sm:flex flex-col">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Amina Tariq</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Operations Admin</span>
+            </div>
+          </div>
+          <a href="/manage/login/" class="inline-flex items-center gap-1.5 rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-md text-on-surface hover:bg-surface-container-low">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+            <span data-design-text-token="label-md">Logout</span>
+          </a>
+        </div>
+      </header>
+
+      <!-- Workspace Content -->
+      <main class="flex-1 p-gutter-md md:p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg">
+
+        <!-- Header + Add Food -->
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-1">
+            <h1 class="font-title text-headline-lg-mobile lg:text-headline-md text-on-surface" data-design-text-token="headline-md">
+              Foods
+            </h1>
+            <p class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">
+              8 catalog items · PKR (Rs.) base pricing
+            </p>
+          </div>
+
+          <button id="add-food-btn" type="button" class="inline-flex items-center justify-center gap-2 rounded-md bg-primary text-on-primary px-4 py-2 font-label text-label-md hover:opacity-90 shrink-0 self-start md:self-auto">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span data-design-text-token="label-md">Add Food</span>
+          </button>
+        </div>
+
+        <!-- 1. Restaurant, Category, Availability Filters & Search -->
+        <div class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-md grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          <select id="filter-restaurant" aria-label="Filter by restaurant" class="rounded-md border border-outline-variant bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+            <option value="all">All Restaurants</option>
+            <option value="Burger Point">Burger Point</option>
+            <option value="Biryani House">Biryani House</option>
+            <option value="Pizza Square">Pizza Square</option>
+            <option value="Karahi Darbar">Karahi Darbar</option>
+          </select>
+
+          <select id="filter-category" aria-label="Filter by category" class="rounded-md border border-outline-variant bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+            <option value="all">All Categories</option>
+            <option value="Smash Burgers">Smash Burgers</option>
+            <option value="Sides &amp; Fries">Sides &amp; Fries</option>
+            <option value="Shakes">Shakes</option>
+            <option value="Dum Biryani">Dum Biryani</option>
+            <option value="Sourdough Pizzas">Sourdough Pizzas</option>
+            <option value="Charcoal BBQ">Charcoal BBQ</option>
+          </select>
+
+          <select id="filter-availability" aria-label="Filter by availability" class="rounded-md border border-outline-variant bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+            <option value="all">All Availability</option>
+            <option value="Available">Available</option>
+            <option value="Unavailable">Unavailable</option>
+          </select>
+
+          <div class="relative">
+            <span class="material-symbols-outlined text-title-md text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+            <input id="food-search" type="search" aria-label="Search foods" placeholder="Search food items..." class="w-full rounded-md border border-outline-variant bg-surface pl-10 pr-3 py-2 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-primary">
+          </div>
+        </div>
+
+        <!-- 2. Clean Catalog Table with Small Food Thumbnails -->
+        <section aria-label="Foods catalog table" class="bg-surface-container-lowest rounded-md border border-outline-variant shadow-sm overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-outline-variant bg-surface-container-low font-label text-label-sm text-on-surface-variant">
+                  <th class="py-3 px-3 font-semibold" data-design-text-token="label-sm">Item</th>
+                  <th class="py-3 px-3 font-semibold" data-design-text-token="label-sm">Restaurant</th>
+                  <th class="py-3 px-3 font-semibold" data-design-text-token="label-sm">Category</th>
+                  <th class="py-3 px-3 font-semibold text-right" data-design-text-token="label-sm">Price</th>
+                  <th class="py-3 px-3 font-semibold" data-design-text-token="label-sm">Availability</th>
+                  <th class="py-3 px-3 font-semibold text-right" data-design-text-token="label-sm">Actions</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-outline-variant font-body text-body-md text-on-surface">
+                <!-- 1 -->
+                <tr class="food-row hover:bg-surface/60" data-name="Classic Smash Burger" data-restaurant="Burger Point" data-category="Smash Burgers" data-availability="Available">
+                  <td class="py-3 px-3">
+                    <div class="flex items-center gap-3">
+                      <img src="../assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp" alt="Classic Smash Burger thumbnail" class="w-11 h-11 rounded-md object-cover border border-outline-variant shrink-0">
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Classic Smash Burger</span>
+                        <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">2 variants · 3 add-ons</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="py-3 px-3 text-on-surface-variant" data-design-text-token="body-md">Burger Point</td>
+                  <td class="py-3 px-3 text-on-surface-variant" data-design-text-token="body-md">Smash Burgers</td>
+                  <td class="py-3 px-3 text-right font-label text-label-md tabular-nums" data-design-text-token="label-md">Rs. 680</td>
+                  <td class="py-3 px-3">
+                    <span class="inline-flex items-center gap-1.5 rounded-full bg-surface border border-outline-variant px-2.5 py-0.5 font-label text-label-sm text-success">
+                      <span class="w-1.5 h-1.5 rounded-full bg-success" aria-hidden="true"></span>
+                      <span data-design-text-token="label-sm">Available</span>
+                    </span>
+                  </td>
+                  <td class="py-3 px-3 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" class="edit-food-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-on-surface hover:bg-surface-container-low" data-food="Classic Smash Burger" data-price="680" data-img="../../images/classic_smash_burger.jpg"><span data-design-text-token="label-sm">Edit</span></button>
+                      <button type="button" class="archive-food-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-error hover:bg-surface-container-low"><span data-design-text-token="label-sm">Archive</span></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <!-- 2 -->
+                <tr class="food-row hover:bg-surface/60" data-name="Wagyu Truffle Melt" data-restaurant="Burger Point" data-category="Smash Burgers" data-availability="Available">
+                  <td class="py-3 px-3">
+                    <div class="flex items-center gap-3">
+                      <img src="../assets/41-wagyu-truffle-melt-thumbnail.webp" alt="Wagyu Truffle Melt thumbnail" class="w-11 h-11 rounded-md object-cover border border-outline-variant shrink-0">
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Wagyu Truffle Melt</span>
+                        <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">2 variants · 2 add-ons</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="py-3 px-3 text-on-surface-variant" data-design-text-token="body-md">Burger Point</td>
+                  <td class="py-3 px-3 text-on-surface-variant" data-design-text-token="body-md">Smash Burgers</td>
+                  <td class="py-3 px-3 text-right font-label text-label-md tabular-nums" data-design-text-token="label-md">Rs. 1,150</td>
+                  <td class="py-3 px-3">
+                    <span class="inline-flex items-center gap-1.5 rounded-full bg-surface border border-outline-variant px-2.5 py-0.5 font-label text-label-sm text-success">
+                      <span class="w-1.5 h-1.5 rounded-full bg-success" aria-hidden="true"></span>
+                      <span data-design-text-token="label-sm">Available</span>
+                    </span>
+                  </td>
+                  <td class="py-3 px-3 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" class="edit-food-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-on-surface hover:bg-surface-container-low" data-food="Wagyu Truffle Melt" data-price="1150" data-img="../../images/dish_wagyu_smash.jpg"><span data-design-text-token="label-sm">Edit</span></button>
+                      <button type="button" class="archive-food-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-error hover:bg-surface-container-low"><span data-design-text-token="label-sm">Archive</span></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <!-- 3 -->
+                <tr class="food-row hover:bg-surface/60" data-name="Crispy Herb Chicken" data-restaurant="Burger Point" data-category="Smash Burgers" data-availability="Available">
+                  <td class="py-3 px-3">
+                    <div class="flex items-center gap-3">
+                      <img src="../assets/42-crispy-herb-chicken-thumbnail.webp" alt="Crispy Herb Chicken thumbnail" class="w-11 h-11 rounded-md object-cover border border-outline-variant shrink-0">
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Crispy Herb Chicken</span>
+                        <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">1 variant · 2 add-ons</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="py-3 px-3 text-on-surface-variant" data-design-text-token="body-md">Burger Point</td>
+                  <td class="py-3 px-3 text-on-surface-variant" data-design-text-token="body-md">Smash Burgers</td>
+                  <td class="py-3 px-3 text-right font-label text-label-md tabular-nums" data-design-text-token="label-md">Rs. 720</td>
+                  <td class="py-3 px-3">
+                    <span class="inline-flex items-center gap-1.5 rounded-full bg-surface border border-outline-variant px-2.5 py-0.5 font-label text-label-sm text-success">
+                      <span class="w-1.5 h-1.5 rounded-full bg-success" aria-hidden="true"></span>
+                      <span data-design-text-token="label-sm">Available</span>
+                    </span>
+                  </td>
+                  <td class="py-3 px-3 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" class="edit-food-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-on-surface hover:bg-surface-container-low" data-food="Crispy Herb Chicken" data-price="720" data-img="../../images/bp_crispy_chicken.jpg"><span data-design-text-token="label-sm">Edit</span></button>
+                      <button type="button" class="archive-food-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-error hover:bg-surface-container-low"><span data-design-text-token="label-sm">Archive</span></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <!-- 4 -->
+                <tr class="food-row hover:bg-surface/60" data-name="Truffle Herb Fries" data-restaurant="Burger Point" data-category="Sides &amp; Fries" data-availability="Available">
+                  <td class="py-3 px-3">
+                    <div class="flex items-center gap-3">
+                      <img src="../assets/43-truffle-herb-fries-thumbnail.webp" alt="Truffle Herb Fries thumbnail" class="w-11 h-11 rounded-md object-cover border border-outline-variant shrink-0">
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Truffle Herb Fries</span>
+                        <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">2 sizes · 1 add-on</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="py-3 px-3 text-on-surface-variant" data-design-text-token="body-md">Burger Point</td>
+                  <td class="py-3 px-3 text-on-surface-variant" data-design-text-token="body-md">Sides &amp; Fries</td>
+                  <td class="py-3 px-3 text-right font-label text-label-md tabular-nums" data-design-text-token="label-md">Rs. 450</td>
+                  <td class="py-3 px-3">
+                    <span class="inline-flex items-center gap-1.5 rounded-full bg-surface border border-outline-variant px-2.5 py-0.5 font-label text-label-sm text-success">
+                      <span class="w-1.5 h-1.5 rounded-full bg-success" aria-hidden="true"></span>
+                      <span data-design-text-token="label-sm">Available</span>
+                    </span>
+                  </td>
+                  <td class="py-3 px-3 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" class="edit-food-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-on-surface hover:bg-surface-container-low" data-food="Truffle Herb Fries" data-price="450" data-img="../../images/bp_truffle_fries.jpg"><span data-design-text-token="label-sm">Edit</span></button>
+                      <button type="button" class="archive-food-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-error hover:bg-surface-container-low"><span data-design-text-token="label-sm">Archive</span></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <!-- 5 (Unavailable) -->
+                <tr class="food-row hover:bg-surface/60" data-name="Roasted Pistachio Shake" data-restaurant="Burger Point" data-category="Shakes" data-availability="Unavailable">
+                  <td class="py-3 px-3">
+                    <div class="flex items-center gap-3">
+                      <img src="../assets/44-roasted-pistachio-shake-thumbnail.webp" alt="Roasted Pistachio Shake thumbnail" class="w-11 h-11 rounded-md object-cover border border-outline-variant opacity-60 shrink-0">
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Roasted Pistachio Shake</span>
+                        <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">1 size · No add-ons</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="py-3 px-3 text-on-surface-variant" data-design-text-token="body-md">Burger Point</td>
+                  <td class="py-3 px-3 text-on-surface-variant" data-design-text-token="body-md">Shakes</td>
+                  <td class="py-3 px-3 text-right font-label text-label-md tabular-nums" data-design-text-token="label-md">Rs. 590</td>
+                  <td class="py-3 px-3">
+                    <span class="inline-flex items-center gap-1.5 rounded-full bg-surface border border-outline-variant px-2.5 py-0.5 font-label text-label-sm text-on-surface-variant">
+                      <span class="w-1.5 h-1.5 rounded-full bg-outline" aria-hidden="true"></span>
+                      <span data-design-text-token="label-sm">Unavailable</span>
+                    </span>
+                  </td>
+                  <td class="py-3 px-3 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" class="edit-food-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-on-surface hover:bg-surface-container-low" data-food="Roasted Pistachio Shake" data-price="590" data-img="../../images/bp_pistachio_shake.jpg"><span data-design-text-token="label-sm">Edit</span></button>
+                      <button type="button" class="archive-food-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-error hover:bg-surface-container-low"><span data-design-text-token="label-sm">Archive</span></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <!-- 6 -->
+                <tr class="food-row hover:bg-surface/60" data-name="Chicken Dum Biryani" data-restaurant="Biryani House" data-category="Dum Biryani" data-availability="Available">
+                  <td class="py-3 px-3">
+                    <div class="flex items-center gap-3">
+                      <img src="../assets/45-chicken-dum-biryani-thumbnail.webp" alt="Chicken Dum Biryani thumbnail" class="w-11 h-11 rounded-md object-cover border border-outline-variant shrink-0">
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Chicken Dum Biryani</span>
+                        <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">2 portions · 2 add-ons</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="py-3 px-3 text-on-surface-variant" data-design-text-token="body-md">Biryani House</td>
+                  <td class="py-3 px-3 text-on-surface-variant" data-design-text-token="body-md">Dum Biryani</td>
+                  <td class="py-3 px-3 text-right font-label text-label-md tabular-nums" data-design-text-token="label-md">Rs. 950</td>
+                  <td class="py-3 px-3">
+                    <span class="inline-flex items-center gap-1.5 rounded-full bg-surface border border-outline-variant px-2.5 py-0.5 font-label text-label-sm text-success">
+                      <span class="w-1.5 h-1.5 rounded-full bg-success" aria-hidden="true"></span>
+                      <span data-design-text-token="label-sm">Available</span>
+                    </span>
+                  </td>
+                  <td class="py-3 px-3 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" class="edit-food-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-on-surface hover:bg-surface-container-low" data-food="Chicken Dum Biryani" data-price="950" data-img="../../images/dish_sindhi_biryani.jpg"><span data-design-text-token="label-sm">Edit</span></button>
+                      <button type="button" class="archive-food-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-error hover:bg-surface-container-low"><span data-design-text-token="label-sm">Archive</span></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <!-- 7 -->
+                <tr class="food-row hover:bg-surface/60" data-name="Sourdough Margherita" data-restaurant="Pizza Square" data-category="Sourdough Pizzas" data-availability="Available">
+                  <td class="py-3 px-3">
+                    <div class="flex items-center gap-3">
+                      <img src="../assets/46-sourdough-margherita-thumbnail.webp" alt="Sourdough Margherita thumbnail" class="w-11 h-11 rounded-md object-cover border border-outline-variant shrink-0">
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Sourdough Margherita</span>
+                        <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">2 sizes · 3 add-ons</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="py-3 px-3 text-on-surface-variant" data-design-text-token="body-md">Pizza Square</td>
+                  <td class="py-3 px-3 text-on-surface-variant" data-design-text-token="body-md">Sourdough Pizzas</td>
+                  <td class="py-3 px-3 text-right font-label text-label-md tabular-nums" data-design-text-token="label-md">Rs. 1,650</td>
+                  <td class="py-3 px-3">
+                    <span class="inline-flex items-center gap-1.5 rounded-full bg-surface border border-outline-variant px-2.5 py-0.5 font-label text-label-sm text-success">
+                      <span class="w-1.5 h-1.5 rounded-full bg-success" aria-hidden="true"></span>
+                      <span data-design-text-token="label-sm">Available</span>
+                    </span>
+                  </td>
+                  <td class="py-3 px-3 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" class="edit-food-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-on-surface hover:bg-surface-container-low" data-food="Sourdough Margherita" data-price="1650" data-img="../../images/dish_margherita_pizza.jpg"><span data-design-text-token="label-sm">Edit</span></button>
+                      <button type="button" class="archive-food-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-error hover:bg-surface-container-low"><span data-design-text-token="label-sm">Archive</span></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <!-- 8 -->
+                <tr class="food-row hover:bg-surface/60" data-name="Charcoal Seekh Platter" data-restaurant="Karahi Darbar" data-category="Charcoal BBQ" data-availability="Available">
+                  <td class="py-3 px-3">
+                    <div class="flex items-center gap-3">
+                      <img src="../assets/47-charcoal-seekh-platter-thumbnail.webp" alt="Charcoal Seekh Platter thumbnail" class="w-11 h-11 rounded-md object-cover border border-outline-variant shrink-0">
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Charcoal Seekh Platter</span>
+                        <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">2 portions · 2 add-ons</span>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="py-3 px-3 text-on-surface-variant" data-design-text-token="body-md">Karahi Darbar</td>
+                  <td class="py-3 px-3 text-on-surface-variant" data-design-text-token="body-md">Charcoal BBQ</td>
+                  <td class="py-3 px-3 text-right font-label text-label-md tabular-nums" data-design-text-token="label-md">Rs. 1,650</td>
+                  <td class="py-3 px-3">
+                    <span class="inline-flex items-center gap-1.5 rounded-full bg-surface border border-outline-variant px-2.5 py-0.5 font-label text-label-sm text-success">
+                      <span class="w-1.5 h-1.5 rounded-full bg-success" aria-hidden="true"></span>
+                      <span data-design-text-token="label-sm">Available</span>
+                    </span>
+                  </td>
+                  <td class="py-3 px-3 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" class="edit-food-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-on-surface hover:bg-surface-container-low" data-food="Charcoal Seekh Platter" data-price="1650" data-img="../../images/dish_seekh_platter.jpg"><span data-design-text-token="label-sm">Edit</span></button>
+                      <button type="button" class="archive-food-btn rounded-md border border-outline-variant px-3 py-1.5 font-label text-label-sm text-error hover:bg-surface-container-low"><span data-design-text-token="label-sm">Archive</span></button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+    <!-- Separate Food Editor Drawer (hidden by default) -->
+    <div id="food-editor-drawer" role="dialog" aria-modal="true" aria-labelledby="food-editor-title" class="hidden fixed inset-0 z-50 flex justify-end">
+      <div id="food-editor-backdrop" class="fixed inset-0 bg-on-surface/30"></div>
+      <div class="relative w-full max-w-lg bg-surface-container-lowest border-l border-outline-variant min-h-[1024px] overflow-y-auto p-gutter-xl flex flex-col gap-gutter-lg z-10 shadow-lg" data-stitch-vh="min-h-[1024px]===min-h-screen">
+        <div class="flex items-center justify-between pb-gutter-md border-b border-outline-variant">
+          <h2 id="food-editor-title" class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Edit Food Item</h2>
+          <button id="food-editor-close" type="button" aria-label="Close editor" class="w-8 h-8 rounded-md flex items-center justify-center text-on-surface-variant hover:text-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <form id="food-editor-form" class="flex flex-col gap-gutter-md" novalidate>
+          <div class="grid grid-cols-2 gap-3">
+            <div class="flex flex-col gap-1.5">
+              <label for="food-rest" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Restaurant</label>
+              <select id="food-rest" class="rounded-md border border-outline-variant bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                <option>Burger Point</option>
+                <option>Biryani House</option>
+                <option>Pizza Square</option>
+                <option>Karahi Darbar</option>
+              </select>
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <label for="food-cat" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Category</label>
+              <select id="food-cat" class="rounded-md border border-outline-variant bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                <option>Smash Burgers</option>
+                <option>Sides &amp; Fries</option>
+                <option>Shakes</option>
+                <option>Dum Biryani</option>
+                <option>Sourdough Pizzas</option>
+                <option>Charcoal BBQ</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-3 gap-3">
+            <div class="col-span-2 flex flex-col gap-1.5">
+              <label for="food-name-input" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Food Name</label>
+              <input id="food-name-input" type="text" required value="Classic Smash Burger" class="rounded-md border border-outline-variant bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <label for="food-price-input" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Base Price (Rs.)</label>
+              <input id="food-price-input" type="number" min="0" value="680" class="rounded-md border border-outline-variant bg-surface px-3 py-2 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-primary">
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="food-desc-input" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Description</label>
+            <textarea id="food-desc-input" rows="2" class="rounded-md border border-outline-variant bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">Double-seared beef patty, aged cheddar, charred onions, and house herb sauce on a toasted brioche bun.</textarea>
+          </div>
+
+          <!-- Variants -->
+          <div class="flex flex-col gap-2 p-3 rounded-md bg-surface border border-outline-variant">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Variants</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Size / Portion</span>
+            </div>
+            <div class="flex items-center justify-between font-body text-body-sm text-on-surface">
+              <span>Single Patty (Base)</span>
+              <span class="tabular-nums">+ Rs. 0</span>
+            </div>
+            <div class="flex items-center justify-between font-body text-body-sm text-on-surface">
+              <span>Double Patty</span>
+              <span class="tabular-nums">+ Rs. 250</span>
+            </div>
+          </div>
+
+          <!-- Add-ons -->
+          <div class="flex flex-col gap-2 p-3 rounded-md bg-surface border border-outline-variant">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Add-ons</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Optional extras</span>
+            </div>
+            <div class="flex items-center justify-between font-body text-body-sm text-on-surface">
+              <span>Extra Cheddar Cheese</span>
+              <span class="tabular-nums">+ Rs. 100</span>
+            </div>
+            <div class="flex items-center justify-between font-body text-body-sm text-on-surface">
+              <span>Crispy Beef Bacon</span>
+              <span class="tabular-nums">+ Rs. 150</span>
+            </div>
+          </div>
+
+          <!-- Local Image Preview & Availability -->
+          <div class="flex items-center gap-4">
+            <img id="food-image-preview" src="../assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp" alt="Local food image preview" class="w-16 h-16 rounded-md object-cover border border-outline-variant shrink-0">
+            <div class="flex flex-col gap-1">
+              <label for="food-image-upload" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Dish Image</label>
+              <input id="food-image-upload" type="file" accept="image/*" class="font-body text-body-sm text-on-surface-variant">
+            </div>
+          </div>
+
+          <label class="inline-flex items-center gap-2.5 p-3 rounded-md bg-surface border border-outline-variant">
+            <input type="checkbox" checked class="rounded border-outline-variant text-primary focus:ring-primary">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Available for Cash on Delivery ordering</span>
+          </label>
+
+          <div class="pt-4 border-t border-outline-variant flex items-center justify-between gap-3">
+            <button id="food-editor-archive" type="button" class="rounded-md border border-error text-error px-4 py-2 font-label text-label-md hover:bg-surface-container-low">
+              <span data-design-text-token="label-md">Archive</span>
+            </button>
+            <div class="flex items-center gap-3">
+              <button id="food-editor-cancel" type="button" class="rounded-md border border-outline-variant px-4 py-2 font-label text-label-md text-on-surface hover:bg-surface-container-low">
+                <span data-design-text-token="label-md">Cancel</span>
+              </button>
+              <button type="submit" class="rounded-md bg-primary text-on-primary px-5 py-2 font-label text-label-md hover:opacity-90">
+                <span data-design-text-token="label-md">Save Food</span>
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Separate Archive Confirmation Modal (hidden by default) -->
+    <div id="food-archive-modal" role="dialog" aria-modal="true" aria-labelledby="food-archive-title" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4">
+      <div id="food-archive-backdrop" class="fixed inset-0 bg-on-surface/30"></div>
+      <div class="relative w-full max-w-md bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-xl shadow-lg flex flex-col gap-gutter-md z-10">
+        <h2 id="food-archive-title" class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Archive Food Item?</h2>
+        <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+          Archiving removes this dish from active customer menus while keeping historical Cash on Delivery order records intact.
+        </p>
+        <div class="pt-2 flex items-center justify-end gap-3">
+          <button id="food-archive-cancel" type="button" class="rounded-md border border-outline-variant px-4 py-2 font-label text-label-md text-on-surface hover:bg-surface-container-low">
+            <span data-design-text-token="label-md">Cancel</span>
+          </button>
+          <button id="food-archive-confirm" type="button" class="rounded-md bg-error text-on-error px-4 py-2 font-label text-label-md hover:opacity-90">
+            <span data-design-text-token="label-md">Confirm Archive</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const sidebar = document.getElementById('admin-sidebar');
+      const collapseBtn = document.getElementById('sidebar-collapse-btn');
+      if (collapseBtn && sidebar) {
+        collapseBtn.addEventListener('click', () => {
+          const collapsed = sidebar.classList.toggle('w-20');
+          sidebar.classList.toggle('w-60', !collapsed);
+          sidebar.querySelectorAll('.sidebar-label').forEach((el) => el.classList.toggle('hidden', collapsed));
+        });
+      }
+
+      const drawer = document.getElementById('mobile-drawer');
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const closeBtn = document.getElementById('drawer-close-btn');
+      const backdrop = document.getElementById('drawer-backdrop');
+      if (mobileBtn && drawer) mobileBtn.addEventListener('click', () => drawer.classList.remove('hidden'));
+      if (closeBtn && drawer) closeBtn.addEventListener('click', () => drawer.classList.add('hidden'));
+      if (backdrop && drawer) backdrop.addEventListener('click', () => drawer.classList.add('hidden'));
+
+      const fRest = document.getElementById('filter-restaurant');
+      const fCat = document.getElementById('filter-category');
+      const fAvail = document.getElementById('filter-availability');
+      const fSearch = document.getElementById('food-search');
+      const rows = Array.from(document.querySelectorAll('.food-row'));
+
+      function filterFoods() {
+        const r = fRest.value;
+        const c = fCat.value;
+        const a = fAvail.value;
+        const q = fSearch.value.trim().toLowerCase();
+        rows.forEach((row) => {
+          const show =
+            (r === 'all' || row.dataset.restaurant === r) &&
+            (c === 'all' || row.dataset.category === c) &&
+            (a === 'all' || row.dataset.availability === a) &&
+            (row.dataset.name.toLowerCase().includes(q) || row.dataset.restaurant.toLowerCase().includes(q));
+          row.classList.toggle('hidden', !show);
+        });
+      }
+
+      [fRest, fCat, fAvail].forEach((el) => el.addEventListener('change', filterFoods));
+      fSearch.addEventListener('input', filterFoods);
+
+      const editorDrawer = document.getElementById('food-editor-drawer');
+      const editorTitle = document.getElementById('food-editor-title');
+      const nameInput = document.getElementById('food-name-input');
+      const priceInput = document.getElementById('food-price-input');
+      const imgPreview = document.getElementById('food-image-preview');
+      const closeEditor = () => editorDrawer.classList.add('hidden');
+
+      document.getElementById('add-food-btn').addEventListener('click', () => {
+        editorTitle.textContent = 'Add Food Item';
+        nameInput.value = '';
+        priceInput.value = '';
+        editorDrawer.classList.remove('hidden');
+      });
+
+      document.querySelectorAll('.edit-food-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          editorTitle.textContent = `Edit ${btn.dataset.food}`;
+          nameInput.value = btn.dataset.food;
+          priceInput.value = btn.dataset.price;
+          imgPreview.src = btn.dataset.img;
+          editorDrawer.classList.remove('hidden');
+        });
+      });
+
+      document.getElementById('food-editor-close').addEventListener('click', closeEditor);
+      document.getElementById('food-editor-cancel').addEventListener('click', closeEditor);
+      document.getElementById('food-editor-backdrop').addEventListener('click', closeEditor);
+      document.getElementById('food-editor-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (nameInput.value.trim()) closeEditor();
+      });
+
+      const archiveModal = document.getElementById('food-archive-modal');
+      const closeArchive = () => archiveModal.classList.add('hidden');
+      document.querySelectorAll('.archive-food-btn').forEach((btn) => {
+        btn.addEventListener('click', () => archiveModal.classList.remove('hidden'));
+      });
+      document.getElementById('food-editor-archive').addEventListener('click', () => {
+        closeEditor();
+        archiveModal.classList.remove('hidden');
+      });
+      document.getElementById('food-archive-cancel').addEventListener('click', closeArchive);
+      document.getElementById('food-archive-confirm').addEventListener('click', closeArchive);
+      document.getElementById('food-archive-backdrop').addEventListener('click', closeArchive);
+    })();
+  </script>
+
+
+</body></html>

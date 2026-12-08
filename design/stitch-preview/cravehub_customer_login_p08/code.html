@@ -1,0 +1,243 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CraveHub — Sign In</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#354619',
+        'on-primary': '#FFFFFF',
+        'olive': '#77842D',
+        'on-olive': '#131313',
+        'accent': '#C6FF00',
+        'on-accent': '#161813',
+        'surface': '#F5EFE5',
+        'on-surface': '#161813',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFE8DA',
+        'surface-container': '#EAE2D3',
+        'on-surface-variant': '#596748',
+        'outline': '#75786C',
+        'outline-variant': '#D4D8C9',
+        'success': '#2E5A27',
+        'on-success': '#FFFFFF',
+        'warning': '#7A5800',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent selection:text-on-accent">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. Compact Shared Customer Auth Shell Header -->
+    <header class="bg-surface border-b border-outline-variant">
+      <div class="max-w-[1440px] mx-auto px-gutter-md md:px-gutter-lg lg:px-page-margin h-20 flex items-center justify-between">
+        <a href="/" class="inline-flex items-center gap-2.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary rounded-sm">
+          <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgYXJpYS1oaWRkZW49InRydWUiPgogIDxwYXRoIGQ9Ik0xMCAyNi41VjI5QzEwIDI5LjgyODQgMTAuNjcxNiAzMC41IDExLjUgMzAuNUgyNC41QzI1LjMyODQgMzAuNSAyNiAyOS44Mjg0IDI2IDI5VjI2LjUiIHN0cm9rZT0iIzM1NDYxOSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik05LjUgMjYuNUgyNi41QzI3LjIgMjYuNSAyNy44IDI1LjkgMjcuOCAyNS4yVjIyLjhDMjkuOSAyMi4xIDMxLjUgMjAuMSAzMS41IDE3LjdDMzEuNSAxNC44IDI5LjIgMTIuNSAyNi4zIDEyLjVDMjUuOSAxMi41IDI1LjUgMTIuNSAyNS4xIDEyLjZDMjQuMiA5LjQgMjEuNCA3IDE4IDdDMTQuNiA3IDExLjggOS40IDEwLjkgMTIuNkMxMC41IDEyLjUgMTAuMSAxMi41IDkuNyAxMi41QzYuOCAxMi41IDQuNSAxNC44IDQuNSAxNy43QzQuNSAyMC4xIDYuMSAyMi4xIDguMiAyMi44VjI1LjJDOC4yIDI1LjkgOC44IDI2LjUgOS41IDI2LjVaIiBzdHJva2U9IiMzNTQ2MTkiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cGF0aCBkPSJNMTQgMjEuNVYyMy41TTE4IDIwLjVWMjMuNU0yMiAyMS41VjIzLjUiIHN0cm9rZT0iIzc3ODQyRCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==" alt="CraveHub Chef Hat Logo" class="w-8 h-8">
+          <span class="font-title text-title-lg tracking-tight">
+            <span class="text-on-surface" data-design-text-token="title-lg">Crave</span><span class="text-on-surface-variant" data-design-text-token="title-lg">Hub</span>
+          </span>
+        </a>
+
+        <a href="/" class="inline-flex items-center gap-1.5 font-label text-label-md text-on-surface-variant hover:text-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary rounded-sm">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-md">Back to CraveHub</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Centered Compact Sign-In Card -->
+    <main class="flex-1 flex items-center justify-center px-gutter-md md:px-gutter-lg py-12">
+      <div class="w-full max-w-3xl bg-surface-container-lowest rounded-lg border border-outline-variant shadow-sm overflow-hidden grid grid-cols-1 md:grid-cols-12">
+
+        <!-- Optional Narrow Food Photograph (5 cols on md+, never dominates) -->
+        <div class="hidden md:block md:col-span-5 bg-surface-container-low relative">
+          <img src="../assets/22-classic-smash-burger-with-double-seared-beef-patties-melted-chedd.webp" alt="Freshly seared smash burger on a ceramic plate" data-asset-name="auth-food.webp" class="w-full h-full object-cover block">
+        </div>
+
+        <!-- Focused Sign-In Form (7 cols) -->
+        <div class="md:col-span-7 p-gutter-xl flex flex-col justify-center gap-gutter-lg">
+          <div class="flex flex-col gap-1.5">
+            <span class="font-label text-label-sm uppercase tracking-widest text-on-surface-variant" data-design-text-token="label-sm">
+              CUSTOMER ACCOUNT
+            </span>
+            <h1 class="font-headline text-display-md-mobile lg:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+              Sign in to CraveHub
+            </h1>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+              Sign in to continue to your Burger Point cart (Rs. 1,560 · COD).
+            </p>
+          </div>
+
+          <!-- Separate Inline Validation / Rate-Limit States (hidden by default) -->
+          <div id="invalid-credentials-error" role="alert" class="hidden rounded-md bg-surface border border-error p-3 flex items-start gap-2.5">
+            <span class="material-symbols-outlined text-title-md text-error shrink-0" aria-hidden="true">error</span>
+            <span class="font-body text-body-sm text-error" data-design-text-token="body-sm">
+              Invalid email or password. Please check your details and try again.
+            </span>
+          </div>
+
+          <div id="retry-later-error" role="alert" class="hidden rounded-md bg-surface border border-warning p-3 flex items-start gap-2.5">
+            <span class="material-symbols-outlined text-title-md text-warning shrink-0" aria-hidden="true">schedule</span>
+            <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">
+              Too many sign-in attempts. Please wait a few minutes and try again.
+            </span>
+          </div>
+
+          <form id="login-form" class="flex flex-col gap-gutter-md" novalidate>
+            <!-- Email -->
+            <div class="flex flex-col gap-1.5">
+              <label for="login-email" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Email Address</label>
+              <input id="login-email" name="email" type="email" autocomplete="email" required placeholder="ayesha.khan@example.com" class="rounded-md border border-outline-variant bg-surface text-body-md text-on-surface placeholder:text-on-surface-variant px-3.5 py-2.5 focus:border-primary focus:ring-primary">
+            </div>
+
+            <!-- Password with Visibility Toggle -->
+            <div class="flex flex-col gap-1.5">
+              <label for="login-password" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Password</label>
+              <div class="relative flex items-center">
+                <input id="login-password" name="password" type="password" autocomplete="current-password" required placeholder="Enter your password" class="w-full rounded-md border border-outline-variant bg-surface text-body-md text-on-surface placeholder:text-on-surface-variant pl-3.5 pr-11 py-2.5 focus:border-primary focus:ring-primary">
+                <button id="toggle-password-btn" type="button" aria-label="Show password" aria-pressed="false" class="absolute right-2 w-8 h-8 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Primary Sign In Action -->
+            <!-- COMPONENT: button-secondary -->
+            <button type="submit" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="mt-2 w-full inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-6 py-3 font-label text-label-lg hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+              <span data-design-text-token="label-lg">Sign In</span>
+            </button>
+          </form>
+
+          <!-- Register Link & Safe Local Next -->
+          <div class="pt-gutter-md border-t border-outline-variant flex flex-col gap-2 text-body-sm text-on-surface-variant">
+            <p data-design-text-token="body-sm">
+              New to CraveHub?
+              <a href="/register/" class="font-label text-label-md text-primary hover:underline">
+                <span data-design-text-token="label-md">Create an account</span>
+              </a>
+            </p>
+            <p data-design-text-token="body-sm">
+              <a href="/cart/" class="font-label text-label-md text-on-surface-variant hover:text-on-surface hover:underline">
+                <span data-design-text-token="label-md">Return to your cart without signing in</span>
+              </a>
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Compact Auth Footer -->
+    <footer class="bg-surface border-t border-outline-variant py-6">
+      <div class="max-w-[1440px] mx-auto px-gutter-md md:px-gutter-lg lg:px-page-margin flex flex-col sm:flex-row items-center justify-between gap-3 text-body-sm text-on-surface-variant">
+        <span data-design-text-token="body-sm">© 2026 CraveHub. Cash on Delivery (COD) across Pakistan.</span>
+        <div class="flex items-center gap-6">
+          <a href="#about" class="hover:text-on-surface" data-design-text-token="body-sm">About</a>
+          <a href="#contact" class="hover:text-on-surface" data-design-text-token="body-sm">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const toggleBtn = document.getElementById('toggle-password-btn');
+      const pwdInput = document.getElementById('login-password');
+      const loginForm = document.getElementById('login-form');
+      const invalidError = document.getElementById('invalid-credentials-error');
+
+      toggleBtn.addEventListener('click', () => {
+        const isPwd = pwdInput.type === 'password';
+        pwdInput.type = isPwd ? 'text' : 'password';
+        toggleBtn.setAttribute('aria-pressed', String(isPwd));
+        toggleBtn.setAttribute('aria-label', isPwd ? 'Hide password' : 'Show password');
+        toggleBtn.querySelector('.material-symbols-outlined').textContent = isPwd ? 'visibility_off' : 'visibility';
+      });
+
+      loginForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!document.getElementById('login-email').value.trim() || !pwdInput.value.trim()) {
+          invalidError.classList.remove('hidden');
+        } else {
+          invalidError.classList.add('hidden');
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>
